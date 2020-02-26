@@ -6,14 +6,19 @@ This wiki will contain Information about Gameplay Mechanics, Balance Systems, Pr
 ***
 
 The ARMCO Starwars project, strives to Achieve Large-Scale battles, with numerous fighter-craft, frigates, and even Capital Warships with stable 1.0 sim Speed, while allowing players to experience starwars-combat for themselves directly.
+
 Featuring a Focus on Dogfighting, Combat against & between Small-Ships will be longer with ability to actually dodge & weave.
+
 While Capital Ships, will not be defenceless, their specific Anti-Fighter weapons are calibrated to not Gib Pilots instantly.
 
-Outside of Combat, we strive for survival Elements, and come with an transition to Starwar's array of Lore friendly resources, and
-the ability to still play from normal Space-Engineers worlds with Starwars Ships - This is done via an extensive array of Resource Conversion, and careful application of voxel materials.
+Outside of Combat, we strive for survival Elements, and come with an transition to Starwar's array of Lore friendly resources, and the ability to still play from normal Space-Engineers worlds with Starwars Ships.
+
+This is done via an extensive array of Resource Conversion, and careful application of voxel materials.
+
 Build your own Fighters in Survival, and face off against NPCs.
 
 In addition, our late term goals, involve an NPC sector, Via Lucas \ Meridias AI, to make the world feel "alive", allowing interactions with Starwars Based NPCs, such as Imperial Ships, Rebellion Nebulons, and more.
+
 As we expand to other Era's, with our First being the Galactic Civil War, the possibilities simply grow.
 
 ***

@@ -9,4 +9,6 @@
 
 [Resources (Game)](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starwars-Resources-(In-Game))
 
+[Salvage Mechanics](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Salvage-Mechanic)
+
 ***

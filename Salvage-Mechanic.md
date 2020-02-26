@@ -5,6 +5,7 @@ The Salvage Mechanic, converts unusable components automatically if supplied wit
 
 These Resources, can be consumed in Assemblers, instead of regular resources, allowing a more flexible production line.
 Typically, these Unusable components are Imperial, if you are using the system as Rebellion.
+
 The Core mechanic, enables ease of stripping ships from battlefields, as it does not need the ability to produce any of the parts, it will convert near all of it, in a one-way process.
 
 
@@ -13,6 +14,7 @@ The Core mechanic, enables ease of stripping ships from battlefields, as it does
 
 ***
 The most common Salvage Resource, this is created from Armor Plates, generic components, and other mostly metal parts.
+
 This Resource acts as a congealed source of metal, allowing it to replace most metals in costs, but does not maintain the value of individual metals.
 
 ***
@@ -20,6 +22,7 @@ This Resource acts as a congealed source of metal, allowing it to replace most m
 
 ***
 The most rare Salvage Material, composed of Turbolaser parts, Hyperdrives, Reactors, and similar high-technology.
+
 This acts as a congealed source of Crystals, Industrial Metals, and High-End materials, its use is often Turbolaser production.
 
 Use of this resource, can result in net-loss of value, if tracking sources of Salvage.
@@ -32,6 +35,7 @@ Use of this resource, can result in net-loss of value, if tracking sources of Sa
 This uncommon congealed resource, is the mass of Particles, Chemicals, and plastics, such as Proton-Bombs, to Polymer alloys.
 
 It is often used, as the primary source of Ion & Proton supplies.
+
 Depending on use of this resource, value can fall greatly, due to the value of Ion & Proton weaponry.
 
 ***

@@ -12,5 +12,9 @@ While this has the benefit of exact outputs, it does not allow replacement of a 
 
 _**Resource Output, is not identical to Resource Input.**_
 
+It is typically Lower.
+
+***
+
 
  

@@ -20,31 +20,26 @@ After these 2 Types, the planets differ between amounts of the rest of the commo
 
 ## Lommite
 * Glass Analog, used typically in Transparisteel, and other windows & termminals.
-* Incredibly Common
 * Conversion Capable
 
 ***
 
 ## Carbonite
-* Used in Storage Components, or similar applications.
-* Incredibly Common
+* Metal Used in Storage Components, or similar applications.
 * Conversion Capable
 
 ***
 
 ## Norax
-* Manufacturing Resource, used in Industrial machinery & Components.
-* Average Rarity
+* Advanced Manufacturing Metal, used in Industrial machinery & Components.
 * Conversion Capable
 
 ***
 
 
 
-## Dooninum \ Durasteel
-* Basic Metal, used in most Processes, most commonly in ship hulls & most component costs.
-* Some Recipes replace Durasteel with another basic Metal such as Alum.
-* Most Common Basic Metal
+## Guerrerite
+* Upgrade Crystal, typically used in the creation of improvements or advanced components.
 * Conversion Capable
 
 ***
@@ -54,5 +49,107 @@ After these 2 Types, the planets differ between amounts of the rest of the commo
 ## Alum
 * Basic Metal, used in basic Processes, and in the Refinement of Beskar.
 * Some Recipes replace Alum with another basic Metal such as Durasteel.
+
+***
+
+## Tibanna
+* Weapon Resource
+* Has no present origin outside of Conversion (Missing Planet)
+* Conversion Capable
+
+***
+
+
+##  Hollinium -> Hyperbaride
+* Advanced Weaponry Metal, Later Refined into Hyperbarides
+* Used specifically by Turbolasers
+* Rare
+* Conversion Capable
+
+***
+
+
+## Exonium
+* Mid-Tier Energy Crystal
+* Rare
+* Conversion Capable
+
+***
+
+
+
+## Polymer
+* Plastic Material
+* Used Extensively by the Empire & New Republic
+* Artificial
+
+***
+
+
+## Synthetic Fuel
+* Low - Mid Tier Fuel, that improves in value as Technology advances
+* Some Starships run on strictly Synthetic Fuel
+* Artificial
+
+***
+
+## Rubindum
+* Advanced Crystal, used in the production of Hyperdrive units
+* Rare
+
+***
+
+
+## Phrik
+* Advanced Metal, requiring Special Refinery Units to process.
+* Required for Super-Heavy Armors.
+* Rare
+
+***
+
+
+
+## Beskar \ Mandolorian Iron
+* Advanced Metal, requiring Specialized Refineries & Alum, to Process.
+* Used in Super-Heavy Armors.
+* Rare
+
+***
+
+
+
+
+## Cortosis
+* Advanced Crystal
+* Usage in Select Applications.
+* Rare
+
+***
+
+
+
+
+## Lignan
+* Advanced Crystal
+* Used in Advanced Energy Weaponry.
+* Rare
+
+***
+
+
+
+
+## Zersium
+* Basic Metal, used in most Processes, most commonly in ship hulls & most component costs.
+* Some Recipes replace Zersiumwith another basic Metal such as Durasteel.
+
+***
+
+
+
+
+## Anthracite
+* Basic Energy Resource
+* Requires no Refinement, can be used as fuel upon collection.
 
 ***

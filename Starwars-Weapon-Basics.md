@@ -1,6 +1,6 @@
-### **Imperial Weaponry Basics**
+### **Starwars Weaponry Basics**
 
-This will explain the function & role, of the numerous Weapon system Classes, available as the Empire.
+This will explain the function & role, of the numerous Weapon system Classes, available at present.
 
 
 ***

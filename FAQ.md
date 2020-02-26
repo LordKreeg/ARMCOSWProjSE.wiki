@@ -10,6 +10,7 @@ May we all, strive forward.
 ***
 
 * **What happened to the Original Project?**
+
 It's still there - I'm just no longer binding myself, to work 'together' in complete absence of communication.
 I have migrated my assets, which included the Master-File, to Rebirth.
 As my assets, were not used regardless, this shouldn't affect any of the now independent parties.

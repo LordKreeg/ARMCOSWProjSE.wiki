@@ -22,7 +22,7 @@ They do not suffer disadvantages against Small-grid, but deal very little damage
 Heavier-Variants, typically improve their raw damage capacity, are still best used against smaller-craft suffering the same penalty.
 Fighter-craft Grade Laser-Cannons, do suffer against Large-grid partially due to their typical lower base outputs.
 
-Standard Masers, of Chiss Design, act as Laser-Cannons.
+Standard Masers, of Chiss Design, act close to Laser-Cannons, with minor Differences such as range.
 
 ***
 
@@ -34,7 +34,7 @@ With a slow Firing-Cycle, these weapons while destructive, suffer velocity & sli
 Select Larger Variants, typically gain minor Splash capacities & greater penetration ranges.
 Firing on Smaller-Targets is typically difficult, and is not often worth the Cycle time.
 
-Mega-Masers, of Chiss Design, act as Turbolasers.
+Mega-Masers, of Chiss Design, act similar to Turbolasers.
 Fighter-craft Turbolasers, are less effective at anti-large, but reduce their small-grid de-buff.
 Imperial Turbolasers, include numerous Variants, that trade or enhance base stats.
 
@@ -66,6 +66,8 @@ Star-fighters are the most common user, of these Weapons.
 Proton Bombs, are Energy-Based Fighter-craft Ordnance, that can't be targeted by Interception-Fire.
 With a crippling de-buff against smaller-targets, the weapons are best served in targeting large-grid ships.
 
+This Ordnance charges, has an incredibly low velocity compared to other explosive Ordnance, but has incredible Blast Radius & Damage Output.
+
 ***
 
 * **Mass Drivers**
@@ -77,6 +79,7 @@ Larger Mass Drivers, act as Anti-large Kinetics, bypassing shields to impact arm
 Both Kinds, are capable of Armor Penetration, making them effective at coring out lightly armored ships of any size.
 
 Capital-Grade Mass-Drivers, typically are less effective at targeting smaller-ships.
+Pirates & Mandolorian Vessels, are the most common users of these weapons.
 
 ***
 
@@ -88,5 +91,7 @@ Which can cripple shield-restart times, affect core systems such as engine-power
 Ion-Cannon Effectiveness, is based on the Platform, Smaller Units have less effect against Large-grids, while Larger Units are less powerful when hitting Small-Grid targets.
 Against Shield Reliant combatants, Ion-Cannons are brutally effective at stripping shields regardless of size.
 Once Shields are offline, their EMP effect, becomes the more dangerous aspect, having barely any hull damage capacity, with complete negation when hitting heavy-armor.
+Ion Cannons suffer long Firing Cycles, resulting in them being best used with proper aim.
 
-Moncali Ion-Cannons, are noticeably more viable against Hull plating. 
+Moncali Ion-Cannons, are noticeably quicker in their Firing-Cycle, allowing them to Fire more often.
+The New Republic, will have Access to multiple Ion-Cannon Variants.

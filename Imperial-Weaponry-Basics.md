@@ -1,0 +1,75 @@
+### **Imperial Weaponry Basics**
+
+This will explain the function & role, of the numerous Weapon system Classes, available as the Empire.
+
+
+***
+
+* **Laser-Cannons**
+
+***
+Laser-Cannons, are Generalized Energy-Based Weapons, that are middling against shielded targets & armor, but are capable of engaging any threat to a degree.
+They do not suffer disadvantages against Small-grid, but deal very little damage to Large-grid.
+Heavier-Variants, typically improve their raw damage capacity, are still best used against smaller-craft suffering the same penalty.
+Fightercraft Grade Laser-Cannons, do suffer against Large-grid partially due to their typical lower base outputs.
+Standard Masers, of Chiss Design, act as Laser-Cannons.
+
+***
+
+* **Turbolasers**
+
+***
+Turbolasers, are the Anti-Large Energy-Based weapons of the Empire.
+With a slow Firing-Cycle, these weapons while destructive, suffer velocity & slight inaccuracy, making it difficult to target smaller craft - They do however gain Bonuses to their damage value when attacking Large-Grid, and can penetrate non-shielded armor.
+Select Larger Variants, typically gain minor Splash capacities & greater penetration ranges.
+Firing on Smaller-Targets is typically difficult, and is not often worth the Cycle time.
+
+Mega-Masers, of Chiss Design, act as Turbolasers.
+
+***
+
+* **Concussion Missiles**
+
+***
+Concussion Missiles, are Kinetic-Based Ordnance, with tracking capability, best used against smaller-craft.
+With their decent tracking abilities, they can chase down nimble fightercraft, which must keep in motion, to attempt evasion from the missile.
+Against Larger targets, these missiles typically suffer damage loss, and their tracking capabilities slightly wasted.
+
+***
+
+* **Proton Torpedoes**
+
+***
+Proton Torpedoes, are typically Energy-Based Heavy Ordnance with limited tracking, capable of slamming both grid types effectively to a degree; Best results, are against large-grid with only slight negatives for hitting smaller targets damage wise.
+Their tracking Capacity, typically suffers slightly, but their health-pool is inversely larger.
+Starfighters are the most common user, of these Weapons.
+
+***
+
+* **Proton Bombs**
+
+***
+Proton Bombs, are Energy-Based Fightercraft Ordnance, that can't be targeted by Interception-Fire.
+With a crippling de-buff against smaller-targets, the weapons are best served in targeting large-grid ships.
+
+***
+
+* **Mass Drivers**
+
+***
+Mass Drivers are Rarely used Kinetic-Based weaponry, that fire solid-slugs that can bypass enemy shields.
+Smaller Mass Drivers, function as Anti-Air, having a higher-Accuracy at shorter-ranges, with a deadly shield-bypass.
+Larger Mass Drivers, act as Anti-large Kinetics, bypassing shields to impact armor.
+Both Kinds, are capable of Armor Penetration, making them effective at coring out lightly armored ships of any size.
+
+
+***
+
+* **Ion Cannons**
+
+***
+Ion Cannons, are Expensive, but effective Anti-Shield Energy weapons, that also inflict an EMP Effect onto their targets.
+Which can cripple shield-restart times, affect core systems such as engine-power, and even defensive weaponry shutdowns.
+Ion-Cannon Effectiveness, is based on the Platform, Smaller Units have less effect against Large-grids, while Larger Units are less powerful when hitting Small-Grid targets.
+Against Shield Reliant combatants, Ion-Cannons are brutally effective at stripping shields regardless of size.
+Once Shields are offline, their EMP effect, becomes the more dangerous aspect, having barely any hull damage capacity, with complete negation when hitting heavy-armor.

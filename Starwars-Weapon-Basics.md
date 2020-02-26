@@ -41,7 +41,9 @@ Select Larger Variants, typically gain minor Splash capacities & greater penetra
 Firing on Smaller-Targets is typically difficult, and is not often worth the Cycle time.
 
 Mega-Masers, of Chiss Design, act similar to Turbolasers.
+
 Fighter-craft Turbolasers, are less effective at anti-large, but reduce their small-grid de-buff.
+
 Imperial Turbolasers, include numerous Variants, that trade or enhance base stats.
 
 ***

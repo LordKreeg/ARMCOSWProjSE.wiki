@@ -153,3 +153,36 @@ After these 2 Types, the planets differ between amounts of the rest of the commo
 * Requires no Refinement, can be used as fuel upon collection.
 
 ***
+
+
+
+
+## Stablized Proton
+* Energized Material
+* Used in Proton-Based Weapon Creation.
+* Artificial
+- Manufacture-Capable Factions: Imperial, New Republic, CIS, Republic, Sith
+
+***
+
+
+
+
+
+## Stablized Ionic Particles
+* Energized Material
+* Used in the production of Ion-Weaponry.
+* Artificial
+- Manufacture-Capable Factions: Imperial, New Republic, CIS, Republic, Sith
+
+***
+
+
+
+## Metalic Salvage & Technological Salvage & Chemical Salvage
+* Congealed Resource, used in varied production of components instead of their typical resource costs.
+* Created by Rebellion Salvage System, processing Imperial & Neutral Components.
+* Artificial
+
+***
+

@@ -10,7 +10,7 @@ This will explain the function & role, of the numerous Weapon system Classes.
 Pulsewave Weapons, are Early-Days Energy-Weapons, that are partially tailored against Small-grid targets.
 While highly limited in count, they do output decent damage values, but will suffer greatly against Shields.
 Replace these with Laser-Cannons, when you can.
-
+These are only intended to be used by Players, and are built via Space-Engineers Vanilla Components unlike normal.
 
 ***
 
@@ -19,7 +19,9 @@ Replace these with Laser-Cannons, when you can.
 ***
 Laser-Cannons, are Generalized Energy-Based Weapons, that are middling against shielded targets & armor, but are capable of engaging any threat to a degree.
 They do not suffer disadvantages against Small-grid, but deal very little damage to Large-grid.
+
 Heavier-Variants, typically improve their raw damage capacity, are still best used against smaller-craft suffering the same penalty.
+
 Fighter-craft Grade Laser-Cannons, do suffer against Large-grid partially due to their typical lower base outputs.
 
 Standard Masers, of Chiss Design, act close to Laser-Cannons, with minor Differences such as range.
@@ -30,7 +32,9 @@ Standard Masers, of Chiss Design, act close to Laser-Cannons, with minor Differe
 
 ***
 Turbolasers, are the Anti-Large Energy-Based weapons, intended to also act as Anti-Armor weapons, having the best damage when dealing against an Target in Heavy-Armor.
+
 With a slow Firing-Cycle, these weapons while destructive, suffer velocity & slight inaccuracy, making it difficult to target smaller craft - They do however gain Bonuses to their damage value when attacking Large-Grid, and can penetrate non-shielded armor.
+
 Select Larger Variants, typically gain minor Splash capacities & greater penetration ranges.
 Firing on Smaller-Targets is typically difficult, and is not often worth the Cycle time.
 
@@ -45,6 +49,7 @@ Imperial Turbolasers, include numerous Variants, that trade or enhance base stat
 ***
 Concussion Missiles, are Kinetic-Based Ordnance, with tracking capability, best used against smaller-craft.
 With their decent tracking abilities, they can chase down nimble fighter-craft, which must keep in motion, to attempt evasion from the missile.
+
 Against Larger targets, these missiles typically suffer damage loss, and their tracking capabilities slightly wasted.
 
 Some Variants of Concussion Missiles, exchange tracking-effectiveness for damage.
@@ -55,6 +60,7 @@ Some Variants of Concussion Missiles, exchange tracking-effectiveness for damage
 
 ***
 Proton Torpedoes, are typically Energy-Based Heavy Ordnance with limited tracking, capable of slamming both grid types effectively to a degree; Best results, are against large-grid with only slight negatives for hitting smaller targets damage wise.
+
 Their tracking Capacity, typically suffers slightly, but their health-pool is inversely larger.
 Star-fighters are the most common user, of these Weapons.
 
@@ -74,8 +80,10 @@ This Ordnance charges, has an incredibly low velocity compared to other explosiv
 
 ***
 Mass Drivers are Rarely used Kinetic-Based weaponry, that fire solid-slugs that can bypass enemy shields.
+
 Smaller Mass Drivers, function as Anti-Air, having a higher-Accuracy at shorter-ranges, with a deadly shield-bypass.
 Larger Mass Drivers, act as Anti-large Kinetics, bypassing shields to impact armor.
+
 Both Kinds, are capable of Armor Penetration, making them effective at coring out lightly armored ships of any size.
 
 Capital-Grade Mass-Drivers, typically are less effective at targeting smaller-ships.
@@ -89,8 +97,10 @@ Pirates & Mandolorian Vessels, are the most common users of these weapons.
 Ion Cannons, are Expensive, but effective Anti-Shield Energy weapons, that also inflict an EMP Effect onto their targets.
 Which can cripple shield-restart times, affect core systems such as engine-power, and even defensive weaponry shutdowns.
 Ion-Cannon Effectiveness, is based on the Platform, Smaller Units have less effect against Large-grids, while Larger Units are less powerful when hitting Small-Grid targets.
+
 Against Shield Reliant combatants, Ion-Cannons are brutally effective at stripping shields regardless of size.
 Once Shields are offline, their EMP effect, becomes the more dangerous aspect, having barely any hull damage capacity, with complete negation when hitting heavy-armor.
+
 Ion Cannons suffer long Firing Cycles, resulting in them being best used with proper aim.
 
 Moncali Ion-Cannons, are noticeably quicker in their Firing-Cycle, allowing them to Fire more often.

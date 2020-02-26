@@ -1,4 +1,5 @@
 * **Why?**
+
 Lack of Communication, eventually has led, to the Requirement, that if Progress is to be made, that proper organization & cooperation be achieved, or a split, so that there is not "too many cooks in the kitchen".
 This allows all Parties, to still proceed to the same Goal, without hamstringing each other.
 

@@ -9,7 +9,9 @@ This will explain the function & role, of the numerous Weapon system Classes.
 ***
 Pulsewave Weapons, are Early-Days Energy-Weapons, that are partially tailored against Small-grid targets.
 While highly limited in count, they do output decent damage values, but will suffer greatly against Shields.
+
 Replace these with Laser-Cannons, when you can.
+
 These are only intended to be used by Players, and are built via Space-Engineers Vanilla Components unlike normal.
 
 ***

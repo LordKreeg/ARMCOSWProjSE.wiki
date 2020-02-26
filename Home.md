@@ -1,3 +1,7 @@
 ### **Welcome to the ARMCO Starwars Project Rebirth Wiki**
 
-In theory, as this develops, this Wiki, will help answer questions about Gameplay Elements.
+This wiki will contain Information about Gameplay Mechanics, Balance Systems, Progression, and other aspects, as the Project & Wiki develops.
+
+
+***
+

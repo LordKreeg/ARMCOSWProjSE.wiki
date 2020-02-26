@@ -4,6 +4,7 @@
 The Salvage Mechanic, converts unusable components automatically if supplied with them, into 3 kinds of Salvage Resources.
 
 These Resources, can be consumed in Assemblers, instead of regular resources, allowing a more flexible production line.
+
 Typically, these Unusable components are Imperial, if you are using the system as Rebellion.
 
 The Core mechanic, enables ease of stripping ships from battlefields, as it does not need the ability to produce any of the parts, it will convert near all of it, in a one-way process.

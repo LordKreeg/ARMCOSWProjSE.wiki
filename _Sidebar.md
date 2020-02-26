@@ -6,4 +6,6 @@
 
 [Weapon Classes](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starwars-Weapon-Basics)
 
+[Resources (Game)](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starwars-Resources-(In-Game))
+
 ***

@@ -100,6 +100,7 @@ Pirates & Mandolorian Vessels, are the most common users of these weapons.
 ***
 Ion Cannons, are Expensive, but effective Anti-Shield Energy weapons, that also inflict an EMP Effect onto their targets.
 Which can cripple shield-restart times, affect core systems such as engine-power, and even defensive weaponry shutdowns.
+
 Ion-Cannon Effectiveness, is based on the Platform, Smaller Units have less effect against Large-grids, while Larger Units are less powerful when hitting Small-Grid targets.
 
 Against Shield Reliant combatants, Ion-Cannons are brutally effective at stripping shields regardless of size.

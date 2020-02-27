@@ -133,11 +133,11 @@ Some Low-Level Beam-Cannons are used as Anti-Missile-Systems.
 ## **Pulse-Cannons**
 
 ***
-Pulse-Cannons are Plasma-Based Energy weapons, that fire destructive bolts at high velocity with a staggering rate of fire.
+Pulse-Cannons are Plasma-Based Energy weapons, that fire destructive bolts at high velocity with a staggering rate of fire, with a moderate Cycling Period.
 
 Capable of Hull Penetration, these weapons only suffer de-buffs in their damage output, when facing opposite grid-types; Small-Grid suffering damage loss against Large-Grid & Vice-Versa.
 
-Effective at engaging a multitude of situations, Pulse-Cannons suffer primarily in Specialization.
+Fighter-craft Pulse-Cannons act as Analog Heavy-Laser-Cannons, while Large-Grid often act as a Hybrid Between Laser-Cannons & Turbolasers.
 
 ***
 
@@ -146,9 +146,9 @@ Effective at engaging a multitude of situations, Pulse-Cannons suffer primarily 
 ***
 Magnetic Accelerators, are Kinetic-based Anti-Armor weapons, while slower to fire, are comparable to Mass Drivers, with enhanced Accuracy but reduced Burst-Volume.
 
-Capable of Hull & Shield Penetration, these weapons are less effective across grid-sizes and suffer damage reductions against Heavy-Armor.
+Large Turrets are Capable of Hull & Shield Penetration, however are less effective across grid-sizes and suffer damage reductions against Heavy-Armor.
 
-Best used at Long-Range engagements, on large-targets due to their long firing-cycle & few projectiles.
+Fighter-craft Magnetic-Accelerators, downgrade from Full Shield Penetration to Partial-Penetration, losing damage while bypassing Shields, in addition to reductions when hitting Heavy-Armor.
 
 ***
 
@@ -160,7 +160,7 @@ ARC Cannons are Energy-Based Short-Range weapons, capable of surging across mult
 
 They suffer from Short-Range, and are less effective against Heavy-Armor & Large-Grids.
 
-They are excellent at destroying Opposing Fighter craft.
+They are excellent at destroying Opposing Fighter craft, more-so when mounted on such Craft.
 
 ***
 

@@ -65,7 +65,7 @@ Once built, you can now access Weapon components, giving you Imperial [Laser-Can
 
 To Progress Further, Construct an Advanced-Factory, which will use an Tech-Plant to supply additional advanced materials.
 
-[Turbolasers](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starwars-Weapon-Basics#turbolasers)are unlocked at the Advanced-Factory Stage with Tech-Plant support, as are TIE Fighters.
+[Turbolasers](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starwars-Weapon-Basics#turbolasers) are unlocked at the Advanced-Factory Stage with Tech-Plant support, as are TIE Fighters.
 
 
 

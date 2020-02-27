@@ -14,7 +14,7 @@ An New-Republic Player will not be boned, using Turbolasers against an Imperial,
 * Modernized Production (Assembler Speed is Enhanced)
 * Heavy-Armour Access
 * Experimental Weaponry
-* Recycling System
+* [Recycling System](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Recycling-Mechanic)
 
 **Disadvantages**
 * Facility-Based Progression
@@ -32,7 +32,7 @@ An New-Republic Player will not be boned, using Turbolasers against an Imperial,
 * Direct Particle Creation (Ion, Proton)
 * Modernized Production (Assembler Speeds are enhanced)
 * Heavy Armor Access
-* Recycling System
+* [Recycling System](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Recycling-Mechanic)
 
 **Disadvantages**
 * Facility-Based Progression
@@ -47,7 +47,7 @@ An New-Republic Player will not be boned, using Turbolasers against an Imperial,
 * Quick & Dynamic Progression (Can Skip Industrial requirements naturally, using Salvage)
 * Fast Engines
 * Low Costs (Material Costs, are lower than Average)
-* Salvage System
+* [Salvage Mechanic](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Salvage-Mechanic)
 
 **Disadvantages**
 * Limited [Turbolaser](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starwars-Weapon-Basics#turbolasers) Access
@@ -78,12 +78,13 @@ _- Awaiting Baseline, Conceptual_
 **Advantages**
 * Grid-Regeneration (Can Heal Grids naturally without repair yards)
 * Durable Coral-Based Armor
-* Plentiful Partial Shield-Bypass Weapons (Weapon Damage is reduced by shielding, but still penetrate)
-* Availability of Tracking Projectile Weaponry
+* Plentiful [Partial Shield-Bypass Weapons](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starwars-Weapon-Basics#yaret-kor) (Weapon Damage is reduced by shielding, but still penetrate)
+* Availability of [Tracking Projectile Weaponry](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starwars-Weapon-Basics#grutchin)
 * Plentiful Anti-Missile-System Access
+* Terra-forming Biots
 
 **Disadvantages**
-* Isolated Resources (Unable to use Other Resources outside their set)
+* [Isolated Resources](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Bio-Matter-Conversion-System) (Unable to use Other Resources outside their set)
 * Limited Weapon-Ranges
 * Low-Level Energy Supplies (Does not have Large-scale energy storage)
 * Slow Production (Assemblers Suffer reduced output Speed)
@@ -99,11 +100,12 @@ _- Awaiting Baseline, Conceptual_
 
 **Advantages**
 * Sith-Sorcery Weaponry (Unconventional Firepower)
-* Access to [Pulse-Cannon](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starwars-Weapon-Basics#pulse-cannons) Technology
+* Access to [Pulse-Cannon](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starwars-Weapon-Basics#pulse-cannons), [Magnetic-Accelerator](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starwars-Weapon-Basics#magnetic-accelerators), and [ARC-Cannon](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starwars-Weapon-Basics#arc-cannon) Technology
 * Direct Particle Creation (Ion, Proton)
 * Plentiful [Beam Weaponry](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starwars-Weapon-Basics#beam-cannons) Access
 * Sith-Alchemy Technology (Special Armor & Technology Access)
 * Transmutation
+* Terra-forming Technology
 
 **Disadvantages**
 * Facility-Based Progression

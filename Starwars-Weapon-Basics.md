@@ -135,6 +135,26 @@ Capable of Hull Penetration, these weapons only suffer de-buffs in their damage 
 
 ***
 
+## **Magnetic Accelerators**
+
+***
+Magnetic Accelerators, are Kinetic-based Anti-Armor weapons, while slower to fire, are comparable to Mass Drivers, with enhanced Accuracy but reduced Burst-Volume.
+
+Capable of Hull Penetration, these weapons only suffer de-buffs in their damage output, when facing opposite grid-types; Small-Grid suffering damage loss against Large-Grid & Vice-Versa.
+
+***
+
+
+## **ARC Cannon**
+
+***
+ARC Cannons are Energy-Based Short-Range weapons, capable of surging across multiple targets, making them effective at handling groups of targets, and are enhanced with an EMP Effect.
+
+They suffer from Short-Range, and are less effective against Heavy-Armor & Large-Grids.
+
+***
+
+
 
 ## **Yaret-Kor**
 

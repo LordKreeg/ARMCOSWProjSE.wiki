@@ -1,7 +1,7 @@
 **Resources**
 
 The Starwars Project Rebirth, introduces a new set of Resources, across the worlds.
-Each Planet, has a group of these Resources that it uses, each Group contains 1 Basic Metal, and 2-3 Rares.
+Each Planet, has a group of these Resources that it uses, each Group contains a Basic Metal, and 1-4 Rares.
 After these 2 Types, the planets differ between amounts of the rest of the common pool.
 * Basic Metal: This metal is a core element, Planets have 1 Basic Metal only.
 * Rare: This resource is not found on every planet, and has a lower refinery output
@@ -55,6 +55,7 @@ After these 2 Types, the planets differ between amounts of the rest of the commo
 ## Tibanna
 * Weapon Resource
 * Has no present origin outside of Conversion (Missing Planet)
+* Typically used in [Laser-Cannons](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starwars-Weapon-Basics#laser-cannons)
 * Conversion Capable
 
 ***
@@ -62,7 +63,7 @@ After these 2 Types, the planets differ between amounts of the rest of the commo
 
 ##  Hollinium -> Hyperbaride
 * Advanced Weaponry Metal, Later Refined into Hyperbarides
-* Used specifically by Turbolasers
+* Used specifically by [Turbolasers](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starwars-Weapon-Basics#turbolasers)
 * Rare
 * Conversion Capable
 
@@ -141,7 +142,7 @@ After these 2 Types, the planets differ between amounts of the rest of the commo
 
 ## Zersium
 * Basic Metal, used in most Processes, most commonly in ship hulls & most component costs.
-* Some Recipes replace Zersiumwith another basic Metal such as Durasteel.
+* Some Recipes replace Zersium with another basic Metal such as Durasteel.
 
 ***
 
@@ -157,7 +158,7 @@ After these 2 Types, the planets differ between amounts of the rest of the commo
 
 
 
-## Stablized Proton
+## Stabilized Proton
 * Energized Material
 * Used in Proton-Based Weapon Creation.
 * Artificial
@@ -169,7 +170,7 @@ After these 2 Types, the planets differ between amounts of the rest of the commo
 
 
 
-## Stablized Ionic Particles
+## Stabilized Ionic Particles
 * Energized Material
 * Used in the production of Ion-Weaponry.
 * Artificial
@@ -181,7 +182,7 @@ After these 2 Types, the planets differ between amounts of the rest of the commo
 
 ## Metalic Salvage & Technological Salvage & Chemical Salvage
 * Congealed Resource, used in varied production of components instead of their typical resource costs.
-* Created by Rebellion Salvage System, processing Imperial & Neutral Components.
+* Created by [Salvage System](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Salvage-Mechanic), processing Imperial & Neutral Components.
 * Artificial
 
 ***

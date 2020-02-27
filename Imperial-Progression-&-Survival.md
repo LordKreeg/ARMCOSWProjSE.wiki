@@ -53,7 +53,7 @@ Conveyor Networks for the Imperials, involve Conveyor Cables, which do not occup
 
 ***
 
-* Step 5:** Industrial Progression**
+* Step 5:**Industrial Progression**
 ***
 
 Early Day Imperials, will rely on "Light Refinery" units, and expand into 'Light Foundry' units, to refine their stockpiled ores.

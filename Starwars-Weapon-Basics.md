@@ -111,6 +111,10 @@ Ion Cannons suffer long Firing Cycles, resulting in them being best used with pr
 Moncali Ion-Cannons, are noticeably quicker in their Firing-Cycle, allowing them to Fire more often.
 The New Republic, will have Access to multiple Ion-Cannon Variants.
 
+
+***
+
+
 ## **Beam Cannons**
 
 ***

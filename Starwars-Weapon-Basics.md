@@ -110,3 +110,23 @@ Ion Cannons suffer long Firing Cycles, resulting in them being best used with pr
 
 Moncali Ion-Cannons, are noticeably quicker in their Firing-Cycle, allowing them to Fire more often.
 The New Republic, will have Access to multiple Ion-Cannon Variants.
+
+## **Beam Cannons**
+
+***
+Beam Cannons are sustained-fire Energy-Based weaponry, that are typically Anti-Armor Focused.
+
+Power-Hungry, and with shorter-ranges, they are however quite devastating if the beam is kept on target.
+
+Some Low-Level Beam-Cannons are used as Anti-Missile-Systems.
+
+***
+
+## **Pulse-Cannons**
+
+***
+Pulse-Cannons are Plasma-Based Energy weapons, that fire destructive bolts at high velocity with a staggering rate of fire.
+
+Capable of Hull Penetration, these weapons only suffer de-buffs in their damage output, when facing opposite grid-types; Small-Grid suffering damage loss against Large-Grid & Vice-Versa.
+
+***

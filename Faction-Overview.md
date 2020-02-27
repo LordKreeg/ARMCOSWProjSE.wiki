@@ -1,7 +1,7 @@
 **An Overview of the Faction Traits, at Present, in short Form.**
 Asymmetrical Advantages & Disadvantages, as a faction, without limiting Options:
 
-An New-Republic Player will not be boned, using Turbolasers against an Imperial, as an example
+An New-Republic Player will not be boned, using Turbolasers against an Imperial, as not every Imperial Turbolaser is superior, nor in every statistic, as an example.
 
 ***
 ## **Galactic Empire \ Imperials**

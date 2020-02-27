@@ -13,7 +13,7 @@ An New-Republic Player will not be boned, using Turbolasers against an Imperial,
 * Direct Particle Creation (Ion, Proton)
 * Modernized Production (Assembler Speed is Enhanced)
 * Heavy-Armour Access
-* Experimental Weaponry
+* [Experimental Weaponry](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starwars-Weapon-Basics#arc-cannon)
 * [Recycling System](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Recycling-Mechanic)
 
 **Disadvantages**

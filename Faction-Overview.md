@@ -9,7 +9,7 @@ An New-Republic Player will not be boned, using Turbolasers against an Imperial,
 ***
 
 **Advantages:** 
-* Advanced Turbolaser Technology (Enhanced & more Numerous Turbolaser Options)
+* Advanced [Turbolaser](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starwars-Weapon-Basics#turbolasers) Technology (Enhanced & more Numerous [Turbolaser](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starwars-Weapon-Basics#turbolasers) Options)
 * Direct Particle Creation (Ion, Proton)
 * Modernized Production (Assembler Speed is Enhanced)
 * Heavy-Armour Access
@@ -28,7 +28,7 @@ An New-Republic Player will not be boned, using Turbolasers against an Imperial,
 ***
 
 **Advantages**
-* Moncal Ion-Technology (Enhanced Ionic Weaponry)
+* Moncal Ion-Technology (Enhanced [Ion-Weaponry](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starwars-Weapon-Basics#ion-cannons))
 * Direct Particle Creation (Ion, Proton)
 * Modernized Production (Assembler Speeds are enhanced)
 * Heavy Armor Access
@@ -50,7 +50,7 @@ An New-Republic Player will not be boned, using Turbolasers against an Imperial,
 * Salvage System
 
 **Disadvantages**
-* Limited Turbolaser Access
+* Limited [Turbolaser](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starwars-Weapon-Basics#turbolasers) Access
 * Unreliable High-Technology Access (Powerful Technologies are not as easily accessed or even available)
 * No Direct Particle-Creation (Ion, Proton)
 
@@ -61,10 +61,10 @@ An New-Republic Player will not be boned, using Turbolasers against an Imperial,
 
 **Advantages**
 * Flexible Options
-* Special & Unconventional Weaponry Access (Mass-Drivers, Energy-Nets, Mega-Masers)
+* Special & Unconventional Weaponry Access ([Mass-Drivers](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starwars-Weapon-Basics#mass-drivers), Energy-Nets, [Mega-Masers](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starwars-Weapon-Basics#turbolasers))
 
 **Disadvantages**
-* Limited Turbolaser Access (Exception: Chiss Mega-Masers)
+* Limited [Turbolaser](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starwars-Weapon-Basics#turbolasers) Access (Exception: Chiss [Mega-Masers](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starwars-Weapon-Basics#turbolasers))
 * Unreliable High-Technology Access (Powerful Technologies are not as easily accessed or even available)
 * Limited Direct Particle-Creation (Chiss)
 * Limited Armor Options (Exception Mandolorian Beskar)
@@ -87,7 +87,7 @@ _- Awaiting Baseline, Conceptual_
 * Limited Weapon-Ranges
 * Low-Level Energy Supplies (Does not have Large-scale energy storage)
 * Slow Production (Assemblers Suffer reduced output Speed)
-* No Access to Ionic or Proton-Based weaponry. (Can not build their own Ion Cannons, or Proton-based weapons)
+* No Access to [Ionic](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starwars-Weapon-Basics#ion-cannons) or [Proton-Based](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starwars-Weapon-Basics#proton-torpedoes) weaponry.
 * Limited Explosives
 
 
@@ -99,8 +99,9 @@ _- Awaiting Baseline, Conceptual_
 
 **Advantages**
 * Sith-Sorcery Weaponry (Unconventional Firepower)
+* Access to [Pulse-Cannon](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starwars-Weapon-Basics#pulse-cannons) Technology
 * Direct Particle Creation (Ion, Proton)
-* Plentiful Beam Weapon Access
+* Plentiful [Beam Weaponry](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starwars-Weapon-Basics#beam-cannons) Access
 * Sith-Alchemy Technology (Special Armor & Technology Access)
 * Transmutation
 

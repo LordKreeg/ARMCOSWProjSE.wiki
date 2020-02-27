@@ -140,7 +140,7 @@ Capable of Hull Penetration, these weapons only suffer de-buffs in their damage 
 ***
 Magnetic Accelerators, are Kinetic-based Anti-Armor weapons, while slower to fire, are comparable to Mass Drivers, with enhanced Accuracy but reduced Burst-Volume.
 
-Capable of Hull Penetration, these weapons only suffer de-buffs in their damage output, when facing opposite grid-types; Small-Grid suffering damage loss against Large-Grid & Vice-Versa.
+Capable of Hull & Shield Penetration, these weapons are less effective across grid-sizes and suffer damage reductions against Heavy-Armor.
 
 ***
 

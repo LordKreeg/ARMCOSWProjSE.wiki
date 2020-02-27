@@ -4,16 +4,16 @@ List of Available Planets, with Summary & Resource List.
 
 # **Arid**
 A Barren World of deserts, It is most valuable for Base Metals, having Two Basic Metals instead of One.
-Dooninum [Dooninum](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starwars-Resources-(In-Game)#dooninum--durasteel)
-Alum [Alum](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starwars-Resources-(In-Game)#alum)
-Carbonite [Carbonite](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starwars-Resources-(In-Game)#carbonite)
-Lommite [Lomminite](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starwars-Resources-(In-Game)#lommite)
-Guerrerite
-Norax
+* [Dooninum](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starwars-Resources-(In-Game)#dooninum--durasteel)
+* [Alum](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starwars-Resources-(In-Game)#alum)
+* [Carbonite](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starwars-Resources-(In-Game)#carbonite)
+* [Lomminite](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starwars-Resources-(In-Game)#lommite)
+[Guerrerite](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starwars-Resources-(In-Game)#guerrerite)
+[Norax](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starwars-Resources-(In-Game)#norax)
 
-Hollinium
-Exonium
-Rubindum
+[Hollinium](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starwars-Resources-(In-Game)#hollinium---hyperbaride)
+[Exonium](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starwars-Resources-(In-Game)#exonium)
+[Rubindum](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starwars-Resources-(In-Game)#rubindum)
 
 ***
 

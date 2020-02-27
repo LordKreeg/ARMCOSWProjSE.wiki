@@ -64,6 +64,7 @@ A rather large forested Moon of Mandalor, the only system that has Beskar in the
 
 Concordia, is a dangerous world in the Mod, housing spiders, higher gravity, and currently the only source of Beskar.
 Not an Easy start, in the slightest.
+
 **Common**
 
 * [Alum](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starwars-Resources-(In-Game)#alum)

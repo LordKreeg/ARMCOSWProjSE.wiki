@@ -2,6 +2,10 @@
 
 This will explain the function & role, of the numerous Weapon system Classes.
 
+**Not All Classes of Weapon**, are presently Available. This lists all types in Advance.
+
+This is best noted, with Vong & Sith Weaponry.
+
 ***
 
 ## **Pulsewave Blasters\Cannons\Repeaters**

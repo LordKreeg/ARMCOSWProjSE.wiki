@@ -61,11 +61,11 @@ Early Day Imperials, will rely on "Light Refinery" units, and expand into 'Light
 To Progress your available Components, and therefore blocks, You will need to build a Light Factory.
 This 5x2x5 Structure, will provide the full set of basic components, and will allow you to progress further.
 
-Once built, you can now access Weapon components, giving you Imperial Laser-Cannon Turrets, which are more effective than Pulsewave Turrets for Offense & Defense, in addition to no Placement count restrictions.
+Once built, you can now access Weapon components, giving you Imperial [Laser-Cannon](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starwars-Weapon-Basics#laser-cannons) Turrets, which are more effective than [Pulsewave Turrets](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starwars-Weapon-Basics#pulsewave-blasterscannonsrepeaters) for Offense & Defense, in addition to no Placement count restrictions.
 
 To Progress Further, Construct an Advanced-Factory, which will use an Tech-Plant to supply additional advanced materials.
 
-Turbolasers are unlocked at the Advanced-Factory Stage with Tech-Plant support, as are TIE Fighters.
+[Turbolasers](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starwars-Weapon-Basics#turbolasers)are unlocked at the Advanced-Factory Stage with Tech-Plant support, as are TIE Fighters.
 
 
 

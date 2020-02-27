@@ -7,17 +7,18 @@
 ***
 
 **Advantages:** 
-*  Advanced Turbolaser Technology
-*  Direct Particle Creation (Ion, Proton)
-*  Modernized Production
-*  Heavy-Armour Access
+* Advanced Turbolaser Technology (Enhanced & more Numerous Turbolaser Options)
+* Direct Particle Creation (Ion, Proton)
+* Modernized Production (Assembler Speed is Enhanced)
+* Heavy-Armour Access
+* Experimental Weaponry
 * Recycling System
 
 **Disadvantages**
 * Facility-Based Progression
 * Slow Progression Tree
-* Limited Flexibility
-
+* Limited Fighter-Core Assets (Available Fighter-craft Parts, are quite limited in some regard)
+* Heavy Power Costs (Energy Consumption is typically High)
 
 ***
 ## **New Republic**
@@ -25,29 +26,30 @@
 ***
 
 **Advantages**
-* Moncal Ion-Technology
+* Moncal Ion-Technology (Enhanced Ionic Weaponry)
 * Direct Particle Creation (Ion, Proton)
-* Modernized Production
+* Modernized Production (Assembler Speeds are enhanced)
+* Heavy Armor Access
 * Recycling System
 
 **Disadvantages**
 * Facility-Based Progression
 * Limited Access to Large-Scale Power Sources
-
+* Slow Refinement (Refinery Speeds are reduced)
 
 ***
 ## **Rebellion**
 
 ***
 **Advantages**
-* Quick & Dynamic Progression
+* Quick & Dynamic Progression (Can Skip Industrial requirements naturally, using Salvage)
 * Fast Engines
-* Low Costs
+* Low Costs (Material Costs, are lower than Average)
 * Salvage System
 
 **Disadvantages**
 * Limited Turbolaser Access
-* Unreliable High-Technology Access
+* Unreliable High-Technology Access (Powerful Technologies are not as easily accessed or even available)
 * No Direct Particle-Creation (Ion, Proton)
 
 ***
@@ -57,11 +59,11 @@
 
 **Advantages**
 * Flexible Options
-* Special & Unconventional Weaponry Access
+* Special & Unconventional Weaponry Access (Mass-Drivers, Energy-Nets)
 
-**Disadvantages **
+**Disadvantages**
 * Limited Turbolaser Access
-* Unreliable High-Technology Access
+* Unreliable High-Technology Access (Powerful Technologies are not as easily accessed or even available)
 * No Direct Particle-Creation (Ion, Proton)
 * Limited Armor Options (Besides Mandolorians)
 
@@ -72,13 +74,33 @@
 _- Awaiting Baseline, Conceptual_
 
 **Advantages**
-* Grid-Regeneration
+* Grid-Regeneration (Can Heal Grids naturally without repair yards)
 * Durable Armor
-* Plentiful Partial Shield-Bypass Weapons
+* Plentiful Partial Shield-Bypass Weapons (Weapon Damage is reduced by shielding, but still penetrate)
 
 **Disadvantages**
-* Isolated Resources
+* Isolated Resources (Unable to use Other Resources outside their set)
 * Limited Weapon-Ranges
-* Low-Level Energy Supplies
-* Slow Production
-* No Access to Ionic or Proton-Based weaponry.
+* Low-Level Energy Supplies (Does not have Large-scale energy storage)
+* Slow Production (Assemblers Suffer reduced output Speed)
+* No Access to Ionic or Proton-Based weaponry. (Can not build their own Ion Cannons, or Proton-based weapons)
+
+
+***
+## **Sith Empire**
+
+***
+- _Conceptual in Progress_
+**Advantages**
+* Sith-Sorcery Weaponry (Unconventional Firepower)
+* Direct Particle Creation (Ion, Proton)
+* Plentiful Beam Weapon Access
+* Sith-Alchemy Technology (Special Armor & Technology Access)
+* Transmutation
+
+**Disadvantages**
+* Facility-Based Progression
+* Severe Crystal Dependence (Reliant on a constant supply of Crystal Materials)
+* Slow Industry (Refinery & Assembler suffer speed penalties)
+* Expensive (Higher than Average Resource Costs)
+***

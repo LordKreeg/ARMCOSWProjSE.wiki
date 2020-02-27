@@ -44,7 +44,7 @@ A Forest World, blanketed by small meadows & massive forested hills.
 
 Decent Starting World, with standardized gravity, Oxygen, with early-game resources, mid-level fuel and Heavy-Armor access.
 
-**Common **
+**Common**
 
 * [Anthracite](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starwars-Resources-(In-Game)#anthracite)
 * [Dooninum](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starwars-Resources-(In-Game)#dooninum--durasteel)

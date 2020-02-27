@@ -8,13 +8,16 @@ A Barren World of desert terrain, It is most valuable for Base Metals, having Tw
 It is a viable start location, with Access to Traditional Turbolasers, Mid-Level Energy, and Hyperdrives.
 
 Common
+
 * [Dooninum](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starwars-Resources-(In-Game)#dooninum--durasteel)
 * [Alum](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starwars-Resources-(In-Game)#alum)
 * [Carbonite](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starwars-Resources-(In-Game)#carbonite)
 * [Lomminite](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starwars-Resources-(In-Game)#lommite)
 * [Guerrerite](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starwars-Resources-(In-Game)#guerrerite)
 * [Norax](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starwars-Resources-(In-Game)#norax)
+
 Rare
+
 * [Hollinium](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starwars-Resources-(In-Game)#hollinium---hyperbaride)
 * [Exonium](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starwars-Resources-(In-Game)#exonium)
 * [Rubindum](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starwars-Resources-(In-Game)#rubindum)
@@ -27,6 +30,7 @@ A Desert World, known to be incredibly poor in resources, it does not have any r
 Perfect for adventuring onto, to collect Anthracite, for cheap fuel, but little else.
 
 Common
+
 * [Anthracite](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starwars-Resources-(In-Game)#anthracite)
 * [Dooninum](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starwars-Resources-(In-Game)#dooninum--durasteel)
 * [Norax](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starwars-Resources-(In-Game)#norax)
@@ -41,12 +45,15 @@ A Forest World, blanketed by small meadows & massive forested hills.
 Decent Starting World, with standardized gravity, Oxygen, with early-game resources, mid-level fuel and Heavy-Armor access.
 
 Common 
+
 * [Anthracite](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starwars-Resources-(In-Game)#anthracite)
 * [Dooninum](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starwars-Resources-(In-Game)#dooninum--durasteel)
 * [Norax](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starwars-Resources-(In-Game)#norax)
 * [Carbonite](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starwars-Resources-(In-Game)#carbonite)
 * [Lomminite](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starwars-Resources-(In-Game)#lommite)
+
 Rare
+
 * [Phrik](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starwars-Resources-(In-Game)#phrik)
 * [Exonium](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starwars-Resources-(In-Game)#exonium)
 

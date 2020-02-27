@@ -59,3 +59,22 @@ Decent Starting World, with standardized gravity, Oxygen, with early-game resour
 
 ***
 
+# **Concordia**
+A rather large forested Moon of Mandalor, the only system that has Beskar in the Galaxy.
+
+Concordia, is a dangerous world in the Mod, housing spiders, higher gravity, and currently the only source of Beskar.
+Not an Easy start, in the slightest.
+**Common**
+
+* [Alum](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starwars-Resources-(In-Game)#alum)
+* [Carbonite](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starwars-Resources-(In-Game)#carbonite)
+* [Lomminite](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starwars-Resources-(In-Game)#lommite)
+* [Guerrerite](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starwars-Resources-(In-Game)#guerrerite)
+* [Norax](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starwars-Resources-(In-Game)#norax)
+
+**Rare**
+
+* [Beskar](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starwars-Resources-(In-Game)#beskar--mandolorian-iron)
+* [Exonium](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starwars-Resources-(In-Game)#exonium)
+
+***

@@ -134,3 +134,23 @@ Pulse-Cannons are Plasma-Based Energy weapons, that fire destructive bolts at hi
 Capable of Hull Penetration, these weapons only suffer de-buffs in their damage output, when facing opposite grid-types; Small-Grid suffering damage loss against Large-Grid & Vice-Versa.
 
 ***
+
+
+## **Yaret-Kor**
+
+***
+Yaret-Kor, are Plasma-Cannon Analogs, that vary between being close to Laser-Cannon Qualities, and to Turbolaser Qualities.
+
+Some variants, fire plasma balls, others dense-projectiles that can penetrate hull plating.
+
+***
+
+
+## **Grutchin**
+
+***
+Grutchin, are organic Torpedoes, capable of surviving multiple impacts with hulls, penetrating & returning for potentially multiple strikes, with their homing capabilities.
+
+Some variants of Grutchin launchers, are slower but more effective at damaging Larger-targets at the cost of small-grid damage.
+
+***

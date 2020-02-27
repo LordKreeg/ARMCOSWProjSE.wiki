@@ -61,13 +61,13 @@ An New-Republic Player will not be boned, using Turbolasers against an Imperial,
 
 **Advantages**
 * Flexible Options
-* Special & Unconventional Weaponry Access (Mass-Drivers, Energy-Nets)
+* Special & Unconventional Weaponry Access (Mass-Drivers, Energy-Nets, Mega-Masers)
 
 **Disadvantages**
-* Limited Turbolaser Access
+* Limited Turbolaser Access (Exception: Chiss Mega-Masers)
 * Unreliable High-Technology Access (Powerful Technologies are not as easily accessed or even available)
-* No Direct Particle-Creation (Ion, Proton)
-* Limited Armor Options (Besides Mandolorians)
+* Limited Direct Particle-Creation (Chiss)
+* Limited Armor Options (Exception Mandolorian Beskar)
 
 ***
 ## **Yuuzhan Vong**
@@ -77,8 +77,10 @@ _- Awaiting Baseline, Conceptual_
 
 **Advantages**
 * Grid-Regeneration (Can Heal Grids naturally without repair yards)
-* Durable Armor
+* Durable Coral-Based Armor
 * Plentiful Partial Shield-Bypass Weapons (Weapon Damage is reduced by shielding, but still penetrate)
+* Availability of Tracking Projectile Weaponry
+* Plentiful Anti-Missile-System Access
 
 **Disadvantages**
 * Isolated Resources (Unable to use Other Resources outside their set)
@@ -86,6 +88,7 @@ _- Awaiting Baseline, Conceptual_
 * Low-Level Energy Supplies (Does not have Large-scale energy storage)
 * Slow Production (Assemblers Suffer reduced output Speed)
 * No Access to Ionic or Proton-Based weaponry. (Can not build their own Ion Cannons, or Proton-based weapons)
+* Limited Explosives
 
 
 ***
@@ -106,4 +109,5 @@ _- Awaiting Baseline, Conceptual_
 * Severe Crystal Dependence (Reliant on a constant supply of Crystal Materials)
 * Slow Industry (Refinery & Assembler suffer speed penalties)
 * Expensive (Higher than Average Resource Costs)
+* Limited Point-Defense Options
 ***

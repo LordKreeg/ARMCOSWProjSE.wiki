@@ -4,7 +4,7 @@ This will explain the function & role, of the numerous Weapon system Classes.
 
 ***
 
-* **Pulsewave Blasters\Cannons\Repeaters**
+## **Pulsewave Blasters\Cannons\Repeaters**
 
 ***
 Pulsewave Weapons, are Early-Days Energy-Weapons, that are partially tailored against Small-grid targets.
@@ -16,7 +16,7 @@ These are only intended to be used by Players, and are built via Space-Engineers
 
 ***
 
-* **Laser-Cannons**
+## **Laser-Cannons**
 
 ***
 Laser-Cannons, are Generalized Energy-Based Weapons, that are middling against shielded targets & armor, but are capable of engaging any threat to a degree.
@@ -30,7 +30,7 @@ Standard Masers, of Chiss Design, act close to Laser-Cannons, with minor Differe
 
 ***
 
-* **Turbolasers**
+## **Turbolasers**
 
 ***
 Turbolasers, are the Anti-Large Energy-Based weapons, intended to also act as Anti-Armor weapons, having the best damage when dealing against an Target in Heavy-Armor.
@@ -48,7 +48,7 @@ Imperial Turbolasers, include numerous Variants, that trade or enhance base stat
 
 ***
 
-* **Concussion Missiles**
+## **Concussion Missiles**
 
 ***
 Concussion Missiles, are Kinetic-Based Ordnance, with tracking capability, best used against smaller-craft.
@@ -60,7 +60,7 @@ Some Variants of Concussion Missiles, exchange tracking-effectiveness for damage
 
 ***
 
-* **Proton Torpedoes**
+## **Proton Torpedoes**
 
 ***
 Proton Torpedoes, are typically Energy-Based Heavy Ordnance with limited tracking, capable of slamming both grid types effectively to a degree; Best results, are against large-grid with only slight negatives for hitting smaller targets damage wise.
@@ -70,7 +70,7 @@ Star-fighters are the most common user, of these Weapons.
 
 ***
 
-* **Proton Bombs**
+## **Proton Bombs**
 
 ***
 Proton Bombs, are Energy-Based Fighter-craft Ordnance, that can't be targeted by Interception-Fire.
@@ -80,7 +80,7 @@ This Ordnance charges, has an incredibly low velocity compared to other explosiv
 
 ***
 
-* **Mass Drivers**
+## **Mass Drivers**
 
 ***
 Mass Drivers are Rarely used Kinetic-Based weaponry, that fire solid-slugs that can bypass enemy shields.
@@ -95,7 +95,7 @@ Pirates & Mandolorian Vessels, are the most common users of these weapons.
 
 ***
 
-* **Ion Cannons**
+## **Ion Cannons**
 
 ***
 Ion Cannons, are Expensive, but effective Anti-Shield Energy weapons, that also inflict an EMP Effect onto their targets.

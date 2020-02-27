@@ -133,7 +133,7 @@ After these 2 Types, the planets differ between amounts of the rest of the commo
 
 ## Lignan
 * Advanced Crystal
-* Used in [Advanced Energy Weaponry.](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starwars-Weapon-Basics#pulse-cannons).
+* Used in [Advanced Energy Weaponry](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starwars-Weapon-Basics#pulse-cannons).
 * Rare
 
 ***

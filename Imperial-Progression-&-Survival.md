@@ -7,7 +7,7 @@ If you're on a large Grid, your Survival Kit analog, will be the "Micro Factory"
 
 Regardless of name, these two Blocks, provide an entry-level spawn point, Resource Conversion, and can make the first Components, of the Project.
 
-These two blocks, are most notably able to be built with vanilla Space-Engineers Components, and are of the few blocks able to switch between the resources & component sets.
+These two blocks, are most notably able to be built with vanilla Space-Engineers Components, and are of the few blocks able to switch between the [resources](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starwars-Resources-(In-Game))& component sets.
 
 Imperials can build "Mass Assembler" units, to upgrade this capacity later on.
 

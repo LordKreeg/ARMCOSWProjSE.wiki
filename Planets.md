@@ -79,3 +79,24 @@ Not an Easy start, in the slightest.
 * [Exonium](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starwars-Resources-(In-Game)#exonium)
 
 ***
+
+
+# **Hoth**
+A frosted Ice-Ball, Hoth is still being developed, and has Vanilla resources "Silver", "Magnesium" "Gold" & "Platinum", Soon to be replaced.
+
+It is likely to be a viable start location.
+
+**Common**
+
+* [Dooninum](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starwars-Resources-(In-Game)#dooninum--durasteel)
+* [Carbonite](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starwars-Resources-(In-Game)#carbonite)
+* [Lomminite](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starwars-Resources-(In-Game)#lommite)
+* [Norax](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starwars-Resources-(In-Game)#norax)
+* ?
+
+**Rare**
+* ?
+* ?
+* ?
+
+***

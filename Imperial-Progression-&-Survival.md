@@ -13,23 +13,23 @@ Imperials can build "Mass Assembler" units, to upgrade this capacity later on.
 * Step 2: **Resource Conversion**
 ***
 
-One of the main benefits of the Project Survival kits, is the ability to convert Space-Engineer Resources such as Iron, into their Starwars Analog; In this case, Iron to Durasteel.
+One of the main benefits of the Project Survival kits, is the ability to convert Space-Engineer Resources such as Iron, into their Starwars Analog; In this case, Iron to [Durasteel](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starwars-Resources-(In-Game)#dooninum--durasteel).
 The reverse is also possible , To access this system, open the Survival Kit (or Micro-Factory), and enter the Assembler Menu.
 From here, select the 2nd Build Tab, now you can see the available conversions. 
-I suggest converting into Durasteel, but not to convert Uranium to Exonium, until much later, as you can't use Exonium until much later, unlike Uranium; Keep in mind, this IS reverse-able.
+I suggest converting into [Durasteel](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starwars-Resources-(In-Game)#dooninum--durasteel), but not to convert Uranium to [exonium](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starwars-Resources-(In-Game)#exonium), until much later, as you can't use [exonium](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starwars-Resources-(In-Game)#exonium) until much later, unlike Uranium; Keep in mind, this IS reverse-able.
 
 ***
 
 * Step 3: **Power Generation**
 ***
 
-The Imperials, have access to several forms of Early Game power options: Solar, Hydrogen, a Coal Analog, and Synthetic Fuels - You can find the early game Power Suppliers, by their name of "Generator", while Mid-Tier & Higher are called "Reactors"
+The Imperials, have access to several forms of Early Game power options: Solar, Hydrogen, a [Coal Analog](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starwars-Resources-(In-Game)#anthracite), and [Synthetic Fuels](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starwars-Resources-(In-Game)#synthetic-fuel) - You can find the early game Power Suppliers, by their name of "Generator", while Mid-Tier & Higher are called "Reactors"
 If you are on an Ice-based World, unlike Vanilla Space-Engineers, you will be most efficiently served by a Hydrogen Based power supply.
-If you are on a Moon, Anthracite (Coal Analog), which can be found on the surface usually, will provide a stable early power supply.
+If you are on a Moon, [Coal](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starwars-Resources-(In-Game)#anthracite), which can be found on the surface usually, will provide a stable early power supply.
 If you are in Space or have found no other supply sources, Solar can be expanded for Passive Energy intake.
-Synthetic Fuels, can also be created, in absence of other fuels, and is used by some machines later on, that are not as limited as early game Generators.
+[Synthetic Fuels](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starwars-Resources-(In-Game)#synthetic-fuel), can also be created, in absence of other fuels, and is used by some machines later on, that are not as limited as early game Generators.
 
-Mid Tier options, Include Exonium Reactors, while Late Game involve Hypermatter Reactors.
+Mid Tier options, Include [Exonium](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starwars-Resources-(In-Game)#exonium) Reactors, while Late Game involve Hypermatter Reactors.
 Hypermatter is collected via Passive Farming Arrays, most benefited by sheer number, as it stored as a Gas, large numbers of Tanks are suggested.
 
 ***

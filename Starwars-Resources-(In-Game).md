@@ -160,7 +160,7 @@ After these 2 Types, the planets differ between amounts of the rest of the commo
 
 ## Stabilized Proton
 * Energized Material
-* Used in Proton-Based Weapon Creation.
+* Used in [Proton-Torpedo's](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starwars-Weapon-Basics#proton-torpedoes) & [Proton Bombs](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starwars-Weapon-Basics#proton-bombs).
 * Artificial
 - Manufacture-Capable Factions: Imperial, New Republic, CIS, Republic, Sith
 
@@ -172,7 +172,7 @@ After these 2 Types, the planets differ between amounts of the rest of the commo
 
 ## Stabilized Ionic Particles
 * Energized Material
-* Used in the production of Ion-Weaponry.
+* Used in the production of [Ion-Weaponry](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starwars-Weapon-Basics#ion-cannons).
 * Artificial
 - Manufacture-Capable Factions: Imperial, New Republic, CIS, Republic, Sith
 

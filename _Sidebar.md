@@ -11,4 +11,6 @@
 
 [Game Mechanics](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Game-Mechanics)
 
+[Available Planets](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Planets)
+
 ***

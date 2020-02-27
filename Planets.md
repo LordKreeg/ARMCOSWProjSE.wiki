@@ -3,7 +3,9 @@ List of Available Planets, with Summary & Resource List.
 ***
 
 # **Arid**
-A Barren World of deserts, It is most valuable for Base Metals, having Two Basic Metals instead of One.
+A Barren World of desert terrain, It is most valuable for Base Metals, having Two Basic Metals instead of One.
+
+It is a viable start location, with Access to Traditional Turbolasers, Mid-Level Energy, and Hyperdrives.
 * [Dooninum](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starwars-Resources-(In-Game)#dooninum--durasteel)
 * [Alum](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starwars-Resources-(In-Game)#alum)
 * [Carbonite](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starwars-Resources-(In-Game)#carbonite)
@@ -19,6 +21,8 @@ A Barren World of deserts, It is most valuable for Base Metals, having Two Basic
 
 # **Tatooine**
 A Desert World, known to be incredibly poor in resources, it does not have any rare types.
+
+Perfect for adventuring onto, to collect Anthracite, for cheap fuel, but little else.
 
 Anthracite
 Dooninum

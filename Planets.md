@@ -100,3 +100,29 @@ It is likely to be a viable start location.
 * ?
 
 ***
+
+
+# **Drakar**
+An Incomplete Sith Planet, it is Zersium based unlike most worlds.
+
+It is under development, and is not a suggested starter world - Once developed, it should be viable for Sith locations.
+But will be incredibly harsh to Non-Sith for a starting location, due to the nature of the planet.
+
+**Common**
+
+* [Zersium](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starwars-Resources-(In-Game)#zersium)
+* [Alum](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starwars-Resources-(In-Game)#alum)
+* [Carbonite](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starwars-Resources-(In-Game)#carbonite)
+* [Lomminite](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starwars-Resources-(In-Game)#lommite)
+* [Guerrerite](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starwars-Resources-(In-Game)#guerrerite)
+* [Norax](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starwars-Resources-(In-Game)#norax)
+
+**Rare**
+
+* _Shraki_
+* _Zalfaric_
+* [Rubindum](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starwars-Resources-(In-Game)#rubindum)
+* [Exonium](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starwars-Resources-(In-Game)#exonium)
+
+***
+

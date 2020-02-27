@@ -133,6 +133,8 @@ Pulse-Cannons are Plasma-Based Energy weapons, that fire destructive bolts at hi
 
 Capable of Hull Penetration, these weapons only suffer de-buffs in their damage output, when facing opposite grid-types; Small-Grid suffering damage loss against Large-Grid & Vice-Versa.
 
+Effective at engaging a multitude of situations, Pulse-Cannons suffer primarily in Specialization.
+
 ***
 
 ## **Magnetic Accelerators**
@@ -142,15 +144,19 @@ Magnetic Accelerators, are Kinetic-based Anti-Armor weapons, while slower to fir
 
 Capable of Hull & Shield Penetration, these weapons are less effective across grid-sizes and suffer damage reductions against Heavy-Armor.
 
+Best used at Long-Range engagements, on large-targets due to their long firing-cycle & few projectiles.
+
 ***
 
 
-## **ARC Cannon**
+## **ARC Cannons**
 
 ***
 ARC Cannons are Energy-Based Short-Range weapons, capable of surging across multiple targets, making them effective at handling groups of targets, and are enhanced with an EMP Effect.
 
 They suffer from Short-Range, and are less effective against Heavy-Armor & Large-Grids.
+
+They are excellent at destroying Opposing Fighter craft.
 
 ***
 
@@ -163,6 +169,8 @@ Yaret-Kor, are Plasma-Cannon Analogs, that vary between being close to Laser-Can
 
 Some variants, fire plasma balls, others dense-projectiles that can penetrate hull plating.
 
+Due to their near required usage, Vong will be typically armed with at least one kind of Yaret-Kor.
+
 ***
 
 
@@ -172,5 +180,7 @@ Some variants, fire plasma balls, others dense-projectiles that can penetrate hu
 Grutchin, are organic Torpedoes, capable of surviving multiple impacts with hulls, penetrating & returning for potentially multiple strikes, with their homing capabilities.
 
 Some variants of Grutchin launchers, are slower but more effective at damaging Larger-targets at the cost of small-grid damage.
+
+Grutchin, are best treated as Ordnance, akin to Concussion Missiles & Proton-Torpedoes, for the Vong.
 
 ***

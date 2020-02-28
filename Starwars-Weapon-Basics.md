@@ -15,10 +15,10 @@ This is best noted, with Vong & Sith Weaponry.
 * [Proton-Bomb](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starwars-Weapon-Basics#proton-bombs)
 * [Mass-Driver](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starwars-Weapon-Basics#mass-drivers)
 * [Ion-Cannon](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starwars-Weapon-Basics#ion-cannons)
-* [Beam Cannon](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starwars-Weapon-Basics#beam-cannons)
+* [Beam-Cannon](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starwars-Weapon-Basics#beam-cannons)
 * [Pulse-Cannon](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starwars-Weapon-Basics#pulse-cannons)
 * [Magnetic-Accelerator](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starwars-Weapon-Basics#magnetic-accelerators)
-* [ARC Cannon](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starwars-Weapon-Basics#arc-cannons)
+* [ARC-Cannon](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starwars-Weapon-Basics#arc-cannons)
 * [Yaret-Kor (Vong Plasma)](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starwars-Weapon-Basics#yaret-kor)
 * [Grutchin (Vong Torpedo)](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starwars-Weapon-Basics#grutchin)
 

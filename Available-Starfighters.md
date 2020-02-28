@@ -1,7 +1,7 @@
 
 ***
 
-# **Available Starfighters**
+**Starfighters**
 
 These are the Star-fighters presently Logged as available in Rebirth, at the time of the last update of this Page: 28\02\2020
 

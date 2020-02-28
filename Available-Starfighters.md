@@ -5,6 +5,13 @@
 
 These are the Star-fighters presently Logged as available in Rebirth, at the time of the last update of this Page: 28\02\2020
 
+**Index**
+* [New Republic](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Available-Starfighters#new-republic)
+* [Rebellion](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Available-Starfighters#rebellion)
+* [Empire](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Available-Starfighters#imperial)
+* [Neutral](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Available-Starfighters#neutral)
+* [Sith Empire](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Available-Starfighters#sith-empire)
+
 ***
 ## **New Republic**
 

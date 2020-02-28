@@ -10,7 +10,7 @@ This is best noted, with Vong & Sith Weaponry.
 * [Pulsewave](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starwars-Weapon-Basics#pulsewave-blasterscannonsrepeaters)
 * [Laser-Cannon](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starwars-Weapon-Basics#laser-cannons)
 * [Turbolaser](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starwars-Weapon-Basics#turbolasers)
-* [Concussion Missile](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starwars-Weapon-Basics#concussion-missiles)
+* [Concussion-Missile](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starwars-Weapon-Basics#concussion-missiles)
 * [Proton-Torpedo](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starwars-Weapon-Basics#proton-torpedoes)
 * [Proton-Bomb](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starwars-Weapon-Basics#proton-bombs)
 * [Mass-Driver](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starwars-Weapon-Basics#mass-drivers)

@@ -1,0 +1,54 @@
+
+***
+
+# **Available Starfighters**
+
+These are the Star-fighters presently Logged as available in Rebirth, at the time of the last update of this Page: 28\02\2020
+
+***
+## **New Republic**
+
+***
+
+* [E-Wing](https://steamcommunity.com/sharedfiles/filedetails/?id=2009104523)
+* [H-60 Tempest](https://steamcommunity.com/sharedfiles/filedetails/?id=2009104947) 
+* [Rz2 A-Wing](https://steamcommunity.com/sharedfiles/filedetails/?id=1966990028)
+
+***
+## **Rebellion**
+
+***
+
+Rebellion is presently Paused, and has no Starfighter Core in Rebirth. 
+
+Visit The Other ARMCO Starwars Mods, to access a Y-Wing, X-Wing, and A-Wing, designed by Spacebar & Several Blueprint makers such as Primo, Blinky, RedMustache.
+
+***
+## **Imperial**
+
+***
+
+* [TIE Fighter](https://steamcommunity.com/sharedfiles/filedetails/?id=1393650484)
+* [TIE HQ (High Quality)](https://steamcommunity.com/sharedfiles/filedetails/?id=2000667561)
+* [TIE Bomber](https://steamcommunity.com/sharedfiles/filedetails/?id=1401339954)
+* [TIE Interceptor](https://steamcommunity.com/sharedfiles/filedetails/?id=1393646718)
+* [TIE Droid](https://steamcommunity.com/sharedfiles/filedetails/?id=1401188010)
+* [TIE Hunter](https://steamcommunity.com/sharedfiles/filedetails/?id=1543223390)
+* [TIE Advanced-V1](https://steamcommunity.com/sharedfiles/filedetails/?id=1544501782)
+* [TIE Interceptor (Missile)](https://steamcommunity.com/sharedfiles/filedetails/?id=1460860039)
+* [Mining Guild TIE](https://steamcommunity.com/sharedfiles/filedetails/?id=1405501567)
+
+***
+## **Neutral**
+
+***
+
+* [Clawcraft (Chiss)](https://steamcommunity.com/sharedfiles/filedetails/?id=1875119431)
+
+***
+## **Sith Empire**
+
+***
+* [Shadow Droid (Dark Empire Era)](https://steamcommunity.com/sharedfiles/filedetails/?id=1646568704)
+
+***

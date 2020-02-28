@@ -13,4 +13,6 @@
 
 [Available Planets](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Planets)
 
+[Available Starfighters](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Available-Starfighters)
+
 ***

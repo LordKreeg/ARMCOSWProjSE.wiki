@@ -2,7 +2,7 @@
 
 This wiki will contain Information about Gameplay Mechanics, Balance Systems, Progression, and other aspects, as the Project & Wiki develops.
 
-![](https://steamuserimages-a.akamaihd.net/ugc/770617831429805152/A00888EE5E1DDC4ED088C40422D2244C258AE036)
+
 
 
 ***

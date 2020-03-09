@@ -6,11 +6,11 @@
 These are the Stations, Platforms & Static-structure classed-objects presently Logged as available in Rebirth, at the time of the last update of this Page: 08\03\2020
 
 **Index**
-* [New Republic](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Available-Frigates-&-Corvettes#new-republic)
-* [Rebellion](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Available-Frigates-&-Corvettes#rebellion)
-* [Empire](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Available-Frigates-&-Corvettes#imperial)
-* [Neutral](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Available-Frigates-&-Corvettes#neutral)
-* [Sith Empire](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Available-Frigates-&-Corvettes#sith-empire)
+* [New Republic](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Available-Stations-&-Platforms#new-republic)
+* [Rebellion](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Available-Stations-&-Platforms#rebellion)
+* [Empire](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Available-Stations-&-Platforms#imperial)
+* [Neutral](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Available-Stations-&-Platforms#neutral)
+* [Sith Empire](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Available-Stations-&-Platforms#sith-empire)
 
 ***
 ## **New Republic**

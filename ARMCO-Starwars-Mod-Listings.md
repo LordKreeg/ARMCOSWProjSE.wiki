@@ -7,7 +7,7 @@ There is no quality loss, between Associated Mods & regular Mods by the listing.
 
 ***
 
-# **ARMCO Starwars Rebirth Core Mods **
+# **ARMCO Starwars Rebirth Core Mods**
 
 ***
 Core Mods, are created by the Project Team of Rebirth Directly, and primarily the providers of Core Features, or functions.

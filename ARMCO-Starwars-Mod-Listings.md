@@ -23,6 +23,20 @@ An example is of the Master-File.
 * [Neutral Add-On](https://steamcommunity.com/sharedfiles/filedetails/?id=2000078453)
 * [TIE Independency (Not Needed, with Imperial Installed)](https://steamcommunity.com/sharedfiles/filedetails/?id=1880433727)
 
+
+### [Chipstix213](https://steamcommunity.com/profiles/76561198218051264)
+* https://steamcommunity.com/sharedfiles/filedetails/?id=2059981473
+
+
+### [Meridius_IX / Lucas](https://steamcommunity.com/id/meridius_ix)
+* Eventual AI Section
+
+### [Nekro](https://steamcommunity.com/profiles/76561198127672047)
+* CIS Contributor 
+
+### ?
+* 
+
 ***
 
 # **ARMCO Starwars Rebirth Associated Mods**

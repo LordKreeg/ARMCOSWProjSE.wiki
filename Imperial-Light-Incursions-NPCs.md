@@ -48,7 +48,11 @@ Later on, with increased player threat scores, the Guild will automatically begi
 
 Hostile Reputation with the Guild, will eventually allow them to field Patrol Ships, as a rare encounter, assuming high threat.
 
-Their weaponry is limited to Laser Cannons, making them quite easy to handle for well-armed Pirates or Rebels.
+**Notes;**
+* Their weaponry is limited to Laser Cannons, making them quite easy to handle for well-armed Pirates or Rebels.
+* Speeder Bikes are fragile.
+* Numerous Spawns are unarmed entirely.
+* Haulers are space-only, Shuttles are planet-only.
 
 ***
 
@@ -61,6 +65,11 @@ Providing Space-Bound Shuttlecraft & Haulers, carrying Processed resources & Com
 The Trade Federation in these regions, hires mercenaries to protect their shipments on occasion.
 Their poorly armed craft present additional raiding targets, with little security. 
 
+**Notes;**
+* These are more rare than Mining Guild Spawns.
+* Turrets are limited to Laser-Cannons.
+* Only certain Spawns have Escort Fighters.
+
 ***
 
 
@@ -70,6 +79,11 @@ The KKED, provides rare encounters to high-threat players, fielding TIE Droids &
 Outside of these Carriers, KKED is absent from these regions, however, the Droid Swarms are far-ranging once released.
 
 They present, a smaller-scale invasion, having a large aggression range, when spawned.
+
+**Notes;**
+* TIE Droids will be less durable than those encountered in Ashes.
+* Turrets are limited to Anti-Missile & Anti-Fighter Laser-Cannons.
+* Encountered in Space & Planet Environments.
 
 ***
 
@@ -82,7 +96,11 @@ Fielding small numbers of Uglies & Stolen Clawcraft, their presence is limited t
 
 In practice, the Black Sun act as a constant source of regular space-bound pirates, with the larger ships offering an optional challenge.
 
-
+**Notes;**
+* There are no Concussion Missiles, only Laser-Cannons on these Versions of the Nebulons.
+* Uglies have been stripped of Concussion Missiles.
+* Nebulons are under-armed compared to Ashes' Nebulons.
+* They only spawn in Space.
 
 ***
 
@@ -93,5 +111,8 @@ In practice, the Black Sun act as a constant source of regular space-bound pirat
 The Hutts, under the Leadership of Jabba, field small numbers of shuttles, with luxuries on-board. 
 While Rare, the shuttles, are a boon of rare resources if pirated.
 
+**Notes;**
+* The Shuttles are considerably fast.
+* These Shuttles unlike the Guild , spawn in Space, and only Space, instead of Haulers.
 
 ***

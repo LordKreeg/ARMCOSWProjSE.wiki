@@ -16,10 +16,11 @@ This does not remove or replace the Imperial-Incursions' Version of any of these
 
 Mining Guild, Neutral Entity
 
-**Weaponry:** Limited to Laser Cannons.
 **The Guild** begin Neutral, with their armed Variants requiring Negative Reputation.
 Supplying Planet-Based Caches for early-game (which vanish after a point) resource raids, the Guild over time becomes Defensive, fielding a reactive-defense using their limited Guild TIE Fighters.
 At the harshest Reputation, high threat targets will cause Relays to spawn, causing Guild TIE Raids.
+
+**Weaponry:** Limited to Laser Cannons.
 
 * Provides Early Game Planet Opponents, Targets, and similar.
 * Fields Cargo Haulers, Shuttles, as escorted Encounters.
@@ -48,11 +49,12 @@ At the harshest Reputation, high threat targets will cause Relays to spawn, caus
 
 Blacksun , Hostile Pirates
 
-**Weaponry:** Laser Cannons, Turbolasers, Concussion Missiles, Proton Torpedoes, Slug Throwers.
-
 **Black Sun** Begin Hostile, their more dangerous variants requiring Negative Reputation.
 Early game, they suffer from fragile unorthodox Uglies, but over time switch over to more dangerous fightercraft fielding plentiful Elite types.
 Their larger Encounters are very static, featuring only small corvettes until their singular Frigate type.
+
+**Weaponry:** Laser Cannons, Turbolasers, Concussion Missiles, Proton Torpedoes, Slug Throwers.
+
 
 * Forms the Early Game Encounters in Space.
 * Fields Vengeance Frigates, Corvettes, as Large Elites.
@@ -78,10 +80,10 @@ Their larger Encounters are very static, featuring only small corvettes until th
 
 Hutts, Neutral Traders & Pirates.
 
-**Weaponry:** Limited to Laser Cannons, Concussion Missiles, Ion Cannons.
-
 **The Hutts** begin Neutral, with their aggressive Variants requiring Negative Reputation.
 If Hostile, their Vaksai &  Rihxyrk Provide a reliable screening, while their Hapan Mercs' become dangerous.
+
+**Weaponry:** Limited to Laser Cannons, Concussion Missiles, Ion Cannons.
 
 * Split between Planets & Space.
 * Fields Vaksai Starfighters, as Fodder.
@@ -106,6 +108,8 @@ If Hostile, their Vaksai &  Rihxyrk Provide a reliable screening, while their Ha
 
 
 ## Imperial Warlord
+
+Imperial Warlord , Rogue Armies
 
 **The Imperial Warlords**, provides a diverse Imperial opponent for both Republic & Remnant Aligned Players.
 Their Fightercraft typically are their weak point, fielding mostly fragile craft with limited access to elites.
@@ -136,6 +140,8 @@ Warlord begins Hostile, with their larger Variants requiring Negative Reputation
 
 ## Imperial Resurgence
 
+Resurgence, Sith Threat
+
 **The Imperial Resurgence**, Uncommon Late-Game Hostile. Requires Relation with Either Remnant or Republic.
 They provide an more difficult Imperial threat, fielding the now rarer Imperial Elite in easier to access methods.
 In Addition, Resurgence, fields Devastators & TIE Droids presenting these dangerous Legends to battle.
@@ -164,6 +170,8 @@ In Addition, Resurgence, fields Devastators & TIE Droids presenting these danger
 ***
 
 ## Imperial Remnant
+
+Remnant, Major Power
 
 **The Imperial Remnant**, Acts as Primary Ally & Enemy Option: Enemy of the New Republic.
 Destroying New-Republic Assets, provides an Reputation Increase.
@@ -196,6 +204,8 @@ Their starfighter Core, fields large numbers of Fodder starfighters, but with a 
 
 
 ## New Republic
+
+Republic, Major Power
 
 **The New Republic**, Acts as Primary Ally & Enemy Option: Enemy of the Imperial Remnant.
 Destroying Imperial Remnant Assets, provides an Reputation Increase.

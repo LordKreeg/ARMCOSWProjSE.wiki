@@ -17,7 +17,7 @@ This does not remove or replace the Imperial-Incursions' Version of any of these
 Mining Guild, Neutral Entity
 
 **Weaponry:** Limited to Laser Cannons.
-The Guild begin Neutral, with their armed Variants requiring Negative Reputation.
+**The Guild** begin Neutral, with their armed Variants requiring Negative Reputation.
 Supplying Planet-Based Caches for early-game (which vanish after a point) resource raids, the Guild over time becomes Defensive, fielding a reactive-defense using their limited Guild TIE Fighters.
 At the harshest Reputation, high threat targets will cause Relays to spawn, causing Guild TIE Raids.
 
@@ -49,7 +49,8 @@ At the harshest Reputation, high threat targets will cause Relays to spawn, caus
 Blacksun , Hostile Pirates
 
 **Weaponry:** Laser Cannons, Turbolasers, Concussion Missiles, Proton Torpedoes, Slug Throwers.
-Black Sun Begin Hostile, their more dangerous variants requiring Negative Reputation.
+
+**Black Sun** Begin Hostile, their more dangerous variants requiring Negative Reputation.
 Early game, they suffer from fragile unorthodox Uglies, but over time switch over to more dangerous fightercraft fielding plentiful Elite types.
 Their larger Encounters are very static, featuring only small corvettes until their singular Frigate type.
 
@@ -78,7 +79,8 @@ Their larger Encounters are very static, featuring only small corvettes until th
 Hutts, Neutral Traders & Pirates.
 
 **Weaponry:** Limited to Laser Cannons, Concussion Missiles, Ion Cannons.
-Hutts begin Neutral, with their aggressive Variants requiring Negative Reputation.
+
+**The Hutts** begin Neutral, with their aggressive Variants requiring Negative Reputation.
 If Hostile, their Vaksai &  Rihxyrk Provide a reliable screening, while their Hapan Mercs' become dangerous.
 
 * Split between Planets & Space.
@@ -105,7 +107,7 @@ If Hostile, their Vaksai &  Rihxyrk Provide a reliable screening, while their Ha
 
 ## Imperial Warlord
 
-Imperial Warlords, provides a diverse Imperial opponent for both Republic & Remnant Aligned Players.
+**The Imperial Warlords**, provides a diverse Imperial opponent for both Republic & Remnant Aligned Players.
 Their Fightercraft typically are their weak point, fielding mostly fragile craft with limited access to elites.
 The larger engagements, their diverse line-up presents a large degree of flexibility in combat. 
 
@@ -134,9 +136,11 @@ Warlord begins Hostile, with their larger Variants requiring Negative Reputation
 
 ## Imperial Resurgence
 
-Imperial Resurgence, Uncommon Late-Game Hostile. Requires Relation with Either Remnant or Republic.
+**The Imperial Resurgence**, Uncommon Late-Game Hostile. Requires Relation with Either Remnant or Republic.
 They provide an more difficult Imperial threat, fielding the now rarer Imperial Elite in easier to access methods.
 In Addition, Resurgence, fields Devastators & TIE Droids presenting these dangerous Legends to battle.
+
+**Weaponry:** No Restrictions.
 
 * Fields TIE Droids in bulk, as Fodder.
 * Fields Devastators, ISDs , as Heavies.
@@ -161,14 +165,17 @@ In Addition, Resurgence, fields Devastators & TIE Droids presenting these danger
 
 ## Imperial Remnant
 
-Imperial Remnant, Acts as Primary Ally & Enemy Option: Enemy of the New Republic.
+**The Imperial Remnant**, Acts as Primary Ally & Enemy Option: Enemy of the New Republic.
 Destroying New-Republic Assets, provides an Reputation Increase.
 As Positive Reputation Goes up, Encounter options go Down, presently more chances for hostile factions to spawn.
 As an Enemy, their Rigid Doctrine provides limited variation in their larger assets, with limited elites.
+Their starfighter Core, fields large numbers of Fodder starfighters, but with a higher number of Interceptors deployed.
+
+**Weaponry:** No Restrictions.
 
 * Fields ISDs, as Heavies.
 * Fields Corvettes (Carracks, Lancers),Imperial Customs Frigates & other Frigates as Large Elites.
-* Fields TIE Fighters,TIE Interceptors, A9 Vigilance Interceptors, I7 Howlrunners, as Fodder, with large amounts of Interceptors.
+* Fields TIE Fighters,TIE Interceptors, A9 Vigilance Interceptors, I7 Howlrunners, as Fodder.
 * Fields TIE Avengers, Preybird-class Starfighters, TIE Hunters, as Fightercraft Elites.
 * Fields TIE Maulers & Marauders, Hover Tanks as Ground Encounters.
 * Fields Golan I Platforms, Mining Stations, Resupply Stations, Supply Depots, as Static Space Encounters. 
@@ -190,11 +197,13 @@ As an Enemy, their Rigid Doctrine provides limited variation in their larger ass
 
 ## New Republic
 
-New Republic, Acts as Primary Ally & Enemy Option: Enemy of the Imperial Remnant.
+**The New Republic**, Acts as Primary Ally & Enemy Option: Enemy of the Imperial Remnant.
 Destroying Imperial Remnant Assets, provides an Reputation Increase.
 As Positive Reputation Goes up, Encounter options go Down, presently more chances for hostile factions to spawn.
 As an Enemy, their modernized Fleet Protocols & Rebellion assets, present a large array of Ships & fightercraft.
 Unlike the Remnant, their Starfighter core launches fewer but more dangerous starfighters for their Fodder roles.
+
+**Weaponry:** No Restrictions.
 
 * Fields MC140 Scythe-class', MC80 Star-Cruisers, MC30c Frigates, Imperial Customs Frigates, as Heavies.
 * Fields X-Wing 170's, RZ-2 A-Wing's, E-Wing's, H60-Wing's, Y-Wings, as Space Fodder.

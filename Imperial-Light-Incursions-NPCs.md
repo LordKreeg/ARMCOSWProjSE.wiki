@@ -8,23 +8,25 @@ They do not field Crawlers, but do field aggressive Speeder Bikes without Dropsh
 
 This lighter presence, is by nature, and is shared by most of the NPC Factions in Incursions; The heaviest encounter, is the Blacksun's Vengeance Frigate in Space.
 
+You are encouraged to enjoy Planets, with their limited NPC activity, past defensive Guild Units & delayed aggression
+
 ***
 
 **Factions;**
-Mining Guild Operations
-Trade Federation
-KDY-Korriban-Engineering-Division
-Black Sun
-Hutt Cartel
+* [Mining Guild Operations](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Imperial-Light-Incursions-NPCs#mining-guild-operations)
+* [Trade Federation](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Imperial-Light-Incursions-NPCs#trade-federation)
+* [KDY-Korriban-Engineering-Division](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Imperial-Light-Incursions-NPCs#kdy-korriban-engineering-division)
+* [Black Sun](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Imperial-Light-Incursions-NPCs#black-sun)
+* [Hutt Cartel](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Imperial-Light-Incursions-NPCs#hutt-cartel)
 
 **Warmongers \ Permanently Hostile**
-Mining Guild Operations
-KDY-Korriban-Engineering-Division
-Black Sun
+* [Mining Guild Operations](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Imperial-Light-Incursions-NPCs#mining-guild-operations)
+* [KDY-Korriban-Engineering-Division](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Imperial-Light-Incursions-NPCs#kdy-korriban-engineering-division)
+* [Black Sun](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Imperial-Light-Incursions-NPCs#black-sun)
 
 **Neutral Parties**
-Hutt Cartel
-Trade Federation
+* [Hutt Cartel](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Imperial-Light-Incursions-NPCs#hutt-cartel)
+* [Trade Federation](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Imperial-Light-Incursions-NPCs#trade-federation)
 
 
 ***

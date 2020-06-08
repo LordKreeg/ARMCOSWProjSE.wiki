@@ -10,13 +10,13 @@ This lighter presence, is by nature, and is shared by most of the NPC Factions i
 
 You are encouraged to enjoy Planets, with their limited NPC activity, past defensive Guild Units & delayed aggression.
 
-**This Encounter mod, is being re-worked, to ensure a more lax gameplay, the following details this.
+**This Encounter mod, is being re-worked, to ensure a more lax gameplay, the following details this.**
 
-Previously, this mod attempted to escalate, it will soon, instead have a more defensive focus on the few attackers.
+**Previously, this mod attempted to escalate, it will soon, instead have a more defensive focus on the few attackers.**
 
-The Guild will be scaled back, away from large-targets, with the Relays acting as the most severe & rare thing.
+**The Guild will be scaled back, away from large-targets, with the Relays acting as the most severe & rare thing.**
 
-Black Sun, will scale-back, from Vengeance Frigates to Nebulon-Bs as their Upper end - Vengeance is Moved to Ashes.**
+**Black Sun, will scale-back, from Vengeance Frigates to Nebulon-Bs as their Upper end - Vengeance is Moved to Ashes.**
 
 ***
 

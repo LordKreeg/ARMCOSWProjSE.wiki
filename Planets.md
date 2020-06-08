@@ -87,7 +87,8 @@ Not an Easy start, in the slightest.
 
 
 # **Hoth**
-A frosted Ice-Ball, Hoth is still being developed, and has Vanilla resources "Silver", "Magnesium" "Gold" & "Platinum", Soon to be replaced.
+A frosted Ice-Ball, Hoth holds an Icy starting option, providing Hyperdrive & Exonium capabilities.
+It does however lack in proper turbolaser access.
 
 It is likely to be a viable start location.
 
@@ -97,12 +98,12 @@ It is likely to be a viable start location.
 * [Carbonite](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starwars-Resources-(In-Game)#carbonite)
 * [Lomminite](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starwars-Resources-(In-Game)#lommite)
 * [Norax](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starwars-Resources-(In-Game)#norax)
-* ?
+* [Guerrerite](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starwars-Resources-(In-Game)#guerrerite)
 
 **Rare**
-* ?
-* ?
-* ?
+* [Exonium](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starwars-Resources-(In-Game)#exonium)
+* [Rubindum](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starwars-Resources-(In-Game)#rubindum)
+
 
 ***
 

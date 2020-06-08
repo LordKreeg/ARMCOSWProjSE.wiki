@@ -10,6 +10,33 @@ This does not remove or replace the Imperial-Incursions' Version of any of these
 **Note: Ashes is in Production, these are the General Concepts.**
 **Which will be updated & Expanded, to detail the Encounter types, as production is done.**
 
+**Factions:**
+* [Mining Guild](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Ashes-Of-The-Empire-NPCs#mining-guild)
+* [Black-Sun Pirates](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Ashes-Of-The-Empire-NPCs#black-sun)
+* [Hutt Cartel](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Ashes-Of-The-Empire-NPCs#hutt-cartel)
+* [Warlords](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Ashes-Of-The-Empire-NPCs#imperial-warlord)
+* [Dark Empire](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Ashes-Of-The-Empire-NPCs#imperial-resurgence)
+* [Imperial Remnant](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Ashes-Of-The-Empire-NPCs#imperial-remnant)
+* [New Republic](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Ashes-Of-The-Empire-NPCs#new-republic)
+
+
+***
+
+
+**Major Alignment \ Opposed Factions**
+* [Imperial Remnant](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Ashes-Of-The-Empire-NPCs#imperial-remnant)
+* [New Republic](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Ashes-Of-The-Empire-NPCs#new-republic)
+
+**Neutral Parties**
+* [Hutt Cartel](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Ashes-Of-The-Empire-NPCs#hutt-cartel)
+* [Mining Guild](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Ashes-Of-The-Empire-NPCs#mining-guild)
+
+**Warmongers \ Permanently Hostile**
+* [Warlords](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Ashes-Of-The-Empire-NPCs#imperial-warlord)
+* [Dark Empire](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Ashes-Of-The-Empire-NPCs#imperial-resurgence)
+* [Black-Sun Pirates](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Ashes-Of-The-Empire-NPCs#black-sun)
+
+
 ***
 
 ## Mining Guild

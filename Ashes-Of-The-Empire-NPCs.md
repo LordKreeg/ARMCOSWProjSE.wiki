@@ -29,7 +29,9 @@ At the harshest Reputation, high threat targets will cause Relays to spawn, caus
 * Fields Crawlers as Elite Ground Encounters.
 * Fields Mining Platforms, Boring Platforms, Relay Towers, Supply Caches, as Static Ground Encounters.
 * Fields Orbital Mines as Static Space Encounters.
-	**Notes**
+
+**Notes**
+
 * Only Relays, Orbital Mines,  Mining & Boring Platforms field Guild TIEs.
 * Only Specific Dropships field Speeders.
 * Crawlers Field Distress Beacons, to spawn Guild TIE Reinforcements.
@@ -57,6 +59,8 @@ Their larger Encounters are very static, featuring only small corvettes until th
 * Fields 'Uglies', Vaksai Starfighters, as Fodder.
 * Fields Orbital Pirate Stations, Pirate Dens, Racket Stations , as Static Encounters in Space.
 	
+**Notes**
+
 * Vengeance Frigates Field Clawcraft & Vipers, but not Preybirds. Vengeance Frigates do not field 'Uglies'.
 * Elites are Fielded from Pirate Stations & Pirate Dens.
 * Racket Stations can not field Elites.
@@ -83,6 +87,7 @@ If Hostile, their Vaksai &  Rihxyrk Provide a reliable screening, while their Ha
 * Fields Slaveships, Trade Convey Shuttles, Battle Dragons, Nova class battle cruisers, as Large Elites.
 * Fields Trade Posts, Slaver Hubs, Militant Stations, Hapan Relays, Hutt Checkpoints, Black Markets, as Static Encounters.
 
+**Notes**
 	
 * Trade Posts, do not field Elites, and are slow to field Vaksai.
 * Slaveships & Slaver Hubs, field Vipers as a special elite.
@@ -113,6 +118,8 @@ Warlord begins Hostile, with their larger Variants requiring Negative Reputation
 * Fields Preybird class Starfighters as Starfighter Elites.
 * Fields Orbital Prisons, Weapons Platforms, Supply Depots, as Static Encounters.
 	
+**Notes**
+
 * Battle Dragons field Pirate Fighters.
 * Elites only spawn from Heavies.
 * Prisons field Howlrunners instead of TIEs or Uglies'.
@@ -120,6 +127,54 @@ Warlord begins Hostile, with their larger Variants requiring Negative Reputation
 * Supply Depots, field Bulk Cruiser Reinforcements when Triggered.
 * Weapons Platforms, Field Preybirds, unlike typical non-heavy encounters.
 * Warlords do not use Reinforcement Beacons.
+
+
+***
+
+
+## Imperial Resurgence
+
+
+Imperial Resurgence, Uncommon Late-Game Hostile. Requires Relation with Either Remnant or Republic.
+	Fields TIE Droids in bulk, as Fodder.
+	Fields Devastators, ISDs , as Heavies.
+	Fields Modular Cruisers, Immobilizer 418 cruisers, Frigates as Large Elites.
+	Fields Royal Interceptors, TIE Avengers, TIE Defenders, TIE Phantoms, TIE Hunters, as Fighter Elites, Shadow Droids in Consideration.
+	Fields Golan I Platforms, Hypervelocity Platforms, Factory Ships, Sith Temples, as Static Space Encounters.
+
+
+**Notes**
+
+Royal Interceptors are fielded by Sith Temples as their sole Elites.
+	TIE Defenders are fielded by ISDs.
+	TIE Phantoms spawn via Reinforcement beacons and at Factory Ships.
+	Modular Cruisers, do not field Elite Starfighters, they field higher numbers of Droids.
+	TIE Hunters are fielded during Ambushes.
+	Golan Platforms field TIE Avengers as their Primary Elite, and are protected by an Modular Cruiser.
+	Factory Ships, include Special Minefield Layer Droids, and field TIE Phantoms as Elite Spawns in addition to Avengers. 
+	Hypervelocity Platforms, protection units include TIE Defenders but do not field additional TIE Defenders.
+	Devastators, are protected by 3 Light Corvettes, and a swarm of TIE Droids.
+
+
+***
+
+## 
+
+
+**Notes**
+
+
+
+
+***
+
+
+## 
+
+
+**Notes**
+
+
 
 
 ***

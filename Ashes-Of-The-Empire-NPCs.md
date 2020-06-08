@@ -134,47 +134,85 @@ Warlord begins Hostile, with their larger Variants requiring Negative Reputation
 
 ## Imperial Resurgence
 
-
 Imperial Resurgence, Uncommon Late-Game Hostile. Requires Relation with Either Remnant or Republic.
-	Fields TIE Droids in bulk, as Fodder.
-	Fields Devastators, ISDs , as Heavies.
-	Fields Modular Cruisers, Immobilizer 418 cruisers, Frigates as Large Elites.
-	Fields Royal Interceptors, TIE Avengers, TIE Defenders, TIE Phantoms, TIE Hunters, as Fighter Elites, Shadow Droids in Consideration.
-	Fields Golan I Platforms, Hypervelocity Platforms, Factory Ships, Sith Temples, as Static Space Encounters.
+They provide an more difficult Imperial threat, fielding the now rarer Imperial Elite in easier to access methods.
+In Addition, Resurgence, fields Devastators & TIE Droids presenting these dangerous Legends to battle.
 
+* Fields TIE Droids in bulk, as Fodder.
+* Fields Devastators, ISDs , as Heavies.
+* Fields Modular Cruisers, Immobilizer 418 cruisers, Frigates as Large Elites.
+* Fields Royal Interceptors, TIE Avengers, TIE Defenders, TIE Phantoms, TIE Hunters, as Fighter Elites, Shadow Droids in Consideration.
+* Fields Golan I Platforms, Hypervelocity Platforms, Factory Ships, Sith Temples, as Static Space Encounters.
 
 **Notes**
 
-Royal Interceptors are fielded by Sith Temples as their sole Elites.
-	TIE Defenders are fielded by ISDs.
-	TIE Phantoms spawn via Reinforcement beacons and at Factory Ships.
-	Modular Cruisers, do not field Elite Starfighters, they field higher numbers of Droids.
-	TIE Hunters are fielded during Ambushes.
-	Golan Platforms field TIE Avengers as their Primary Elite, and are protected by an Modular Cruiser.
-	Factory Ships, include Special Minefield Layer Droids, and field TIE Phantoms as Elite Spawns in addition to Avengers. 
-	Hypervelocity Platforms, protection units include TIE Defenders but do not field additional TIE Defenders.
-	Devastators, are protected by 3 Light Corvettes, and a swarm of TIE Droids.
+* Royal Interceptors are fielded by Sith Temples as their sole Elites.
+* TIE Defenders are fielded by ISDs.
+* TIE Phantoms spawn via Reinforcement beacons and at Factory Ships.
+* Modular Cruisers, do not field Elite Starfighters, they field higher numbers of Droids.
+* TIE Hunters are fielded during Ambushes.
+* Golan Platforms field TIE Avengers as their Primary Elite, and are protected by an Modular Cruiser.
+* Factory Ships, include Special Minefield Layer Droids, and field TIE Phantoms as Elite Spawns in addition to Avengers. 
+* Hypervelocity Platforms, protection units include TIE Defenders but do not field additional TIE Defenders.
+* Devastators, are protected by 3 Light Corvettes, and a swarm of TIE Droids.
 
 
 ***
 
-## 
+## Imperial Remnant
+
+Imperial Remnant, Acts as Primary Ally & Enemy Option: Enemy of the New Republic.
+Destroying New-Republic Assets, provides an Reputation Increase.
+As Positive Reputation Goes up, Encounter options go Down, presently more chances for hostile factions to spawn.
+As an Enemy, their Rigid Doctrine provides limited variation in their larger assets, with limited elites.
+
+* Fields ISDs, as Heavies.
+* Fields Corvettes (Carracks, Lancers),Imperial Customs Frigates & other Frigates as Large Elites.
+* Fields TIE Fighters,TIE Interceptors, A9 Vigilance Interceptors, I7 Howlrunners, as Fodder, with large amounts of Interceptors.
+* Fields TIE Avengers, Preybird-class Starfighters, TIE Hunters, as Fightercraft Elites.
+* Fields TIE Maulers & Marauders, Hover Tanks as Ground Encounters.
+* Fields Golan I Platforms, Mining Stations, Resupply Stations, Supply Depots, as Static Space Encounters. 
 
 
 **Notes**
 
-
+* A9's are spawned instead of TIE Interceptors at Mining Stations & Resupply Stations.
+* TIE Interceptors & A9's spawn from any Frigate, with Golan I's favoring TIE Interceptors.
+* TIE Avengers are restricted to ISD & Galon spawns.
+* TIE Hunters spawn via Reinforcement beacons, and guard Supply Depots.
+* Supply Depots, have an Imperial Customs Frigate attached to their Defensive Units.
+* Golan Platforms, are protected by 2 Corvettes, and field TIE Avengers as primary Elites.
+* Resupply Stations, are protected by & field A9 Interceptors with no Elite Spawns.
 
 
 ***
 
 
-## 
+## New Republic
 
+New Republic, Acts as Primary Ally & Enemy Option: Enemy of the Imperial Remnant.
+Destroying Imperial Remnant Assets, provides an Reputation Increase.
+As Positive Reputation Goes up, Encounter options go Down, presently more chances for hostile factions to spawn.
+As an Enemy, their modernized Fleet Protocols & Rebellion assets, present a large array of Ships & fightercraft.
+Unlike the Remnant, their Starfighter core launches fewer but more dangerous starfighters for their Fodder roles.
+
+* Fields MC140 Scythe-class', MC80 Star-Cruisers, MC30c Frigates, Imperial Customs Frigates, as Heavies.
+* Fields X-Wing 170's, RZ-2 A-Wing's, E-Wing's, H60-Wing's, Y-Wings, as Space Fodder.
+* Fields K-Wings, B-Wings, TIE Interceptors, as starfighter Elites.
+* Fields Orbital Relays, Patrol Stations, Supply Depots, Mining Facilities, Resupply Stations, Defense Grids, Republic Checkpoints, as Static Space Encounters.
+* Fields Warrior-class Gunships, Sacheen-class Light Escorts, Marauder-class Corvettes, DP20 Frigates, MC30c Frigates, as Large Elites.
 
 **Notes**
 
-
+* X-Wings act as Patrol units, E-Wings act as Primary fighter
+* TIE Interceptors are Rare, encountered only as fielded by Heavies.
+* A Republic Customs Frigate(Imperial Customs), is attached to 'Republic Checkpoint' Encounters.
+* Patrol Stations, Field X-Wings & A-Wings, instead of typical E-Wing spawns, with few reinforcement numbers.
+* Supply Depot Reinforcements, always include Warrior Class Gunships with E-Wing support.
+* Defense Grids, field a high number of E-Wings, with defensive RZ-2 A-Wings & a single Sacheen.
+* MC30c Frigates field Y-Wings & A-Wings instead of typical E-Wing units.
+* Resupply Stations field only A-Wings, with no Elite spawns.
+* Republic Reinforcement Beacons, field E-Wings.
 
 
 ***

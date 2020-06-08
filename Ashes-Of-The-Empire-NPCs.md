@@ -54,7 +54,7 @@ At the harshest Reputation, high threat targets will cause Relays to spawn, caus
 * Provides Early Game Planet Opponents, Targets, and similar.
 * Fields Cargo Haulers, Shuttles, as escorted Encounters.
 * Fields No starfighters, as fightercraft Elites.
-* Fields [Guild TIEs](https://steamcommunity.com/sharedfiles/filedetails/?id=1405501567),as Fightercraft , However Launches are uncommon.
+* Fields [Guild TIEs](https://steamcommunity.com/sharedfiles/filedetails/?id=1405501567), as Fightercraft , However Launches are uncommon.
 * Fields Speeders, as Ground Fodder, launched via Dropships.
 * Fields Crawlers as Elite Ground Encounters.
 * Fields Mining Platforms, Boring Platforms, Relay Towers, Supply Caches, as Static Ground Encounters.
@@ -89,16 +89,15 @@ Their larger Encounters are very static, featuring only small corvettes until th
 
 * Forms the Early Game Encounters in Space.
 * Fields Vengeance Frigates, [Corvettes](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Available-Frigates-&-Corvettes), as Large Elites.
-* Fields Viper Starfighters, [Clawcraft](https://steamcommunity.com/sharedfiles/filedetails/?id=1875119431), Rihkxyrk Assault Fighters, Skipray Blastboats, Preybird class Starfighters, as  Fightercraft Elites.
+* Fields Viper Starfighters, [Clawcraft](https://steamcommunity.com/sharedfiles/filedetails/?id=1875119431), Rihkxyrk Assault Fighters, Skipray Blastboats, Preybird-class Starfighters, as  Fightercraft Elites.
 * Fields 'Uglies', Vaksai Starfighters, as Fodder.
 * Fields Orbital Pirate Stations, Pirate Dens, Racket Stations , as Static Encounters in Space.
 	
 **Notes**
 
 * Vengeance Frigates Field [Clawcraft](https://steamcommunity.com/sharedfiles/filedetails/?id=1875119431) & Vipers, but not Preybirds. Vengeance Frigates do not field 'Uglies'.
-* Elites are Fielded from Pirate Stations & Pirate Dens.
 * Racket Stations can not field Elites.
-* Pirate Dens, can not field [Clawcraft](https://steamcommunity.com/sharedfiles/filedetails/?id=1875119431)or Rihkxyrk Assault Fighters.
+* Pirate Dens, can not field [Clawcraft](https://steamcommunity.com/sharedfiles/filedetails/?id=1875119431) or Rihkxyrk Assault Fighters.
 * Pirate Stations favor Vaksai for Fielding Fodder, and do not field [Clawcraft](https://steamcommunity.com/sharedfiles/filedetails/?id=1875119431) Elites.
 * Pirate Reinforcement Beacons, field Viper Starfighters.
 
@@ -145,17 +144,18 @@ Imperial Warlord , Rogue Armies
 
 **The Imperial Warlords**, provides a diverse Imperial opponent for both Republic & Remnant Aligned Players.
 
-Their Fightercraft typically are their weak point, fielding mostly fragile craft with limited access to elites.
+Their Fightercraft are typically their weak point, fielding mostly fragile craft with limited access to elites.
 
 The larger engagements, their diverse line-up presents a large degree of flexibility in combat. 
 
 **Weaponry:** [Laser Cannons](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starwars-Weapon-Basics#laser-cannons), [Ion-Cannons](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starwars-Weapon-Basics#ion-cannons), [Concussion-Missiles](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starwars-Weapon-Basics#concussion-missiles), [Turbolasers](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starwars-Weapon-Basics#turbolasers), [Slug Throwers](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starwars-Weapon-Basics#mass-drivers), [Proton-Torpedoes](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starwars-Weapon-Basics#proton-torpedoes), [Beam-Cannons](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starwars-Weapon-Basics#beam-cannons).
+
 Warlord begins Hostile, with their larger Variants requiring Negative Reputation.
 
 * Fields ISDs, Vengeance [Frigates](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Available-Frigates-&-Corvettes), Torpedo Spheres, as Heavies.
 * Fields Battle Dragons, Carracks, Lancers, 'Dreadnaughts' , Bulk Cruisers, as Large Elites.
 * Fields [TIE Fighters](https://steamcommunity.com/sharedfiles/filedetails/?id=2000667561), Uglies, Pirate Fighters, I7 Howlrunner as Fodder.
-* Fields Preybird class Starfighters as Starfighter Elites.
+* Fields Preybird-class Starfighters as Starfighter Elites.
 * Fields Orbital Prisons, Weapons Platforms, Supply Depots, as Static Encounters.
 	
 **Notes**

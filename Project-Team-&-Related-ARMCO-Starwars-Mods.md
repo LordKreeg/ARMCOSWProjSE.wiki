@@ -2,16 +2,15 @@ This Page will list Mods by Authors of ARMCO, related to Starwars, Project Mods,
 
 This page is manually updated, so if there is a Missing ARMCO Mod, let us know.
 
-There is no quality loss, between Associated Mods & regular Mods by the listing.
+Mods not created by the Core Team, are still viable Mods, regardless of Age. They are simply not directly accounted for, by Core Team Mods.
 
 
 ***
 
-# **ARMCO Starwars Rebirth Core Mods**
+# **ARMCO Starwars Rebirth Core Team**
 
 ***
-Core Mods, are created by the Project Team of Rebirth Directly, and primarily the providers of Core Features, or functions.
-An example is of the Master-File.
+The Core Team, are those directly working with the Project Plans, and are following the concept, directly working with Members of the Core Team & Management. 
 
 ### Kreeg
 * [Master-File (Core of Project)](https://steamcommunity.com/sharedfiles/filedetails/?id=1817426174)
@@ -22,39 +21,48 @@ An example is of the Master-File.
 * [New Republic Mod](https://steamcommunity.com/sharedfiles/filedetails/?id=1966980136)
 * [Neutral Add-On](https://steamcommunity.com/sharedfiles/filedetails/?id=2000078453)
 * [TIE Independency (Not Needed, with Imperial Installed)](https://steamcommunity.com/sharedfiles/filedetails/?id=1880433727)
+* Project Manager
 
 
 ### [Chipstix213](https://steamcommunity.com/profiles/76561198218051264)
 * https://steamcommunity.com/sharedfiles/filedetails/?id=2059981473
+* Contributor 
 
 
 ### [Meridius_IX / Lucas](https://steamcommunity.com/id/meridius_ix)
 * Eventual AI Section
 
 ### [Nekro](https://steamcommunity.com/profiles/76561198127672047)
-* CIS Contributor 
+* Pending CIS Contributor 
 
 ### [Pastras](https://steamcommunity.com/profiles/76561198100806208)
-* Beautiful Character Modder
+* Beautiful Character Modder (Unknown where he went)
 
 ### [OwendB](https://steamcommunity.com/id/owendebree)
 * Pending Direct Files
 
+
+### [The_Default_Trash_Bag](https://steamcommunity.com/profiles/76561198115526336)
+* Pending Contributor 
+
+
+### [Yuna](https://steamcommunity.com/profiles/76561198064879668)
+* Pending Contributor 
+
+### Jouster
+* Pending CIS Contributor
+
 ***
-
-# **ARMCO Starwars Rebirth Associated Mods**
-
-***
-Associated Mods, are mods accounted for, by the Project Team of Rebirth, and are cooperating directly.
-
-***
-
-* Kreeg has been Too busy, presently, and there isn't any in a live state to link.
 
 # **ARMCO Starwars Mods**
 
 ***
-These are Mods, produced by ARMCO Authors, related to Starwars, but are not cooperating or associated with Rebirth.
+
+# ARMCO Associated Starwars Mods 
+
+***
+
+These are Mods, produced by ARMCO Authors, related to Starwars, but are not cooperating or associated with Rebirth Team work.
 
 ### Spacebar
 * [X-Wing Kit](https://steamcommunity.com/sharedfiles/filedetails/?id=1457376670)
@@ -68,9 +76,13 @@ These are Mods, produced by ARMCO Authors, related to Starwars, but are not coop
 
 ### Player_907
 * [E-Wing Engine WIP](https://steamcommunity.com/sharedfiles/filedetails/?id=1395238683)
+* Inactive
 
 ### NordicFerrum
 * [Star Wars Corellian Engineering Corporation Mod Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=1462729009)
+* Inactive.
 
 ### Enenra
 * [LCD Wanted Posters](https://steamcommunity.com/sharedfiles/filedetails/?id=1824039794)
+* Audio Master, Assisted with Audio for Project & Unrelated Mods.
+* Plugin Development for Blender, You should check them out.

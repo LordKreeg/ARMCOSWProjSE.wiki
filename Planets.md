@@ -69,7 +69,7 @@ Decent Starting World, with standardized gravity, Oxygen, with early-game resour
 In-Progress. A rough world, one of the many Planets known as Bastian prior to their final stop.
 
 Decent Imperial Starter World, fielding multiple fuel-based power sources, and access to advanced armor & weaponry.
-However, it suffers under 3x gravity, with low wind levels, with slight oxygen capabilities.
+However, it suffers under 2x Local-Gravity, with low wind levels, with slight oxygen capabilities.
 
 **Common**
 

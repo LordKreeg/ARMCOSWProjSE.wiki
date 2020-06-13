@@ -64,6 +64,30 @@ Decent Starting World, with standardized gravity, Oxygen, with early-game resour
 
 ***
 
+# **Bastian**
+In-Progress. A rough world, one of the many Planets known as Bastian prior to their final stop.
+
+Decent Imperial Starter World, fielding multiple fuel-based power sources, and access to advanced armor & weaponry.
+However, it suffers under 3x gravity, with low wind levels, with slight oxygen capabilities.
+
+**Common**
+
+* [Anthracite](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starwars-Resources-(In-Game)#anthracite)
+* [Dooninum](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starwars-Resources-(In-Game)#dooninum--durasteel)
+* [Norax](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starwars-Resources-(In-Game)#norax)
+* [Carbonite](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starwars-Resources-(In-Game)#carbonite)
+* [Lomminite](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starwars-Resources-(In-Game)#lommite)
+
+**Rare**
+
+* [Phrik](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starwars-Resources-(In-Game)#phrik)
+* [Exonium](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starwars-Resources-(In-Game)#exonium)
+* [Rubindum](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starwars-Resources-(In-Game)#rubindum)
+
+***
+
+
+
 # **Concordia**
 A rather large forested Moon of Mandalor, the only system that has Beskar in the Galaxy.
 

@@ -66,8 +66,8 @@ Decent Starting World, with standardized gravity, Oxygen, with early-game resour
 
 ***
 
-# **Bastian**
-In-Progress. A rough world, one of the many Planets known as Bastian prior to their final stop.
+# **Bastian** (Not yet Released)
+An Icey world, one of the many Planets known as Bastian prior to their final stop.
 
 Decent Imperial Starter World, fielding multiple fuel-based power sources, and access to advanced armor & weaponry.
 However, it suffers under 2x Local-Gravity, with low wind levels, with slight oxygen capabilities.
@@ -158,7 +158,7 @@ But will be incredibly harsh to Non-Sith for a starting location, due to the nat
 
 ***
 
-# **CeSai**
+# **CeSai** (Not yet Released)
 A Forest World, forever lost in an Endless Autumn.
 
 Decent Starting World, with standardized gravity, Oxygen, with early-game resources, it differs from most forests with a high metal concentration instead of carbonite.

@@ -181,6 +181,30 @@ Decent Starting World, with standardized gravity, Oxygen, with early-game resour
 
 
 
+# **Cei**
+A Frozen World, with a thin skimming of oxygen, Cei buries its own deposits deep within the mostly frozen interior, leaving pockets of stone & ore hundreds of meters into the permafrost.
+
+However, Wind is a viable power source, as is hydrogen, due to the plentiful Ice & potent wind.
+
+
+It is a partially-difficult start location, with Access to Turbolasers & Hyperdrives.
+
+**Common**
+
+* [Dooninum](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starwars-Resources-(In-Game)#dooninum--durasteel)
+* [Carbonite](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starwars-Resources-(In-Game)#carbonite)
+* [Lomminite](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starwars-Resources-(In-Game)#lommite)
+* [Guerrerite](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starwars-Resources-(In-Game)#guerrerite)
+* [Norax](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starwars-Resources-(In-Game)#norax)
+
+**Rare**
+
+* [Hollinium](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starwars-Resources-(In-Game)#hollinium---hyperbaride)
+* [Rubindum](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starwars-Resources-(In-Game)#rubindum)
+
+***
+
+
 
 ***
 

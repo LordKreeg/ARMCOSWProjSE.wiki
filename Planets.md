@@ -6,6 +6,7 @@ List of Available Planets, with Summary & Resource List.
 * [Concordia](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Planets#concordia)
 * [Hoth](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Planets#hoth)
 * [Drakar](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Planets#drakar)
+* [CeSai](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Planets#cesai)
 ***
 
 # **Arid**

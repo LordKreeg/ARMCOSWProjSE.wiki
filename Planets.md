@@ -7,6 +7,7 @@ List of Available Planets, with Summary & Resource List.
 * [Hoth](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Planets#hoth)
 * [Drakar](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Planets#drakar)
 * [CeSai](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Planets#cesai)
+* [Cei](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Planets#cei)
 ***
 
 # **Arid**
@@ -181,7 +182,7 @@ Decent Starting World, with standardized gravity, Oxygen, with early-game resour
 
 
 
-# **Cei**
+# **Cei** (Not yet Released)
 A Frozen World, with a thin skimming of oxygen, Cei buries its own deposits deep within the mostly frozen interior, leaving pockets of stone & ore hundreds of meters into the permafrost.
 
 However, Wind is a viable power source, as is hydrogen, due to the plentiful Ice & potent wind.

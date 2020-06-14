@@ -157,3 +157,31 @@ But will be incredibly harsh to Non-Sith for a starting location, due to the nat
 
 ***
 
+# **CeSai**
+A Forest World, forever lost in an Endless Autumn.
+
+Decent Starting World, with standardized gravity, Oxygen, with early-game resources, it differs from most forests with a high metal concentration instead of carbonite.
+
+**Common**
+
+* [Anthracite](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starwars-Resources-(In-Game)#anthracite)
+* [Dooninum](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starwars-Resources-(In-Game)#dooninum--durasteel)
+* [Norax](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starwars-Resources-(In-Game)#norax)
+* [Guerrerite](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starwars-Resources-(In-Game)#guerrerite)
+* [Carbonite](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starwars-Resources-(In-Game)#carbonite)
+* [Lomminite](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starwars-Resources-(In-Game)#lommite)
+
+**Rare**
+
+* [Rubindum](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starwars-Resources-(In-Game)#rubindum)
+* [Exonium](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starwars-Resources-(In-Game)#exonium)
+
+***
+
+
+
+
+***
+
+
+

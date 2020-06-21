@@ -20,6 +20,7 @@ These are the Star-fighters presently Logged as available in Rebirth, at the tim
 * [E-Wing](https://steamcommunity.com/sharedfiles/filedetails/?id=2009104523)
 * [H-60 Tempest](https://steamcommunity.com/sharedfiles/filedetails/?id=2009104947) 
 * [Rz2 A-Wing](https://steamcommunity.com/sharedfiles/filedetails/?id=1966990028)
+* [T-70 X-Wing](https://steamcommunity.com/sharedfiles/filedetails/?id=2137620730)
 
 ***
 ## **Rebellion**
@@ -51,6 +52,8 @@ Visit The Other ARMCO Starwars Mods, to access a Y-Wing, X-Wing, and A-Wing, des
 ***
 
 * [Clawcraft (Chiss)](https://steamcommunity.com/sharedfiles/filedetails/?id=1875119431)
+* [Starviper (Heavy Laser Cannons)](https://steamcommunity.com/sharedfiles/filedetails/?id=2137619017)
+* [Starviper (Slug Throwers)](https://steamcommunity.com/sharedfiles/filedetails/?id=2137620187)
 
 ***
 ## **Sith Empire**

@@ -21,6 +21,7 @@ The Core Team, are those directly working with the Project Plans, and are follow
 * [New Republic Mod](https://steamcommunity.com/sharedfiles/filedetails/?id=1966980136)
 * [Neutral Add-On](https://steamcommunity.com/sharedfiles/filedetails/?id=2000078453)
 * [TIE Independency (Not Needed, with Imperial Installed)](https://steamcommunity.com/sharedfiles/filedetails/?id=1880433727)
+* [Starwars Rendering Enhancement](https://steamcommunity.com/sharedfiles/filedetails/?id=2137637584)
 * Project Manager
 
 

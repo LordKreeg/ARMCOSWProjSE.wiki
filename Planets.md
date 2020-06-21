@@ -67,7 +67,7 @@ Decent Starting World, with standardized gravity, Oxygen, with early-game resour
 
 ***
 
-# **Bastian** (Not yet Released)
+# **Bastian**
 An Icey world, one of the many Planets known as Bastian prior to their final stop.
 
 Decent Imperial Starter World, fielding multiple fuel-based power sources, and access to advanced armor & weaponry.
@@ -159,7 +159,7 @@ But will be incredibly harsh to Non-Sith for a starting location, due to the nat
 
 ***
 
-# **CeSai** (Not yet Released)
+# **CeSai**
 A Forest World, forever lost in an Endless Autumn.
 
 Decent Starting World, with standardized gravity, Oxygen, with early-game resources, it differs from most forests with a high metal concentration instead of carbonite.
@@ -182,7 +182,7 @@ Decent Starting World, with standardized gravity, Oxygen, with early-game resour
 
 
 
-# **Cei** (Not yet Released)
+# **Cei**
 A Frozen World, with a thin skimming of oxygen, Cei buries its own deposits deep within the mostly frozen interior, leaving pockets of stone & ore hundreds of meters into the permafrost.
 
 However, Wind is a viable power source, as is hydrogen, due to the plentiful Ice & potent wind.

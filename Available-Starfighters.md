@@ -38,6 +38,7 @@ Visit The Other ARMCO Starwars Mods, to access a Y-Wing, X-Wing, and A-Wing, des
 
 * [TIE Fighter](https://steamcommunity.com/sharedfiles/filedetails/?id=1393650484)
 * [TIE HQ (High Quality)](https://steamcommunity.com/sharedfiles/filedetails/?id=2000667561)
+* [A9 Vigilance Interceptor](https://steamcommunity.com/sharedfiles/filedetails/?id=2137726348)
 * [TIE Bomber](https://steamcommunity.com/sharedfiles/filedetails/?id=1401339954)
 * [TIE Interceptor](https://steamcommunity.com/sharedfiles/filedetails/?id=1393646718)
 * [TIE Droid](https://steamcommunity.com/sharedfiles/filedetails/?id=1401188010)
@@ -45,6 +46,8 @@ Visit The Other ARMCO Starwars Mods, to access a Y-Wing, X-Wing, and A-Wing, des
 * [TIE Advanced-V1](https://steamcommunity.com/sharedfiles/filedetails/?id=1544501782)
 * [TIE Interceptor (Missile)](https://steamcommunity.com/sharedfiles/filedetails/?id=1460860039)
 * [Mining Guild TIE](https://steamcommunity.com/sharedfiles/filedetails/?id=1405501567)
+* [I-7 Howlrunner](https://steamcommunity.com/sharedfiles/filedetails/?id=2137741743)
+* [TIE Droid (HQ)](https://steamcommunity.com/sharedfiles/filedetails/?id=2137725703)
 
 ***
 ## **Neutral**

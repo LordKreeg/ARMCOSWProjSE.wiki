@@ -14,5 +14,6 @@ Visit the Mod Listings, for Non-Project Authors, to get their Blueprints.
 
 [Stations & Platforms](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Available-Stations-&-Platforms)
 
+[Vehicles & Other](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Generalized-Vehicle-Blueprints)
 
 ***

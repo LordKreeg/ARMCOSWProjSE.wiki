@@ -30,12 +30,18 @@ Rebellion is presently Paused, and has no valid Large-Scale Ships presently avai
 ## **Imperial**
 
 ***
-
+**Frigates**
 * [Nebulon-B Frigate](https://steamcommunity.com/sharedfiles/filedetails/?id=1661251112)
-* [Carrack (Light Cruiser)](https://steamcommunity.com/sharedfiles/filedetails/?id=1487413064)
 * [Vengeance-Class (Modified Frigate)](https://steamcommunity.com/sharedfiles/filedetails/?id=1744390872)
-* [Gladiator II Star Frigate (600 Meters)](https://steamcommunity.com/sharedfiles/filedetails/?id=2184638372)
+
+
+**Cruiser**
+* [Carrack (Light Cruiser)](https://steamcommunity.com/sharedfiles/filedetails/?id=1487413064)
 * [Broadside Cruiser (60 Meters)](https://steamcommunity.com/sharedfiles/filedetails/?id=2184636873)
+
+
+**Capital**
+* [Gladiator II Star Frigate (600 Meters)](https://steamcommunity.com/sharedfiles/filedetails/?id=2184638372)
 
 
 ***

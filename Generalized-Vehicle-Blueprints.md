@@ -2,8 +2,8 @@ This Page contains General Purpose or non-descript Vehicles, Machines, or simila
 
 **Index:**
 
-Empire
-Neutral
+[Empire](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Generalized-Vehicle-Blueprints#imperial)
+[Neutral](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Generalized-Vehicle-Blueprints#neutral)
 
 ***
 # **Imperial**

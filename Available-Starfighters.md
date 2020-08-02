@@ -19,7 +19,7 @@ These are the Star-fighters presently Logged as available in Rebirth, at the tim
 
 * [E-Wing](https://steamcommunity.com/sharedfiles/filedetails/?id=2009104523)
 * [H-60 Tempest](https://steamcommunity.com/sharedfiles/filedetails/?id=2009104947) 
-* [Rz2 A-Wing](https://steamcommunity.com/sharedfiles/filedetails/?id=1966990028)
+* [RZ2 A-Wing](https://steamcommunity.com/sharedfiles/filedetails/?id=1966990028)
 * [T-70 X-Wing](https://steamcommunity.com/sharedfiles/filedetails/?id=2137620730)
 
 ***
@@ -37,7 +37,6 @@ Visit The Other ARMCO Starwars Mods, to access a Y-Wing, X-Wing, and A-Wing, des
 ***
 
 * [TIE Fighter](https://steamcommunity.com/sharedfiles/filedetails/?id=1393650484)
-* [TIE HQ (High Quality)](https://steamcommunity.com/sharedfiles/filedetails/?id=2000667561)
 * [A9 Vigilance Interceptor](https://steamcommunity.com/sharedfiles/filedetails/?id=2137726348)
 * [TIE Bomber](https://steamcommunity.com/sharedfiles/filedetails/?id=1401339954)
 * [TIE Interceptor](https://steamcommunity.com/sharedfiles/filedetails/?id=1393646718)
@@ -47,7 +46,15 @@ Visit The Other ARMCO Starwars Mods, to access a Y-Wing, X-Wing, and A-Wing, des
 * [TIE Interceptor (Missile)](https://steamcommunity.com/sharedfiles/filedetails/?id=1460860039)
 * [Mining Guild TIE](https://steamcommunity.com/sharedfiles/filedetails/?id=1405501567)
 * [I-7 Howlrunner](https://steamcommunity.com/sharedfiles/filedetails/?id=2137741743)
-* [TIE Droid (HQ)](https://steamcommunity.com/sharedfiles/filedetails/?id=2137725703)
+
+**HQ Line**
+
+* [TIE Droid (High Quality)](https://steamcommunity.com/sharedfiles/filedetails/?id=2137725703)
+* [TIE Fighter (High Quality)](https://steamcommunity.com/sharedfiles/filedetails/?id=2000667561)
+* [TIE Interceptor (High Quality) ](https://steamcommunity.com/sharedfiles/filedetails/?id=2184641934)
+* [TIE Interceptor (High Quality, Jump-Drive)](https://steamcommunity.com/sharedfiles/filedetails/?id=2184642753)
+
+
 
 ***
 ## **Neutral**

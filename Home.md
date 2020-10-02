@@ -4,6 +4,7 @@ This wiki will contain Information about Game-play Mechanics, Balance Systems, P
 
 [Steam Collection Link](https://steamcommunity.com/sharedfiles/filedetails/?id=2007374461)
 
+![ProjectRebirthCoverII](https://user-images.githubusercontent.com/20449227/94977838-773a8f80-04cf-11eb-9ce9-175c7815ed3b.png)
 
 ***
 

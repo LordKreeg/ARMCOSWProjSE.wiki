@@ -1,3 +1,33 @@
+# **Is there a difference between Factions?**
+To a Degree, Yes.
+Imperials, typically have more turbolaser Options , New-Republic field more kinds of Ion-Cannons, Rebellion field oddities, Pirates hybrids and so forth; Mechanics wise, they differ a bit more sharply.
+
+You have essentially,** 2 Arch-types**; The Industrialists (Empire), and Scavengers (Rebels), for most mechanics differences.
+
+The Rebellion & Pirates, have access to the [Salvage](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Salvage-Mechanic) Mechanic, dramatically changing how you can play, as these players have an easier time handling an "Active Salvage" game-play style.
+Adding onto this, the Rebellion does not have an Tech Progression per-say, but a web, owing to their salvage mechanic, your grasp is how far you can reach in resources -- You may not have the most durable tech, but you can reach most of it, rather quickly, and unpredictably.
+
+Imperials & New Republic, behave in their game-play elements, with the [Recycling](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Recycling-Mechanic) Mechanic, as more rigid, having very structured Tech Progression through Manufacturing new kinds of Components; Resources are exacting, and as your expanding industry grows, the more familar you need to become with the kinds of resources, this comes at the perk of investment benefits.
+
+
+# **What is the best Starter Factions**
+
+If you love to scrap warships, you just 'recovered' or 'found with holes shocking similar to your own blasts would do' , **the Rebels or Pirates** are your Friends.
+
+With their Salvage System, Rebels do not grind through techs, they simply pick & choose their next toys -- Resource wise, the Rebels are also the closest to regular Space Engineers, with the least resources to track should they be scraping', which is suggested.
+Rebels that mine voxels, are not as quick in construction, nor access to things such as turbolasers - Which they can get quite quickly, should they be salvaging enemy warships , however, Salvage does not work on quite a few pirate equipment parts fully, nor on rebellion starships.
+
+***
+
+If you love machinery, and the process of a large resource base, pounding out Components', to just complex machinery, the **Empire or New Republic** is your Friend; With Rigid Assembly lines for their tech progression, you also need to learn most resources provided by the project.
+
+The Empire, due to the numerous special projects, or experimental designs, is familiar with most resource types, for their best toys:
+Rigid Structure, but one of the most complicated at the higher techs, providing quite a nasty selection of experimental weapons & tools.
+
+The New Republic, while an Industrialist, has a smaller pallet of needed Resource Types:
+Should you like the Rebellion style & approach to turrets & starfighters, but prefer a more structured Tech-Tree system, the New Republic is Queen.
+
+
 # * **What is the Starwars Project Rebirth?**
 
 Rebirth, is an Space Engineers Modding Project, that came out of a Management & Team Overhaul, of the original.

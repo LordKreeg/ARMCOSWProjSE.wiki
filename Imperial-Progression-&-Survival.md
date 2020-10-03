@@ -1,3 +1,5 @@
+![](https://github.com/LordKreeg/ARMCOSWProjSE/blob/master/WikiImages/Empire.DDS)
+
 ## **Imperial Survival & Progression**
 
 * Step 1: **Building a "Imperial Micro Factory" \ "Imperial Survival Kit"**

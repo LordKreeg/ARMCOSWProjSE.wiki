@@ -1,3 +1,6 @@
+![](https://github.com/LordKreeg/ARMCOSWProjSE/blob/master/WikiImages/SW_Wiki_Headers_FAQ.png)
+
+
 # **Is there a difference between Factions?**
 To a Degree, Yes.
 Imperials, typically have more turbolaser Options , New-Republic field more kinds of Ion-Cannons, Rebellion field oddities, Pirates hybrids and so forth; Mechanics wise, they differ a bit more sharply.
@@ -26,6 +29,13 @@ Rigid Structure, but one of the most complicated at the higher techs, providing 
 
 The New Republic, while an Industrialist, has a smaller pallet of needed Resource Types:
 Should you like the Rebellion style & approach to turrets & starfighters, but prefer a more structured Tech-Tree system, the New Republic is Queen.
+
+
+# **Why is the Wiki Imperial?**
+
+The Image I had ready, for Bulk Header Creation was an Imperial Style.
+
+It's likely to be remain very Imperial for a bit.
 
 
 # **What is the Starwars Project Rebirth?**

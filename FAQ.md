@@ -2,7 +2,7 @@
 To a Degree, Yes.
 Imperials, typically have more turbolaser Options , New-Republic field more kinds of Ion-Cannons, Rebellion field oddities, Pirates hybrids and so forth; Mechanics wise, they differ a bit more sharply.
 
-You have essentially,** 2 Arch-types**; The Industrialists (Empire), and Scavengers (Rebels), for most mechanics differences.
+You have essentially, **2 Arch-types** ; The Industrialists (Empire), and Scavengers (Rebels), for most mechanics differences.
 
 The Rebellion & Pirates, have access to the [Salvage](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Salvage-Mechanic) Mechanic, dramatically changing how you can play, as these players have an easier time handling an "Active Salvage" game-play style.
 Adding onto this, the Rebellion does not have an Tech Progression per-say, but a web, owing to their salvage mechanic, your grasp is how far you can reach in resources -- You may not have the most durable tech, but you can reach most of it, rather quickly, and unpredictably.

@@ -13,7 +13,7 @@ These are the Star-fighters presently Logged as available in Rebirth, at the tim
 * [Sith Empire](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Available-Starfighters#sith-empire)
 
 ***
-## **New Republic**
+## **New Republic** ![](https://github.com/LordKreeg/ARMCOSWProjSE/blob/master/WikiImages/NewRepublic_Icon.png)
 
 ***
 
@@ -77,7 +77,7 @@ Visit The Other ARMCO Starwars Mods, to access a Y-Wing, X-Wing, and A-Wing, des
 * [Starviper (Slug Throwers)](https://steamcommunity.com/sharedfiles/filedetails/?id=2137620187)
 
 ***
-## **Sith Empire**
+## **Sith Empire** ![](https://github.com/LordKreeg/ARMCOSWProjSE/blob/master/WikiImages/Sith_Icon.png)
 
 ***
 * [Shadow Droid (Dark Empire Era)](https://steamcommunity.com/sharedfiles/filedetails/?id=1646568704)

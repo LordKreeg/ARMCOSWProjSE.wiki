@@ -1,3 +1,4 @@
+![](https://github.com/LordKreeg/ARMCOSWProjSE/blob/master/WikiImages/SW_Wiki_Headers_Mechanics.png)
 ### This will contain a List of the Game-play Mechanics Available, or in Pre-Planned, that have been Documented.
 
 Recycling is Typical of Industrial Backed Factions: _Empire, New Republic As examples._

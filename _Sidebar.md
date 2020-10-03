@@ -3,6 +3,9 @@
 
 **Suggested Pages:**
 ***
+
+[Frequently-Asked-Questions](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/FAQ)
+
 [Imperial Progression](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Imperial-Progression-&-Survival)
 
 [Weapon Classes](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starwars-Weapon-Basics)

@@ -1,3 +1,5 @@
+
+![](https://github.com/LordKreeg/ARMCOSWProjSE/blob/master/WikiImages/SW_Wiki_Headers_Resources.png)
 **Resources**
 
 The Starwars Project Rebirth, introduces a new set of Resources, across the worlds.

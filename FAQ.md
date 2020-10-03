@@ -1,51 +1,65 @@
-* **Why?**
+# * **What is the Starwars Project Rebirth?**
 
-Lack of Communication, eventually has led, to the Requirement, that if Progress is to be made, that proper organization & cooperation be achieved, or a split, so that there is not "too many cooks in the kitchen".
-This allows all Parties, to still proceed to the same Goal, without hamstringing each other.
+Rebirth, is an Space Engineers Modding Project, that came out of a Management & Team Overhaul, of the original.
+We aim for the same goal, as per the front page of this Wiki.
+_"The ARMCO Starwars project, strives to Achieve Large-Scale battles, with numerous fighter-craft, frigates, and even Capital Warships with stable 1.0 sim Speed, while allowing players to experience starwars-combat for themselves directly._
 
-Management & Work Styles Collided heavily, and would eventually lead to war, thus hopefully removes escalation.
-As nothing was purged, no damage has been done, to any party by this action.
-May we all, strive forward.
+_Featuring a Focus on Dogfighting, Combat against & between Small-Ships will be longer with ability to actually dodge & weave._
+
+_While Capital Ships, will not be defenceless, their specific Anti-Fighter weapons are calibrated to not Gib Pilots instantly._
+
+_Outside of Combat, we strive for survival Elements, and come with an transition to Starwar's array of Lore friendly resources, and the ability to still play from normal Space-Engineers worlds with Starwars Ships."_
+This, is from the Front page of the Wiki, minus the section stating how we do this.
+***
+
+# * **What happened to the Original Project?**
+
+The original project fell became an unwelcoming Environment for all parties.
+No assets were lost, for anyone, modders & players alike, can still access everything, as all parties still have their mods online, which were capable of independent operation - No breakage, due to the dissolution.
+Linkage is still not out of the equation, as the Master-File, isn't restricted to just Team Members.
+You can find more out this, aspect, in the "Want to Join the Project" Section near the end.
 
 ***
 
-* **What happened to the Original Project?**
-
-It's still there - I'm just no longer binding myself, to work 'together' in complete absence of communication.
-I have migrated my assets, which included the Master-File, to Rebirth.
-As my assets, were not used regardless, this shouldn't affect any of the now independent parties.
-
-Nothing for Players has changed, past Balance & Adjustments, to my sectors, only accounting for what is under the Umbrella of Rebirth.
-So no adjustments, additions or similar, without diplomacy, will be made, to my Files, to account.
-And my assets, not authorized for 're-use' or similar - Nor re-uploads, They are licensed to me.
-They can still use the components via IDs, Still access Particles, as I see no reason to, as long as they exist only in my files & hands.
-With such usage be treated as External 3rd Party, with no special permissions.
-
-***
-
-* **Do you have a Road-Map?**
+# * **Do you have a Road-Map?**
 
 In a sense Yes, visit the Project page on this github, and see the present listings.
 That's as close, as I can get, right now.
+
+It's a bit behind, I apologize, been working on a lot of things at once.
+To summarize, We're on the Civil War Era, between the Galactic Empire & Rebellion, mostly Imperials & Pirates have assets.
+
 ***
 
-* **Who is this Project Management?**
+# * **Who is this "Project Management"?**
 
-Project Management, is Kreeg.
-Originally of the First Project, and of Rebirth, I handled the Back-end.
-I now handle the Back-end, and can properly do my Job, to manage Project, not back-track every week.
+Project Management, is Kreeg: IE Me.
+Originally of the First Project, and of Rebirth, I handled the Back-End & Imperials primarily.
+I now handle the Back-End, Imperials, and presently Pirates', New Republic, and minor elements of the rest.
+This wiki is an example of my work, given the level of detail, I hope it impresses, and presents the effort I am willing to do for the project.
 
+My leadership style, involves a lot of pre-planning, and estimates - I like to know what is being worked on, and when it's believed to be available.
+These are ballparks, so I can plan ahead, with what kind of tests I need, what else is being prepped for our promotion videos & statements, and get a gisk of our present Progress - With it, I also can keep the team itself informed of what we have ready, done, or whom is wanting to handle what.
+
+I like my Pre-planning, quite a bit, you'll find hidden elements made in advance, for later stages of the Project, in the files commonly.
+The TIE, is an example of where this Pre-Planning is also quite required, due to the complexity of the ship done proper , let alone the Project itself.
 
 ***
 
 * **Want to Join the ARMCO Starwars Rebirth Project?**
-Those who wish to join the Project, may do so, and may receive Direct support from Project Management.
+Those who wish to join the Project, may do so, and may receive Direct support from the Project team.
+I do have some minor requirements, so I don't have to teach you everything under the sun - I am incredibly busy, but that doesn't mean I'm picky.
 
-If you wish your Mods, to be accounted for, by Project Management, speak to us - But anyone can release a mod regardless.
-This Core Set, has been developed, to ensure coordination is actually achieved between a dedicated Team, on the same intended goal, following the Same Plan 
-If you don't want to coordinate like that, **You'll have to accept that it is unlikely, for any changes to be done to comply with your requests of the Core.**
+If you wish to work on Starwars, as an independent ARMCO Modder, you don't need to ask', the Masterfile does not have a requirement list.
+So, if you wish your new mod's blocks to use the same durasteel as us,** You can**, just don't reupload our assets.
+The Dependency system allows this kind of cross-mod work, to some extents, such as Components & Blueprint sharing across mods.
 
-Communication Between Members is critical, and expected, Keep this in Mind: Cooperative Projects only succeed through cooperation.
+This freedom of choice, hopefully allows creativity, prevents issues with people wanting to explore another approach to modding Starwars into Space Engineers.
 
 
 ***
+
+
+### Was this Page heavily edited?
+**Yes. Every page gets plentiful edits, mostly for typo-detection**
+However yes, this Page was edited finally, to remove some gruff about past Events.

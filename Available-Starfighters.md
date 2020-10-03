@@ -30,7 +30,7 @@ These are the Star-fighters presently Logged as available in Rebirth, at the tim
 
 
 ***
-## **Rebellion** ![](https://github.com/LordKreeg/ARMCOSWProjSE/blob/master/WikiImages/Rebellion_Icon.png)
+## **Rebellion** ![](https://github.com/LordKreeg/ARMCOSWProjSE/blob/master/WikiImages/Rebellion_Icon.png) 
 
 ***
 

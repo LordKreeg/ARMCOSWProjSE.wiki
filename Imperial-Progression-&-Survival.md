@@ -1,4 +1,4 @@
-![](https://github.com/LordKreeg/ARMCOSWProjSE/blob/master/WikiImages/Empire_Icon.png)
+![](https://github.com/LordKreeg/ARMCOSWProjSE/blob/master/WikiImages/SW_Wiki_Headers_Progression_Imperial.png)
 
 ## **Imperial Survival & Progression**
 

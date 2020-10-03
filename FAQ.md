@@ -13,7 +13,15 @@ Adding onto this, the Rebellion does not have an Tech Progression per-say, but a
 Imperials & New Republic, behave in their game-play elements, with the [Recycling](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Recycling-Mechanic) Mechanic, as more rigid, having very structured Tech Progression through Manufacturing new kinds of Components; Resources are exacting, and as your expanding industry grows, the more familiar you need to become with the kinds of resources, this comes at the perk of investment benefits.
 
 
-# **Who are the best Starter Factions?**
+# **Who is the best Starter Faction?**
+![](https://github.com/LordKreeg/ARMCOSWProjSE/blob/master/WikiImages/Rebellion_Icon.png)
+The Rebellion: With the Salvage system, they are beginner friendly, for new & old space engineer players - while also supporting quick gameplay.
+A single session gets more progress done, due to the accessibility of their gear.
+
+They play closest to regular Space Engineers, and have a widespread array of choices (or will), that show off a lot of the elements quickly.
+
+
+# **What is the basic Gameplay of the Factions?**
 
 If you love to scrap warships, you just 'recovered' or 'found with holes shocking similar to your own blasts would do' , **the Rebels or Pirates** are your Friends.
 

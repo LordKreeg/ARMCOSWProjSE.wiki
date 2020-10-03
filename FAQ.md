@@ -7,10 +7,10 @@ You have essentially,** 2 Arch-types**; The Industrialists (Empire), and Scaveng
 The Rebellion & Pirates, have access to the [Salvage](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Salvage-Mechanic) Mechanic, dramatically changing how you can play, as these players have an easier time handling an "Active Salvage" game-play style.
 Adding onto this, the Rebellion does not have an Tech Progression per-say, but a web, owing to their salvage mechanic, your grasp is how far you can reach in resources -- You may not have the most durable tech, but you can reach most of it, rather quickly, and unpredictably.
 
-Imperials & New Republic, behave in their game-play elements, with the [Recycling](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Recycling-Mechanic) Mechanic, as more rigid, having very structured Tech Progression through Manufacturing new kinds of Components; Resources are exacting, and as your expanding industry grows, the more familar you need to become with the kinds of resources, this comes at the perk of investment benefits.
+Imperials & New Republic, behave in their game-play elements, with the [Recycling](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Recycling-Mechanic) Mechanic, as more rigid, having very structured Tech Progression through Manufacturing new kinds of Components; Resources are exacting, and as your expanding industry grows, the more familiar you need to become with the kinds of resources, this comes at the perk of investment benefits.
 
 
-# **What is the best Starter Factions**
+# **Who are the best Starter Factions**
 
 If you love to scrap warships, you just 'recovered' or 'found with holes shocking similar to your own blasts would do' , **the Rebels or Pirates** are your Friends.
 
@@ -28,7 +28,7 @@ The New Republic, while an Industrialist, has a smaller pallet of needed Resourc
 Should you like the Rebellion style & approach to turrets & starfighters, but prefer a more structured Tech-Tree system, the New Republic is Queen.
 
 
-# * **What is the Starwars Project Rebirth?**
+# **What is the Starwars Project Rebirth?**
 
 Rebirth, is an Space Engineers Modding Project, that came out of a Management & Team Overhaul, of the original.
 We aim for the same goal, as per the front page of this Wiki.
@@ -42,7 +42,7 @@ _Outside of Combat, we strive for survival Elements, and come with an transition
 This, is from the Front page of the Wiki, minus the section stating how we do this.
 ***
 
-# * **What happened to the Original Project?**
+# **What happened to the Original Project?**
 
 The original project fell became an unwelcoming Environment for all parties.
 No assets were lost, for anyone, modders & players alike, can still access everything, as all parties still have their mods online, which were capable of independent operation - No breakage, due to the dissolution.
@@ -51,7 +51,7 @@ You can find more out this, aspect, in the "Want to Join the Project" Section ne
 
 ***
 
-# * **Do you have a Road-Map?**
+# **Do you have a Road-Map?**
 
 In a sense Yes, visit the Project page on this github, and see the present listings.
 That's as close, as I can get, right now.
@@ -61,7 +61,7 @@ To summarize, We're on the Civil War Era, between the Galactic Empire & Rebellio
 
 ***
 
-# * **Who is this "Project Management"?**
+# **Who is this "Project Management"?**
 
 Project Management, is Kreeg: IE Me.
 Originally of the First Project, and of Rebirth, I handled the Back-End & Imperials primarily.
@@ -76,7 +76,7 @@ The TIE, is an example of where this Pre-Planning is also quite required, due to
 
 ***
 
-* **Want to Join the ARMCO Starwars Rebirth Project?**
+# **Want to Join the ARMCO Starwars Rebirth Project?**
 Those who wish to join the Project, may do so, and may receive Direct support from the Project team.
 I do have some minor requirements, so I don't have to teach you everything under the sun - I am incredibly busy, but that doesn't mean I'm picky.
 

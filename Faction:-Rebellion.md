@@ -26,12 +26,12 @@ In Battles, expect few Capital ships, and large numbers of varied Starfighters i
 
 
 # Typically Available Weapon Types
-[Laser-Cannons](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starwars-Weapon-Basics#laser-cannons)
-[Turbolasers](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starwars-Weapon-Basics#turbolasers)
-[Ion-Cannons](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starwars-Weapon-Basics#ion-cannons)
-[Concussion-Missiles](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starwars-Weapon-Basics#concussion-missiles)
-[Proton-Torpedoes](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starwars-Weapon-Basics#proton-torpedoes)
-[Proton Bombs](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starwars-Weapon-Basics#proton-bombs)
+* [Laser-Cannons](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starwars-Weapon-Basics#laser-cannons)
+* [Turbolasers](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starwars-Weapon-Basics#turbolasers)
+* [Ion-Cannons](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starwars-Weapon-Basics#ion-cannons)
+* [Concussion-Missiles](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starwars-Weapon-Basics#concussion-missiles)
+* [Proton-Torpedoes](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starwars-Weapon-Basics#proton-torpedoes)
+* [Proton Bombs](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starwars-Weapon-Basics#proton-bombs)
 
 Access to Proton-based Weaponry, or Turbolasers, is at times, challenging.
 

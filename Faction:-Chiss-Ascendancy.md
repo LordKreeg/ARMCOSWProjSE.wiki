@@ -1,4 +1,4 @@
-![](https://github.com/LordKreeg/ARMCOSWProjSE/blob/master/WikiImages/SW_Wiki_Headers_PiratesPages.png)
+![](https://github.com/LordKreeg/ARMCOSWProjSE/blob/master/WikiImages/SW_Wiki_Headers_ChissPages.png)
 # Broad Characteristics
 
 The Chiss, are not a directly playable Style, but a limited NPC Faction subset of parts, at this time, eventually they may be developed fully.

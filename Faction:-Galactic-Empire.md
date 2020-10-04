@@ -18,21 +18,21 @@ In Battles, expect capital ships, and large numbers of Starfighters if you are f
 
 # Available Mechanics
 
-[Recycling](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Recycling-Mechanic)
-Black Market Access (In the Works, Field testing on Rebellion)
+* [Recycling](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Recycling-Mechanic)
+* Black Market Access (In the Works, Field testing on Rebellion)
 
 
 ***
 
 
 # Typically Available Weapon Types
-[Laser-Cannons](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starwars-Weapon-Basics#laser-cannons)
-[Turbolasers](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starwars-Weapon-Basics#turbolasers)
-[Ion-Cannons](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starwars-Weapon-Basics#ion-cannons)
-[Concussion-Missiles](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starwars-Weapon-Basics#concussion-missiles)
-[Proton-Torpedoes](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starwars-Weapon-Basics#proton-torpedoes)
-[Proton Bombs](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starwars-Weapon-Basics#proton-bombs)
-ARC (Type is in development)
+* [Laser-Cannons](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starwars-Weapon-Basics#laser-cannons)
+* [Turbolasers](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starwars-Weapon-Basics#turbolasers)
+* [Ion-Cannons](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starwars-Weapon-Basics#ion-cannons)
+* [Concussion-Missiles](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starwars-Weapon-Basics#concussion-missiles)
+* [Proton-Torpedoes](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starwars-Weapon-Basics#proton-torpedoes)
+* [Proton Bombs](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starwars-Weapon-Basics#proton-bombs)
+* ARC (Type is in development)
 
 
 ***

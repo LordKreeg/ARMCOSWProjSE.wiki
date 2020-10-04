@@ -12,6 +12,7 @@ Adding onto this, the Rebellion does not have an Tech Progression per-say, but a
 
 Imperials & New Republic, behave in their game-play elements, with the [Recycling](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Recycling-Mechanic) Mechanic, as more rigid, having very structured Tech Progression through Manufacturing new kinds of Components; Resources are exacting, and as your expanding industry grows, the more familiar you need to become with the kinds of resources, this comes at the perk of investment benefits.
 
+You can find more about these factions, via the [Faction Overview Page](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Faction-Overview), which also contains links to their dedicated page.
 
 # **Who is the best Starter Faction?**
 ![](https://github.com/LordKreeg/ARMCOSWProjSE/blob/master/WikiImages/Rebellion_Icon.png)

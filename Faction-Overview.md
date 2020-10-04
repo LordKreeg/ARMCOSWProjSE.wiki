@@ -6,6 +6,8 @@ An New-Republic Player will not be boned, using Turbolasers against an Imperial,
 ***
 ## **Galactic Empire \ Imperials**
 
+![](https://github.com/LordKreeg/ARMCOSWProjSE/blob/master/WikiImages/Empire_Icon.png)
+[Faction Page](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Faction:-Galactic-Empire)
 ***
 
 **Advantages:** 
@@ -25,6 +27,8 @@ An New-Republic Player will not be boned, using Turbolasers against an Imperial,
 ***
 ## **New Republic**
 
+![](https://github.com/LordKreeg/ARMCOSWProjSE/blob/master/WikiImages/NewRepublic_Icon.png)
+[Faction Page](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Faction:-New-Republic)
 ***
 
 **Advantages**
@@ -42,6 +46,8 @@ An New-Republic Player will not be boned, using Turbolasers against an Imperial,
 ***
 ## **Rebellion**
 
+![](https://github.com/LordKreeg/ARMCOSWProjSE/blob/master/WikiImages/Rebellion_Icon.png)
+[Faction Page](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Faction:-Rebellion)
 ***
 **Advantages**
 * Quick & Dynamic Progression (Can Skip Industrial requirements naturally, using Salvage)
@@ -56,6 +62,9 @@ An New-Republic Player will not be boned, using Turbolasers against an Imperial,
 
 ***
 ## **Neutrals & Pirates: Black Sun, Hutts, Chiss Etc**
+
+![](https://github.com/LordKreeg/ARMCOSWProjSE/blob/master/WikiImages/BlacksunPirates_Icon.png)
+[Faction Page](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Faction:-Pirates)
 
 ***
 
@@ -94,6 +103,10 @@ _- Awaiting Baseline, Conceptual_
 
 ***
 ## **Sith Empire**
+
+
+![](https://github.com/LordKreeg/ARMCOSWProjSE/blob/master/WikiImages/Sith_Icon.png)
+
 
 ***
 - _Conceptual in Progress_

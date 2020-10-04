@@ -16,7 +16,7 @@ You can find more about these factions, via the [Faction Overview Page](https://
 
 # **Who is the best Starter Faction?**
 ![](https://github.com/LordKreeg/ARMCOSWProjSE/blob/master/WikiImages/Rebellion_Icon.png)
-The Rebellion: With the Salvage system, they are beginner friendly, for new & old space engineer players - while also supporting quick gameplay.
+The [Rebellion](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Faction:-Rebellion): With the Salvage system, they are beginner friendly, for new & old space engineer players - while also supporting quick gameplay.
 A single session gets more progress done, due to the accessibility of their gear.
 
 They play closest to regular Space Engineers, and have a widespread array of choices (or will), that show off a lot of the elements quickly.

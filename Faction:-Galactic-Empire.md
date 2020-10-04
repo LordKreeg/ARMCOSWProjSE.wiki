@@ -1,3 +1,4 @@
+![](https://github.com/LordKreeg/ARMCOSWProjSE/blob/master/WikiImages/SW_Wiki_Headers_EmpirePages.png)
 # Broad Characteristics
 
 The Galactic Empire, is an Industrialist Type, making their Tech Tree Progression rigid, with plentiful High-End weapons, experimentals, and capital ship armaments: They typically have slower progression, with higher efficiency over time.

@@ -105,7 +105,8 @@ _- Awaiting Baseline, Conceptual_
 ## **Sith Empire**
 
 
-![](https://github.com/LordKreeg/ARMCOSWProjSE/blob/master/WikiImages/Sith_Icon.png)
+![](https://github.com/LordKreeg/ARMCOSWProjSE/blob/master/WikiImages/Sith_Icon.png) 
+[Faction Page](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Faction:-Sith-Empire)
 
 
 ***
@@ -118,7 +119,6 @@ _- Awaiting Baseline, Conceptual_
 * Plentiful [Beam Weaponry](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starwars-Weapon-Basics#beam-cannons) Access
 * Sith-Alchemy Technology (Special Armor & Technology Access)
 * Transmutation
-* Terra-forming Technology
 
 **Disadvantages**
 * Facility-Based Progression

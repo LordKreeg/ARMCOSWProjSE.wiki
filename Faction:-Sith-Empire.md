@@ -55,6 +55,67 @@ Tech Progression, relies on Alchemy Stones', which are slow to produce, and even
 
 However, as their Alchemy Access improves, their ability to use Sorcery begins to open, allowing enhancements & replacements to certain production recipes and machinery, such as allowing superior versions of starship parts (Replacing Shadow Droid Power Plants, for example)
 
+# Faction-Specific Extra Information
+As the Sith Empire, is not standard in many of their elements, this additional section exists to expand on subjects mentioned across different pages: For most part, these elements are specific to their weapon types, but are too wordy for the tips.
+
+**Pulse Cannon Characteristics**
+* [Pulse-Cannons](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starwars-Weapon-Basics#pulse-cannons) are more dangerous for slower ships, than faster ships, due to their detonation effects.
+* Unlike Laser-Cannons, Pulse-Cannons are specialized against the same Grid-type that are part of, Large-Grid is optimal against Large-Grid.
+* Pulse Cannons rely on [Lignan](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starwars-Resources-(In-Game)#lignan) Crystals not Tibanna.
+* Pulse-Cannons first fire rapidly and slow-down over the firing-cycle, this makes them more effective at alpha-striking than extended battle.
+* Pulse Cannons do the same damage to Shields as they do Grid Blocks.
+
+
+***
+
+
+**Magnetic Accelerator Characteristics**
+* [Magnetic-Accelerators](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starwars-Weapon-Basics#magnetic-accelerators), are more accurate [Mass-Drivers](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starwars-Weapon-Basics#mass-drivers), that fire considerably slower - these weapons often will bypass shields.
+* Small-Grid versions switch Shield Bypass to partial-Bypass, Losing damage whenever they encounter a shield.
+* Projectiles for the Sith Accelerator, are very heavy weight wise.
+* This Type, unlike the Mass-Driver does not generate Recoil.
+
+
+***
+
+
+**ARC Weaponry Characteristics**
+*[ARC-Cannons](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starwars-Weapon-Basics#arc-cannons), have their EMP-Modifier only when hitting Shields.
+*ARC Weapons, are in the short-range bracket on both grid-sizes.
+*Typically it is a waste to fire an ARC-Class weapon against a Capital-Ship, most Turrets default to ignoring larger ship sizes to assist in this.
+
+
+***
+
+
+**Beam Weapons**
+*[Beam-Cannons](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starwars-Weapon-Basics#beam-cannons) do not constantly fire, they have a fire-cycle, after which they cease projecting a beam, and enter a cooldown -- before firing again, they have a charge-up period.
+* Beam weapons have a slight travel delay, to allow the possibility of dodging, when not fired by an AMS (Anti-Missile-System) Unit.
+* As it has travel time, regardless of how slight, this Weapon is not actually hitscan.
+
+
+***
+
+
+**Electromagnetic Weaponry**
+*Electromagnetic Weapons are rarely used, but are featured on the Shadow-Droid, they use both an EMP-Modifier (More shield damage), when hitting shields, and trigger EMP Build-up on targets they hit.
+*This weapon is useless at stopping rams, or engineers.
+*When the projectile hits, it generates a short-term AOE Field, it is not single-target, but is incredibly small in AOE Size.
+*Operators can switch between "EMP" Mode, and "Drain" Mode, which sets the Field to instead drain power from the target instead of EMP's diverse RNG effects - NPCs will not likely care to do this, nor know how.
+
+
+***
+
+
+**Sorcery**
+* Is a more extensively expensive Upgrade system, with more drastic improvements or changes.
+* Sorcery-Enhanced parts, are unlikely to be on NPCs.
+* Will cost quite a lot of Crystals, suggest you get into Synthetic Supplies to boost available crystal counts.
+
+**Black Market Considerations**
+* Will be incredibly unlikely to sell or buy actual sith materials.
+* Will have a special Tab, for the Crystal Sub-Market. (Selling normal crystal types)
+* Not as profitable, due to lack of sell-able materials from their Production line, without mining resources you don't need.
 
 # Tips
 
@@ -68,19 +129,14 @@ However, as their Alchemy Access improves, their ability to use Sorcery begins t
 
 * Sith Materials are able to be scrapped into "Darkside Fragmented Relics", which will sell nicely on the Black-Market: This isn't reversible, so buying said Relics, is not a decent way to gain anything but micro amounts of Zersium.
 
-* [Pulse-Cannons](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starwars-Weapon-Basics#pulse-cannons) are more dangerous for slower ships, than faster ships, due to their detonation effects.
-
 * Sith Weaponry, is typically focused against similar Size-Types, take advantage of this with the opposite grid size.
 
-* Unlike Laser-Cannons, Pulse-Cannons are specialized against the same Grid-type that are part of, Large-Grid is optimal against Large-Grid.
 
-* Magnetic Accelerators, are more accurate [Mass-Drivers](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starwars-Weapon-Basics#mass-drivers), that fire considerably slower - these weapons often will bypass shields.
-
-* Sith Warships, often are outfitted with Experimental Super-heavy Weaponry mounted in fixed-positions, such as micro-superlasers.
+* Sith Warships, often are outfitted with Experimental Super-heavy Weaponry mounted in fixed-positions, such as micro-superlasers: Agility or Strong Shields suggested, if you are flying a Capital-Ship. _Or have Spares._
 
 * If you face War-Droids, these Starfighters are akin to TIE Droids, however feature extensively higher firepower without any increase in armor.
 
-* Shadow Droids, are armed with plentiful rare weapons such as Electromagnetic-Pulse-Cannons. (Rare enough, that this Wiki does not have an dedicated Weapon Class for them at present)
+* Shadow Droids, are armed with plentiful rare weapons such as Electromagnetic-Pulse-Cannons: These if they hit enough, can shutdown starfighters.
 
 
 

@@ -64,7 +64,7 @@ An New-Republic Player will not be boned, using Turbolasers against an Imperial,
 ## **Neutrals & Pirates: Black Sun, Hutts, Chiss Etc**
 
 ![](https://github.com/LordKreeg/ARMCOSWProjSE/blob/master/WikiImages/BlacksunPirates_Icon.png)
-[Faction Page](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Faction:-Pirates)
+[Faction Page](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Faction:-Pirates)![](https://github.com/LordKreeg/ARMCOSWProjSE/blob/master/WikiImages/Chiss_Icon.png) [Faction Page](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Faction:-Chiss-Ascendancy)
 
 ***
 

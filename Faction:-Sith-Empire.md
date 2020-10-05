@@ -85,8 +85,8 @@ As the Sith Empire, is not standard in many of their elements, this additional s
 **ARC Weaponry Characteristics**
 
 * [ARC-Cannons](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starwars-Weapon-Basics#arc-cannons), have their EMP-Modifier only when hitting Shields.
-*ARC Weapons, are in the short-range bracket on both grid-sizes.
-*Typically it is a waste to fire an ARC-Class weapon against a Capital-Ship, most Turrets default to ignoring larger ship sizes to assist in this.
+* ARC Weapons, are in the short-range bracket on both grid-sizes.
+* Typically it is a waste to fire an ARC-Class weapon against a Capital-Ship, most Turrets default to ignoring larger ship sizes to assist in this.
 
 
 ***
@@ -104,9 +104,9 @@ As the Sith Empire, is not standard in many of their elements, this additional s
 
 **Electromagnetic Weaponry**
 * Electromagnetic Weapons are rarely used, but are featured on the Shadow-Droid, they use both an EMP-Modifier (More shield damage), when hitting shields, and trigger EMP Build-up on targets they hit.
-*This weapon is useless at stopping rams, or engineers.
-*When the projectile hits, it generates a short-term AOE Field, it is not single-target, but is incredibly small in AOE Size.
-*Operators can switch between "EMP" Mode, and "Drain" Mode, which sets the Field to instead drain power from the target instead of EMP's diverse RNG effects - NPCs will not likely care to do this, nor know how.
+* This weapon is useless at stopping rams, or engineers.
+* When the projectile hits, it generates a short-term AOE Field, it is not single-target, but is incredibly small in AOE Size.
+* Operators can switch between "EMP" Mode, and "Drain" Mode, which sets the Field to instead drain power from the target instead of EMP's diverse RNG effects - NPCs will not likely care to do this, nor know how.
 
 
 ***

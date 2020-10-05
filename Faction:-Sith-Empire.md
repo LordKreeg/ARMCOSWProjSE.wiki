@@ -143,7 +143,7 @@ As the Sith Empire, is not standard in many of their elements, this additional s
 
 * Shadow Droids, are armed with plentiful rare weapons such as Electromagnetic-Pulse-Cannons: These if they hit enough, can shutdown starfighters.
 
-
+* If you're attacked by a Pulse-Cannon, it's often your tail not your nose that gets the damage, when evasive: Pulse-Cannons have their damage staggered by the AOE Trigger, so near misses or direct hits, tend to detonate slightly behind.
 
 ***
 

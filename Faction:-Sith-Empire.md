@@ -1,6 +1,6 @@
 ![](https://github.com/LordKreeg/ARMCOSWProjSE/blob/master/WikiImages/SW_Wiki_Headers_SithPages.png)
 # Broad Characteristics 
-(**This Faction is not yet Survival Capable**)
+(**This Faction is not yet Survival Capable. And is in heavily incomplete state**)
 
 The Sith Empire, is a special Faction, originally geared for optional high-end Challenge NPC Encounters, with support for Player-use: Their systems, are intentionally complicated, and often their systems are quite powerful but expensive.
 

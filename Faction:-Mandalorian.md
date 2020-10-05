@@ -1,6 +1,8 @@
 ![](https://github.com/LordKreeg/ARMCOSWProjSE/blob/master/WikiImages/SW_Wiki_Headers_MandalorianPages.png)
 # Broad Characteristics
 
+(**This Faction is not In-Game, nor Survival Capable at this time**)
+
 The Mandalorians, are presently an in-development NPC Sub-set of parts, later on they are intended to be a proper minor faction.
 
 Mandalorian Armor, is alum-based early game, and then switches to Beskar-based, which provides relatively earlier access to a heavy armor.

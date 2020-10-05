@@ -45,7 +45,7 @@ Plentiful Early & Late Game Refinery Options, while larger in size, are typicall
 
 Empire suffers investment costs, in their machinery, most of the resource drain is in set-up, once you past that, you have a relatively effective industry, that can manufacture cheaply & quickly, this is most noticeable with the TIE.
 
-The Empire, is one of the factions able to **directly **produce Proton & Ion Materials, take advantage of this reliable source of these deadly weapons, the earlier you field proton-torpedoes and Ion-Cannons, the earlier you can negate Shields & Armor.
+The Empire, is one of the factions able to **directly** produce Proton & Ion Materials, take advantage of this reliable source of these deadly weapons, the earlier you field proton-torpedoes and Ion-Cannons, the earlier you can negate Shields & Armor.
 
 # Tips
 

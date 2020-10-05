@@ -47,7 +47,7 @@ Their Refineries, suffer speed reductions, but are relatively close to Imperial 
 
 The New Republic also suffers investment costs similar to the Galactic Empire, in their machinery, leaving them a stronger economic foundation for quicker & cheaper production after this investment, however unlike the Empire, they don't have access to a starfighter as cheap as the TIE to manufacture.
 
-The New Republic, is one of the factions able to **directly **produce Proton & Ion Materials, take advantage of this reliable source of these deadly weapons, the earlier you field proton-torpedoes and Ion-Cannons, the earlier you can negate Shields & Armor.
+The New Republic, is one of the factions able to **directly** produce Proton & Ion Materials, take advantage of this reliable source of these deadly weapons, the earlier you field proton-torpedoes and Ion-Cannons, the earlier you can negate Shields & Armor.
 
 # Tips
 

@@ -9,6 +9,8 @@ An New-Republic Player will not be boned, using Turbolasers against an Imperial,
 ![](https://github.com/LordKreeg/ARMCOSWProjSE/blob/master/WikiImages/Empire_Icon.png)
 [Faction Page](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Faction:-Galactic-Empire)
 ***
+**Dedicated Player & NPC Faction Style**
+
 
 **Advantages:** 
 * Advanced [Turbolaser](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starwars-Weapon-Basics#turbolasers) Technology (Enhanced & more Numerous [Turbolaser](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starwars-Weapon-Basics#turbolasers) Options)
@@ -30,6 +32,7 @@ An New-Republic Player will not be boned, using Turbolasers against an Imperial,
 ![](https://github.com/LordKreeg/ARMCOSWProjSE/blob/master/WikiImages/NewRepublic_Icon.png)
 [Faction Page](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Faction:-New-Republic)
 ***
+**Dedicated Player & NPC Faction Style**
 
 **Advantages**
 * Moncal Ion-Technology (Enhanced [Ion-Weaponry](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starwars-Weapon-Basics#ion-cannons))
@@ -49,6 +52,9 @@ An New-Republic Player will not be boned, using Turbolasers against an Imperial,
 ![](https://github.com/LordKreeg/ARMCOSWProjSE/blob/master/WikiImages/Rebellion_Icon.png)
 [Faction Page](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Faction:-Rebellion)
 ***
+
+**Dedicated Player & NPC Faction Style**
+
 **Advantages**
 * Quick & Dynamic Progression (Can Skip Industrial requirements naturally, using Salvage)
 * Fast Engines
@@ -67,6 +73,8 @@ An New-Republic Player will not be boned, using Turbolasers against an Imperial,
 [Faction Page](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Faction:-Pirates)![](https://github.com/LordKreeg/ARMCOSWProjSE/blob/master/WikiImages/Chiss_Icon.png) [Faction Page](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Faction:-Chiss-Ascendancy)
 
 ***
+**Dedicated NPC Faction(s) with Minor Player-Tailoring**
+
 
 **Advantages**
 * Flexible Options
@@ -83,6 +91,7 @@ An New-Republic Player will not be boned, using Turbolasers against an Imperial,
 
 ***
 _- Awaiting Baseline, Conceptual_
+**NPC Suggested, when available. Not gonna be available for ages.**
 
 **Advantages**
 * Grid-Regeneration (Can Heal Grids naturally without repair yards)
@@ -110,7 +119,8 @@ _- Awaiting Baseline, Conceptual_
 
 
 ***
-- _Conceptual in Progress_
+**Hybrid NPC & Player Faction, Designed as Optional Challenge NPC & Style.**
+
 
 **Advantages**
 * Sith-Sorcery Weaponry (Unconventional Firepower)

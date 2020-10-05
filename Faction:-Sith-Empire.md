@@ -39,7 +39,8 @@ In Battles, expect limited capital ships, and large numbers of Droids supported 
 * [ARC Weaponry](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starwars-Weapon-Basics#arc-cannon)
 * [Beam Weaponry](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starwars-Weapon-Basics#beam-cannons)
 
-Sith Warships often replace Laser-Cannons with newer Pulse-Cannon designs, while starfighters often still field Laser-Cannons.
+Sith Warships often replace Laser-Cannons with newer Pulse-Cannon designs, while starfighters often still field Laser-Cannons:
+Players will likely replace Laser-Cannons on their Starfighters, via Sorcery Upgrades.
 
 ***
 
@@ -47,7 +48,7 @@ Sith Warships often replace Laser-Cannons with newer Pulse-Cannon designs, while
 # Tech Progression, Resource Handling
 
 Limited Refinement Options early game, with most of their Resource handling being compressed into the Transmutation & Alchemy processes:
-This is further complicated, but a lot their resources being [Rare Crystals](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starwars-Resources-(In-Game)#lignan), or products of Alchemy upon other processed resources.
+This is further complicated, by a lot their resources being [Rare Crystals](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starwars-Resources-(In-Game)#lignan), or products of Alchemy upon other processed resources.
 
 Very Resource Intensive, towards crystals, means Transmutation is rarely not in use when finally unlocked properly: They are however, able to use most kinds of crystals that the Project has available, which makes them excellent crystal merchants or customers.
 
@@ -59,6 +60,7 @@ However, as their Alchemy Access improves, their ability to use Sorcery begins t
 As the Sith Empire, is not standard in many of their elements, this additional section exists to expand on subjects mentioned across different pages: For most part, these elements are specific to their weapon types, but are too wordy for the tips.
 
 **Pulse Cannon Characteristics**
+
 * [Pulse-Cannons](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starwars-Weapon-Basics#pulse-cannons) are more dangerous for slower ships, than faster ships, due to their detonation effects.
 * Unlike Laser-Cannons, Pulse-Cannons are specialized against the same Grid-type that are part of, Large-Grid is optimal against Large-Grid.
 * Pulse Cannons rely on [Lignan](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starwars-Resources-(In-Game)#lignan) Crystals not Tibanna.
@@ -70,16 +72,18 @@ As the Sith Empire, is not standard in many of their elements, this additional s
 
 
 **Magnetic Accelerator Characteristics**
+
 * [Magnetic-Accelerators](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starwars-Weapon-Basics#magnetic-accelerators), are more accurate [Mass-Drivers](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starwars-Weapon-Basics#mass-drivers), that fire considerably slower - these weapons often will bypass shields.
 * Small-Grid versions switch Shield Bypass to partial-Bypass, Losing damage whenever they encounter a shield.
 * Projectiles for the Sith Accelerator, are very heavy weight wise.
-* This Type, unlike the Mass-Driver does not generate Recoil.
+* This Type, unlike the Mass-Driver does not generate Recoil on the user, they however project a high impulse on target
 
 
 ***
 
 
 **ARC Weaponry Characteristics**
+
 *[ARC-Cannons](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starwars-Weapon-Basics#arc-cannons), have their EMP-Modifier only when hitting Shields.
 *ARC Weapons, are in the short-range bracket on both grid-sizes.
 *Typically it is a waste to fire an ARC-Class weapon against a Capital-Ship, most Turrets default to ignoring larger ship sizes to assist in this.
@@ -89,6 +93,7 @@ As the Sith Empire, is not standard in many of their elements, this additional s
 
 
 **Beam Weapons**
+
 *[Beam-Cannons](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starwars-Weapon-Basics#beam-cannons) do not constantly fire, they have a fire-cycle, after which they cease projecting a beam, and enter a cooldown -- before firing again, they have a charge-up period.
 * Beam weapons have a slight travel delay, to allow the possibility of dodging, when not fired by an AMS (Anti-Missile-System) Unit.
 * As it has travel time, regardless of how slight, this Weapon is not actually hitscan.

@@ -1,6 +1,8 @@
 ![](https://github.com/LordKreeg/ARMCOSWProjSE/blob/master/WikiImages/SW_Wiki_Headers_PiratesPages.png)
 # Broad Characteristics
 
+(**This Faction is not yet Survival Capable**)
+
 The Pirates, most Commonly, the Black-Sun or Hutts , are primarily NPC archtypes, reliant on Salvage - Players can field their equipment, and is suggested should you like their technology, to graft it with your other faction, _or be hyper-aggressive._
 
 Pirate Armor, is typically light', or other faction's armor, with their early game armaments being relatively average, with few late-game options.

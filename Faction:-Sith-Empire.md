@@ -4,7 +4,7 @@
 
 The Sith Empire, is a special Faction, originally geared for optional high-end Challenge NPC Encounters, with support for Player-use: Their systems, are intentionally complicated, and often their systems are quite powerful but expensive.
 
-Defensively, their available early-game Armor & Defensive turrets, are mass-production Zersium-Alloys, with light Pulse-Cannon technology, Later on, they can expand to proper [Zersium](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starwars-Resources-(In-Game)#zersium)Armors, and heavier Pulse-Cannons, Magnetic-Accelerators, and numerous Experimental weapons, such as ARC & Beam Cannons.
+Defensively, their available early-game Armor & Defensive turrets, are mass-production Zersium-Alloys, with light Pulse-Cannon technology, Later on, they can expand to proper [Zersium](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starwars-Resources-(In-Game)#zersium) Armors, and heavier Pulse-Cannons, Magnetic-Accelerators, and numerous Experimental weapons, such as ARC & Beam Cannons.
 
 Like most Factions, their Access to Power Sources, include all basic Types (Synth, Coal, Hypermatter, Exonium, Hydrogen, Solar); However, the Sith Empire also has access to specialized Reactors at the high-end, fueled by Alchemy resources.
 

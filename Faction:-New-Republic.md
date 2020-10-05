@@ -1,5 +1,6 @@
 ![](https://github.com/LordKreeg/ARMCOSWProjSE/blob/master/WikiImages/SW_Wiki_Headers_NewRepublicPages.png)
 # Broad Characteristics
+(**This Faction is only partially Survival Capable at this time**)
 
 The New Republic, is an Industrialist Type, making their Tech Tree Progression rigid, with plentiful High-End weapons, capital ship armaments: They typically have slower progression, with higher efficiency over time.
 

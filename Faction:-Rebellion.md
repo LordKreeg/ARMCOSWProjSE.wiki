@@ -1,5 +1,6 @@
 ![](https://github.com/LordKreeg/ARMCOSWProjSE/blob/master/WikiImages/SW_Wiki_Headers_RebellionPages.png)
 # Broad Characteristics
+(**This Faction has partial Survival, but is missing their higher Tech tree elements**)
 
 The Alliance to Restore the Republic, or Rebellion, is an Scavenger-Type faction, that has lots of small-grid options, variants, and a loose tech web. 
 

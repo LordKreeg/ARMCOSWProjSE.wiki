@@ -44,6 +44,29 @@ The Chiss are not intended for Survival, at this time, and will in theory, have 
  
 Said system, will allow them to instead use Credits, to supply themselves with components , and special resources from their home sectors.
 
+# Chiss Weapon Technology
+
+As the Maser & Megamaser are Subtypes, of the Laser-Cannon & Turbolaser, used only by the Chiss (Or pirates), their information is compressed, on the Weapon Class page.
+
+**Maser**
+* Masers when fielded by Starfighters, are slightly heavier hitting, often with a slight range increase, and noticeable impulse on target, this means you can launch targets away with the force of your shots.
+* Masers fire blue-tinted bolts, making them easier to mistake for Ionic weaponry, their velocity is slightly slower however than laser bolts.
+* Maser Components are available to Imperial Assembly lines, as well as Importing.
+* Large-Grid Masers, are essentially Heavy Laser-Cannons, at 1x scale, featuring two Cannons per turret, with a 2 shot volley.
+* Masers at present, are using Tibanna in their limited usage.
+
+
+***
+
+
+**Mega-Maser**
+
+* Mega-Masers are slightly stronger turbolasers, with usually a range increase, and heftier impulse when they hit, allowing them to launch targets away by the force of the blast.
+* Mega-Masers like Masers are blue-tinted, making them easier to mistake for Ionic weaponry, but are often slower in velocity than turbolaser bolts.
+* Mega-Masers are presently limited to Large-Grid, and their standard turret is a Dual-Cannon model, firing twice.
+
+
+***
 
 
 # Tips

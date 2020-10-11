@@ -34,9 +34,9 @@ These are the Star-fighters presently Logged as available in Rebirth, at the tim
 
 ***
 
-Rebellion is presently Paused, and has no Starfighter Core in Rebirth. 
+* [A-Wing](https://steamcommunity.com/sharedfiles/filedetails/?id=2255087577)
 
-Visit The Other ARMCO Starwars Mods, to access a Y-Wing, X-Wing, and A-Wing, designed by Spacebar & Several Blueprint makers such as Primo, Blinky, RedMustache.
+Visit The Other ARMCO Starwars Mods, to access a Y-Wing, X-Wing, and another A-Wing, designed by Spacebar & Several Blueprint makers such as Primo, Blinky, RedMustache.
 
 ***
 ## **Imperial** ![](https://github.com/LordKreeg/ARMCOSWProjSE/blob/master/WikiImages/Empire_Icon.png)
@@ -81,5 +81,7 @@ Visit The Other ARMCO Starwars Mods, to access a Y-Wing, X-Wing, and A-Wing, des
 
 ***
 * [Shadow Droid (Dark Empire Era)](https://steamcommunity.com/sharedfiles/filedetails/?id=1646568704)
+* [Sith Annihilator](https://steamcommunity.com/sharedfiles/filedetails/?id=2255092094)
+
 
 ***

@@ -65,6 +65,7 @@ Visit The Other ARMCO Starwars Mods, to access a Y-Wing, X-Wing, and another A-W
 * [TIE Interceptor (High Quality) ](https://steamcommunity.com/sharedfiles/filedetails/?id=2184641934)
 * [TIE Interceptor (High Quality, Jump-Drive)](https://steamcommunity.com/sharedfiles/filedetails/?id=2184642753)
 * [Guild TIE Fighter (High Quality)](https://steamcommunity.com/sharedfiles/filedetails/?id=2262745997)
+* [TIE Defender (High Quality)](https://steamcommunity.com/sharedfiles/filedetails/?id=2266946674)
 
 
 ***

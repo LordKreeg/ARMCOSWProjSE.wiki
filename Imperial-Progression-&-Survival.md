@@ -6,12 +6,18 @@
 ***
 
 If you're on a large Grid, your Survival Kit analog, will be the "Micro Factory".
+![](https://github.com/LordKreeg/ARMCOSWProjSE/blob/master/WikiImages/SW_ImpSurvGuide_MicroFactory_C.png)
+( Pictured Above, The Micro-Factory's Hard-Points, and Model)
 
 Regardless of name, these two Blocks, provide an entry-level spawn point, Resource Conversion, and can make the first Components, of the Project.
 
 These two blocks, are most notably able to be built with vanilla Space-Engineers Components, and are of the few blocks able to switch between the [resources](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starwars-Resources-(In-Game)) & component sets.
 
 Imperials can build "Mass Assembler" units, to upgrade this capacity later on.
+
+To easily find the Micro-Factory, and other Imperial Machines
+![](https://github.com/LordKreeg/ARMCOSWProjSE/blob/master/WikiImages/SW_ImpSurvGuide_MicroFactory_B.png)
+
 
 ***
 
@@ -23,6 +29,8 @@ One of the main benefits of the Project Survival kits, is the ability to convert
 The reverse is also possible , To access this system, open the Survival Kit (or Micro-Factory), and enter the Assembler Menu.
 
 From here, select the 2nd Build Tab, now you can see the available conversions. 
+![](https://github.com/LordKreeg/ARMCOSWProjSE/blob/master/WikiImages/SW_ImpSurvGuide_MicroFactory_D.png)
+
 I suggest converting into [Durasteel](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starwars-Resources-(In-Game)#dooninum--durasteel), but not to convert Uranium to [exonium](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starwars-Resources-(In-Game)#exonium), until much later, as you can't use [exonium](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starwars-Resources-(In-Game)#exonium) until much later, unlike Uranium; Keep in mind, this IS reverse-able.
 
 ***

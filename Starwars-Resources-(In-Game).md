@@ -90,7 +90,7 @@ After these 2 Types, the planets differ between amounts of the rest of the commo
 ***
 
 
-## Exonium
+## Exonium  ![](https://github.com/LordKreeg/ARMCOSWProjSE/blob/master/WikiImages/Resources_Exonium.png)
 * Mid-Tier Energy Crystal
 * Rare
 * Conversion Capable

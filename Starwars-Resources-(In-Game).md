@@ -13,7 +13,8 @@ After these 2 Types, the planets differ between amounts of the rest of the commo
 
 ***
 
-## Dooninum \ Durasteel  ![](https://github.com/LordKreeg/ARMCOSWProjSE/blob/master/WikiImages/Resources_Durasteel.png)
+## Dooninum \ Durasteel  
+![](https://github.com/LordKreeg/ARMCOSWProjSE/blob/master/WikiImages/Resources_Durasteel.png)
 * Basic Metal, used in most Processes, most commonly in ship hulls & most component costs.
 * Some Recipes replace Durasteel with another basic Metal such as Alum.
 * Most Common Basic Metal
@@ -24,7 +25,8 @@ After these 2 Types, the planets differ between amounts of the rest of the commo
 ***
 
 
-## Lommite  ![](https://github.com/LordKreeg/ARMCOSWProjSE/blob/master/WikiImages/Resources_Lommite.png)
+## Lommite  
+![](https://github.com/LordKreeg/ARMCOSWProjSE/blob/master/WikiImages/Resources_Lommite.png)
 * Glass Analog, used typically in Transparisteel, and other windows & termminals.
 * Conversion Capable
 
@@ -40,7 +42,8 @@ After these 2 Types, the planets differ between amounts of the rest of the commo
 
 ***
 
-## Norax  ![](https://github.com/LordKreeg/ARMCOSWProjSE/blob/master/WikiImages/Resources_Norax.png)
+## Norax  
+![](https://github.com/LordKreeg/ARMCOSWProjSE/blob/master/WikiImages/Resources_Norax.png)
 * Advanced Manufacturing Metal, used in Industrial machinery & Components.
 * Conversion Capable
 
@@ -50,7 +53,8 @@ After these 2 Types, the planets differ between amounts of the rest of the commo
 
 
 
-## Guerrerite  ![](https://github.com/LordKreeg/ARMCOSWProjSE/blob/master/WikiImages/Resources_Guerrerite.png)
+## Guerrerite  
+![](https://github.com/LordKreeg/ARMCOSWProjSE/blob/master/WikiImages/Resources_Guerrerite.png)
 * Upgrade Crystal, typically used in the creation of improvements or advanced components.
 * Conversion Capable
 
@@ -68,7 +72,8 @@ After these 2 Types, the planets differ between amounts of the rest of the commo
 
 ***
 
-## Tibanna  ![](https://github.com/LordKreeg/ARMCOSWProjSE/blob/master/WikiImages/Resource_Tibanna.png)
+## Tibanna  
+![](https://github.com/LordKreeg/ARMCOSWProjSE/blob/master/WikiImages/Resource_Tibanna.png)
 * Weapon Resource
 * Has no present origin outside of Conversion (Missing Planet)
 * Typically used in [Laser-Cannons](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starwars-Weapon-Basics#laser-cannons)
@@ -90,7 +95,8 @@ After these 2 Types, the planets differ between amounts of the rest of the commo
 ***
 
 
-## Exonium  ![](https://github.com/LordKreeg/ARMCOSWProjSE/blob/master/WikiImages/Resources_Exonium.png)
+## Exonium  
+![](https://github.com/LordKreeg/ARMCOSWProjSE/blob/master/WikiImages/Resources_Exonium.png)
 * Mid-Tier Energy Crystal
 * Rare
 * Conversion Capable

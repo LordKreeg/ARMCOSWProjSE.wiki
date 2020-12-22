@@ -1,6 +1,6 @@
 
 ![](https://github.com/LordKreeg/ARMCOSWProjSE/blob/master/WikiImages/SW_Wiki_Headers_Resources.png)
-**Resources**
+**Resources** 
 
 The Starwars Project Rebirth, introduces a new set of Resources, across the worlds.
 Each Planet, has a group of these Resources that it uses, each Group contains a Basic Metal, and 1-4 Rares.
@@ -8,6 +8,8 @@ After these 2 Types, the planets differ between amounts of the rest of the commo
 * Basic Metal: This metal is a core element, Planets have 1 Basic Metal only.
 * Rare: This resource is not found on every planet, and has a lower refinery output
 * Artificial: This is made by Players, or found in NPCs. It has no natural origin.
+
+![Conversion Data](https://github.com/LordKreeg/ARMCOSWProjSE/blob/master/WikiImages/ResourceConversionIcon.png) Most Basic Resources, can also be converted from Vanilla Space Engineer Resources, such as Durasteel, Alum, and Exonium. 
 
 ***
 

@@ -9,15 +9,17 @@ After these 2 Types, the planets differ between amounts of the rest of the commo
 * Rare: This resource is not found on every planet, and has a lower refinery output
 * Artificial: This is made by Players, or found in NPCs. It has no natural origin.
 
-![Conversion Data](https://github.com/LordKreeg/ARMCOSWProjSE/blob/master/WikiImages/ResourceConversionIcon.png) Most Basic Resources, can also be converted from Vanilla Space Engineer Resources, such as Durasteel, Alum, and Exonium. 
+![](https://github.com/LordKreeg/ARMCOSWProjSE/blob/master/WikiImages/Resource_Convertable.png) Means Convertible, in Survival Kits.
 
 ***
 
-## Dooninum \ Durasteel
+## Dooninum \ Durasteel  
 * Basic Metal, used in most Processes, most commonly in ship hulls & most component costs.
 * Some Recipes replace Durasteel with another basic Metal such as Alum.
 * Most Common Basic Metal
 * Conversion Capable
+
+![](https://github.com/LordKreeg/ARMCOSWProjSE/blob/master/WikiImages/Resource_Convertable.png)
 
 ***
 
@@ -26,17 +28,23 @@ After these 2 Types, the planets differ between amounts of the rest of the commo
 * Glass Analog, used typically in Transparisteel, and other windows & termminals.
 * Conversion Capable
 
+![](https://github.com/LordKreeg/ARMCOSWProjSE/blob/master/WikiImages/Resource_Convertable.png)
+
 ***
 
 ## Carbonite
 * Metal Used in Storage Components, or similar applications.
 * Conversion Capable
 
+![](https://github.com/LordKreeg/ARMCOSWProjSE/blob/master/WikiImages/Resource_Convertable.png)
+
 ***
 
 ## Norax
 * Advanced Manufacturing Metal, used in Industrial machinery & Components.
 * Conversion Capable
+
+![](https://github.com/LordKreeg/ARMCOSWProjSE/blob/master/WikiImages/Resource_Convertable.png)
 
 ***
 
@@ -46,6 +54,8 @@ After these 2 Types, the planets differ between amounts of the rest of the commo
 * Upgrade Crystal, typically used in the creation of improvements or advanced components.
 * Conversion Capable
 
+![](https://github.com/LordKreeg/ARMCOSWProjSE/blob/master/WikiImages/Resource_Convertable.png)
+
 ***
 
 
@@ -54,6 +64,8 @@ After these 2 Types, the planets differ between amounts of the rest of the commo
 * Basic Metal, used in basic Processes, and in the Refinement of Beskar.
 * Some Recipes replace Alum with another basic Metal such as Durasteel.
 
+![](https://github.com/LordKreeg/ARMCOSWProjSE/blob/master/WikiImages/Resource_Convertable.png)
+
 ***
 
 ## Tibanna
@@ -61,6 +73,8 @@ After these 2 Types, the planets differ between amounts of the rest of the commo
 * Has no present origin outside of Conversion (Missing Planet)
 * Typically used in [Laser-Cannons](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starwars-Weapon-Basics#laser-cannons)
 * Conversion Capable
+
+![](https://github.com/LordKreeg/ARMCOSWProjSE/blob/master/WikiImages/Resource_Convertable.png)
 
 ***
 
@@ -71,6 +85,8 @@ After these 2 Types, the planets differ between amounts of the rest of the commo
 * Rare
 * Conversion Capable
 
+![](https://github.com/LordKreeg/ARMCOSWProjSE/blob/master/WikiImages/Resource_Convertable.png)
+
 ***
 
 
@@ -78,6 +94,8 @@ After these 2 Types, the planets differ between amounts of the rest of the commo
 * Mid-Tier Energy Crystal
 * Rare
 * Conversion Capable
+
+![](https://github.com/LordKreeg/ARMCOSWProjSE/blob/master/WikiImages/Resource_Convertable.png)
 
 ***
 

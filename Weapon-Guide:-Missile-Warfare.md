@@ -6,16 +6,16 @@ Missiles, come in several flavors, easily identified by smoke colours, for the m
 Understanding these types, is key, to guessing their actual threat to your warship let alone your starfighter.
 
 **Standard Types, are as follows**
-* Concussion
-* Assault Concussion
-* Magpulse
-* Scrampulse
-* MIRV
+* [Concussion](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Weapon-Guide:-Missile-Warfare#concussion--assault-concussion-missile)
+* [Assault Concussion](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Weapon-Guide:-Missile-Warfare#concussion--assault-concussion-missile)
+* [Magpulse](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Weapon-Guide:-Missile-Warfare#magpulse-missile)
+* [Scrampulse](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Weapon-Guide:-Missile-Warfare#scrampulse-missile)
+* [MIRV](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Weapon-Guide:-Missile-Warfare#mirv)
 
 Faction Specific Missiles, also exist
-* Interdiction
-* Nano
-* Flechette 
+* [Interdiction](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Weapon-Guide:-Missile-Warfare#interdiction-missile)
+* [Nano](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Weapon-Guide:-Missile-Warfare#nano-missile)
+* [Flechette](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Weapon-Guide:-Missile-Warfare#flechette-missile)
 
 The most typical ordnance, is the Concussion, with an atypical range of 3km, for the standard engagement, I will use this type, with an Imperial Interceptor, as the Shooter, and an New-Republic RZ2 A-Wing, as the Target.
 
@@ -69,6 +69,8 @@ Interdiction, is an Faction-Specific Missile type, fielded by Imperial Starfight
 
 Once triggered, this homing missile, splits into unguided projectiles, that each generate an long-range AOE field, that blocks the ability to activate Jump-Drives (Hyperdrives), within the field, with an additional blurring of everything in the field: This does not affect actual targeting, merely visuals.
 
+Interdiction Missiles, field Vibrant Red Trails, similar to Flares.
+
 The effect is short lasting, having an approx duration of 8 seconds once triggered.
 
 ## Nano Missile
@@ -77,6 +79,7 @@ Nano Missiles, are Faction-Specific Missile type, fielded by the New-Republic, t
 
 This missile, acts as an incredibly agile Concussion-Missile with increased speed, though it suffers a damage reduction compared to the Concussion: While not an support-missile, it is however quite difficult to dodge, and has a damage resistance to AMS-Fire.
 
+Nano Missiles, have a teal glow, and no smoke unlike most missiles.
 
 ## Flechette Missile
 
@@ -84,6 +87,7 @@ Flechette, is an Faction-Specific Missile type, fielded by the Rebellion, in sel
 
 Once Detonated, the Flechette launches an barrage of jagged metal projectiles, in a 90-degree cone up to 500 meters, towards the triggering direction, this cone of shrapnel, has shield-bypass properties, making it dangerous to lighter starfighters including those reliant on shielding.
 
+Flechette is a grey-smoke trail, that I plan to make orange-tinted later.
 
 ***
 

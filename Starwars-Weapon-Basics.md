@@ -78,6 +78,8 @@ Against Larger targets, these missiles typically suffer damage loss, and their t
 
 Some Variants of Concussion Missiles, exchange tracking-effectiveness for damage.
 
+[Missile Warfare Guide](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Weapon-Guide:-Missile-Warfare)
+
 ***
 
 ## **Proton Torpedoes**

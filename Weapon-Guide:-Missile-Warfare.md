@@ -1,3 +1,4 @@
+![](https://github.com/LordKreeg/ARMCOSWProjSE/blob/master/WikiImages/SW_Wiki_Headers_Mechanics.png)
 # Introduction to Missile Warfare
 
 Missiles, come in several flavors, easily identified by smoke colours, for the most part, on the battlefield.

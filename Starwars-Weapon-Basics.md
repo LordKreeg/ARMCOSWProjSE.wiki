@@ -115,7 +115,7 @@ Both Kinds, are capable of Armor Penetration, making them effective at coring ou
 Capital-Grade Mass-Drivers, typically are less effective at targeting smaller-ships.
 Pirates & Mandolorian Vessels, are the most common users of these weapons.
 
-[https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Weapon-Guide:-Ballistics](Ballistic Guide)
+[Ballistics Guide](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Weapon-Guide-Ballistics)
 
 ***
 
@@ -170,7 +170,7 @@ Large Turrets are Capable of Hull & Shield Penetration, however are less effecti
 
 Fighter-craft Magnetic-Accelerators, downgrade from Full Shield Penetration to Partial-Penetration, losing damage while bypassing Shields, in addition to reductions when hitting Heavy-Armor.
 
-[https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Weapon-Guide:-Ballistics](Ballistic Guide)
+[Ballistics Guide](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Weapon-Guide-Ballistics)
 
 ***
 

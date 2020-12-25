@@ -1,6 +1,8 @@
 ![](https://github.com/LordKreeg/ARMCOSWProjSE/blob/master/WikiImages/SW_Wiki_Headers_Mechanics.png)
 # Introduction to Missile Warfare
 
+![](https://github.com/LordKreeg/ARMCOSWProjSE/blob/master/WikiImages/SW_MissileGuide.png)
+
 Missiles, come in several flavors, easily identified by smoke colours, for the most part, on the battlefield.
 
 Understanding these types, is key, to guessing their actual threat to your warship let alone your starfighter.

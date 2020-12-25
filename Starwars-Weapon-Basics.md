@@ -115,6 +115,8 @@ Both Kinds, are capable of Armor Penetration, making them effective at coring ou
 Capital-Grade Mass-Drivers, typically are less effective at targeting smaller-ships.
 Pirates & Mandolorian Vessels, are the most common users of these weapons.
 
+[https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Weapon-Guide:-Ballistics](Ballistic Guide)
+
 ***
 
 ## **Ion Cannons**
@@ -167,6 +169,8 @@ Magnetic Accelerators, are Kinetic-based Anti-Armor weapons, while slower to fir
 Large Turrets are Capable of Hull & Shield Penetration, however are less effective across grid-sizes and suffer damage reductions against Heavy-Armor.
 
 Fighter-craft Magnetic-Accelerators, downgrade from Full Shield Penetration to Partial-Penetration, losing damage while bypassing Shields, in addition to reductions when hitting Heavy-Armor.
+
+[https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Weapon-Guide:-Ballistics](Ballistic Guide)
 
 ***
 

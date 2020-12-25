@@ -19,6 +19,12 @@ Faction Specific Missiles, also exist
 * [Nano](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Weapon-Guide:-Missile-Warfare#nano-missile)
 * [Flechette](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Weapon-Guide:-Missile-Warfare#flechette-missile)
 
+
+Counter-Measures, come in 3 flavors, at present.
+* Anti-Missile-System
+* Flare
+* Advanced-Flare
+
 The most typical ordnance, is the Concussion, with an atypical range of 3km, for the standard engagement, I will use this type, with an Imperial Interceptor, as the Shooter, and an New-Republic RZ2 A-Wing, as the Target.
 
 
@@ -90,6 +96,36 @@ Flechette, is an Faction-Specific Missile type, fielded by the Rebellion, in sel
 Once Detonated, the Flechette launches an barrage of jagged metal projectiles, in a 90-degree cone up to 500 meters, towards the triggering direction, this cone of shrapnel, has shield-bypass properties, making it dangerous to lighter starfighters including those reliant on shielding.
 
 Flechette is a grey-smoke trail, that I plan to make orange-tinted later.
+
+***
+
+## Anti-Missile-System
+
+Anti-Missile-Systems, or AMS, are automatic defenses, that target incoming missiles; They come in 2 flavors, Projectile & Beam.
+
+Beams, are Hit-scan AMS, that works best against lighter-missiles, struggling (needing more time per missile) to destroy heavier ordnance, they have a set active period, before needing to cycle down, large swarms can overwhelm such units: Some Beams, field an Lock-Scrambling Field, but these are rare, one such ship, is the New Republic's RZ-2 A-Wing.
+
+Projectiles, are high-velocity shots, often micro-caliber laser-cannons, that typically have small cycle periods between interception-periods, letting them remain active more reliably, for extensive usage: Typically lacking Scrambling-Fields, they do however scale better against missile swarms, with their damage against missiles being per shot instead of per second.
+
+
+## Flare
+
+Flares, are time-delayed (or impact) Active-Anti-Missile-Defenses, being manually fired from Launchers on starfighters.
+
+After traveling their distance', or hitting something, Flares will generate an AOE Field that scrambles Tracking, traditionally with 25% Chance per pulse, the standard Flare range is 300 meters travel, for an 150-meter radius.
+
+Flares themselves can not be affected, or targeted by Defensive systems, and deal no practical damage to non-missiles.
+
+
+## Improved Flare
+
+Improved Flares, are time-delayed (or impact) Active-Anti-Missile-Defenses, being manually fired from Launchers some elite starfighters. (Often Imperial Elite Starfighters, such as the TIE Defender)
+
+What they differ from standard flares, is their splitting into 5 smaller flares', once they reach 300 meters, this split has minor-explosive damage, with each smaller flare, having an 90 meter Lock-Scrambling field after traveling 90 meters from the split.
+
+Each smaller Flare, has a 65% Lock-Scramble chance against missiles, in their 90 meter radius.
+
+Improved Flares themselves can not be affected, or targeted by Defensive systems, and deal minor practical damage to non-missiles.
 
 ***
 

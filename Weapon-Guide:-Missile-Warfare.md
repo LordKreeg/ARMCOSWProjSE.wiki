@@ -119,7 +119,9 @@ Flares themselves can not be affected, or targeted by Defensive systems, and dea
 
 ## Improved Flare
 
-Improved Flares, are time-delayed (or impact) Active-Anti-Missile-Defenses, being manually fired from Launchers some elite starfighters. (Often Imperial Elite Starfighters, such as the TIE Defender)
+Improved Flares, are time-delayed (or impact) Active-Anti-Missile-Defenses, being manually fired from Launchers on some elite starfighters.
+
+(Often Imperial Elite Starfighters, such as the TIE Defender)
 
 What they differ from standard flares, is their splitting into 5 smaller flares', once they reach 300 meters, this split has minor-explosive damage, with each smaller flare, having an 90 meter Lock-Scrambling field after traveling 90 meters from the split.
 

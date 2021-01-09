@@ -7,6 +7,8 @@ Missiles, come in several flavors, easily identified by smoke colours, for the m
 
 Understanding these types, is key, to guessing their actual threat to your warship let alone your starfighter.
 
+For specific Missile, Torpedo, or Bomb Specs, visit [The Ordnance Guide.](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Ordnance-Types)
+
 **Standard Types, are as follows**
 * [Concussion](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Weapon-Guide:-Missile-Warfare#concussion--assault-concussion-missile)
 * [Assault Concussion](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Weapon-Guide:-Missile-Warfare#concussion--assault-concussion-missile)

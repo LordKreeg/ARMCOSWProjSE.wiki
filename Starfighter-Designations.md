@@ -4,6 +4,8 @@ Starfighters, in both Lore, and in the ARMCO Starwars Project, have designations
 
 This should assist in the understanding, of the suggested role, that parts follow', but are not restricted to.
 
+For Information, on Missiles Referenced here, visit the [Missile Guide Page](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Weapon-Guide:-Missile-Warfare).
+
 ***
 
 ## Elite

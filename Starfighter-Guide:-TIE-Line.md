@@ -1,0 +1,223 @@
+![](https://github.com/LordKreeg/ARMCOSWProjSE/blob/master/WikiImages/SW_Wiki_Headers_EmpirePages.png)
+
+# Introduction
+Each TIE, of the Series (in this we only reference High-Quality TIE Releases), available in the ARMCO Starwars Project, has a specialty, strengths, and weaknesses. 
+
+
+***
+
+TIE Fighter
+
+Standard TIE, Light and Universal, the TIE Fighter is best against light ground forces or starfighters.
+
+**Equipment:**
+* TIE Laser-Cannon Pair (Center-Mounted, Gimbal), 300-meter range, Laser-Cannon Type
+* 2 Solar Panels
+* Standardized Top Hatch (Connector)
+* Strut-Mounted Battery & Gyro
+
+Role: 
+* Starfighter
+
+Weakness:
+* Limited to Laser-Cannons, Longer-Ranged Fire can rip it apart.
+
+
+***
+
+
+
+TIE Interceptor
+
+The TIE Interceptor, is a faster & better armed TIE Fighter, acting as per named, as an Interceptor, and is quite dangerous to starfighters, with later models fielding deadly warhead Launchers.
+
+**Equipment:**
+* TIE Laser-Cannon Pair (Center-Mounted, Gimbal), 300-meter range, Laser-Cannon Type
+* 4 Wing-Tip Laser-Cannons, 300-meter range, Laser-Cannon Type
+* Post-Endor Design, Sports 2-Tube Launchers, mounted on the Outside of each Solar-Wing
+* 2 Solar Panels
+* Standardized Top Hatch (Connector)
+* Strut-Mounted Battery & Gyro
+
+**Ordnance: 4 Salvo**
+* Concussion Missile
+* Interdiction Missile
+* Magpulse Missile
+* Scrampulse Missile
+* Flare
+
+Role: 
+* Interceptor , General Starfighter
+
+Weakness:
+* Deadly towards Enemy Starfighters, lacks heavier ordnance against shielded or large-ships.
+
+
+***
+
+
+
+TIE Avenger
+
+The TIE Avenger, is a Pre-Endor Interceptor Off-Shoot, that had several variants, ARMCO's uses a 6-Laser-Cannon Setup, with an enlarged Warhead Launcher system, to give it purpose in Post-Endor Outfittings.
+
+**Equipment:**
+* TIE Laser-Cannon Pair (Center-Mounted, Gimbal), 300-meter range, Laser-Cannon Type
+* 4 Wing-Tip Laser-Cannons, 300-meter range, Laser-Cannon Type
+* Pair of 4-Tube Launchers, mounted onto the Sides of the Cockpit
+* 2 Solar Panels, 4 Solar Wing Tips
+* Standardized Top Hatch (Connector)
+* Chassis-Mounted Battery & Gyro
+
+**Ordnance: 8 Salvo**
+* Concussion Missile
+* Proton Torpedo
+* I-Flare
+
+Role: 
+* Interceptor Hybrid , Flexible-Firepower 
+
+Weakness:
+* Flexible in Engaging Large or Small Targets, but suffers against Shields & against AMS.
+
+
+***
+
+
+
+TIE Hunter
+
+The TIE Hunter, is a predatory starfighter, armed with flexible Ion-Cannons, Laser-Cannons, and warhead Launchers, capable of firing the limited-access Web-Missiles.
+
+**Equipment:**
+* TIE Laser-Cannon Pair (Center-Mounted, Gimbal), 300-meter range, Laser-Cannon Type
+* 2x Ion-Cannons, 300-meter range, Ion-Cannon Type
+* 4x Paired Wing-Tip Laser-Cannons, 300-meter range, Laser-Cannon Type, (8 Laser Cannons)
+* 2x 2-Tube Launchers, mounted on the Outside of each Solar-Wing
+* 2-4 Solar Panel-Add-Ons
+* Standardized Top Hatch (Connector)
+* Chassis Battery & Gyro
+
+**Ordnance: 4 Salvo**
+* Concussion Missile
+* Interdiction Missile
+* Magpulse Missile
+* WEB Missile
+* I-Flare
+
+Role: 
+* Interceptor , Adaptive Starfighter Killer \ Duelist
+
+Weakness:
+* Best against Starfighters , suffers against larger targets & Groups.
+
+***
+
+
+
+TIE Defender
+
+The TIE Defender, is an Elite Hybrid Starfighter, armed with an impressive array of weapon systems.
+
+**Equipment:**
+
+* Warhead Launcher Pair
+* 2 Duel-Laser-Cannon Arrays (Left & Right Wing Mounts), 300-meter range, Laser-Cannon Type
+* Twin Ion-Cannon Array, 300-meter range , Ion-Cannon Type
+* 6 Wing-Tip Laser-Cannons, 300-meter range, Laser-Cannon Type
+* 2 Solar Panels
+* Standardized Top Hatch (Connector)
+* Strut-Mounted Battery & Gyro
+
+**Ordnance: 4 Salvo**
+* Concussion Missile
+* Interdiction Missile
+* Advanced Proton Torpedeo
+* Ion Torpedo
+* MIRV Missile
+* Magpulse Missile
+* Scrampulse Missile
+* I-Flare
+
+Role: 
+* Hybrid-Starfighter, Heavily Armed, Anti-Large Specialized
+
+Weakness:
+* Vulnerable to Magpulse Weaponry due to Power-Hungry Weapon-Systems - Deadly as Sin to Shield-Reliant Anything.
+
+
+***
+
+
+
+TIE Bomber
+
+The TIE Bomber is a Standard-fare Bomber craft, fielding Proton-Bombs and Missiles', with the ARMCO Variant equipped with additional Concussion-Launchers.
+
+**Equipment:**
+* TIE Laser-Cannon Pair (Center-Mounted, Gimbal), 300-meter range, Laser-Cannon Type
+* 3-Shaft Bomb-Bay
+* 1-Tube Primary Launcher
+* 4-Tube Secondary Launcher
+* 2 Solar Panels
+* Standardized Top Hatch (Connector)
+* Strut-Mounted Battery & Gyro
+
+**Ordnance Primary: 3 Salvo**
+* Concussion Missile
+* Proton Torpedo
+* Magpulse Missile
+* Scrampulse Missile
+* Flare
+
+**Ordnance Secondary: 4 Salvo**
+* Concussion Missile
+
+**Ordnance Bomb-Bay: 3 Salvo**
+* Proton Bomb
+
+Role: 
+* Bomber
+
+Weakness:
+* Sluggish Agility makes it an easy target, Plentiful AMS can remove the threat of accurate missile fire.
+
+
+***
+
+
+
+TIE Oppressor
+
+The TIE Oppressor, is an Elite Light-Bomber, sporting an robust & agile frame, the Oppressor also carries a Heavy-Launcher, in addition to its Bomb-Bay, providing access to heavier Imperial missile options, in addition the Frame has extra energy available allowing further mountings easily.
+
+**Equipment:**
+* TIE Laser-Cannon Pair (Center-Mounted, Gimbal), 300-meter range, Laser-Cannon Type
+* 4-Shaft Bomb-Bay
+* 6-Tube Heavy Launcher
+* 3 Solar Panels, 3 Solar Wing-Tips
+* Standardized Top Hatch (Connector)
+* Chassis-Mounted Battery & Gyro
+
+**Ordnance Launcher: 6 Salvo**
+* Concussion Missile
+* Interdiction Missile
+* I-7 Ion-Pulse Missile
+* MIRV ST2mk4 Missile
+* I-Flare
+
+**Ordnance Bomb-Bay: 4 Salvo**
+* Proton Bomb
+* CL-2 Anti-Starfighter Bomb
+* Concussion Bomb
+* Magpulse Bomb
+* Missile-Jammer Bomb
+* Micro-Ionic-Charge-mk02 Bomb
+
+Role: 
+* Elite Bomber, Heavy Ordnance Carrier
+
+Weakness:
+* Vulnerable to AMS when engaging Starfighters, Anti-Large Weapons are limited to Bomb-Launching
+
+

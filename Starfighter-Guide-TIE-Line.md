@@ -3,6 +3,8 @@
 # Introduction
 Each TIE, of the Series (in this we only reference High-Quality TIE Releases), available in the ARMCO Starwars Project, has a specialty, strengths, and weaknesses. 
 
+Empire Information, visit their [Faction Page](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Faction:-Galactic-Empire)
+
 Information of Referenced Missiles, via [Ordnance Types Available](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Ordnance-Types)
 
 

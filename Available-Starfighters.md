@@ -61,7 +61,7 @@ Visit The Other ARMCO Starwars Mods, to access a Y-Wing, X-Wing, and another A-W
 * [Mining Guild TIE](https://steamcommunity.com/sharedfiles/filedetails/?id=1405501567)
 
 **High-Quality TIE Line**
-
+[TIE Guide](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starfighter-Guide-TIE-Line)
 * [TIE Droid (High Quality)](https://steamcommunity.com/sharedfiles/filedetails/?id=2137725703)
 * [TIE Fighter (High Quality)](https://steamcommunity.com/sharedfiles/filedetails/?id=2000667561)
 * [Guild TIE Fighter (High Quality)](https://steamcommunity.com/sharedfiles/filedetails/?id=2262745997)

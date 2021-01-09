@@ -1,0 +1,95 @@
+# Starfighter Designations 
+
+Starfighters, in both Lore, and in the ARMCO Starwars Project, have designations, that help inform the Original Intent, Qualities or the like - modified Starfighters, regardless if Uglies, or Player-Improved, don't fully follow the Designation, but their parts used do.
+
+This should assist in the understanding, of the suggested role, that parts follow', but are not restricted to.
+
+***
+
+## Elite
+
+Elite Starfighter Chassis's field a higher quality, selection, or access to restricted armaments or Ordnance.
+
+Among Primary Faction Starfighters, this often means their Faction-Specific Missile type, such the **New Republic** Nano-Missile, or **Imperial** Interdiction Missile , while the specifics of their payload, rests in their Class Designation, and the frame itself.
+
+**Elite-Interceptors**, typically have access to more Anti-Starfighter Missiles.
+
+**Elite-Bombers**, typically have access to more Ordnance, such as Magpulse Bombs.
+
+**Elite-Hybrids**, typically have access to Advanced Versions of Anti-Capital Torpedoes & Anti-Starfighter Missiles.
+
+**Sub-Elites**, however, typically have a small increase to selection dependent on their Class, and \ or access to their Faction-Missile, but little else.
+
+**Elite-Droids** , typically just have heavier , or more numerous weaponry access.
+
+***
+
+**Classes**
+
+***
+
+***
+
+## Fighter Class
+
+The Fighter Class, is the standard anti-starfighter Combatant, with a limited but generalized selection of weaponry, typically in small numbers.
+
+Generalized weaponry, includes Laser-Cannons, Slug-Throwers, Masers.
+
+***
+
+## Interceptor Class
+
+The Interceptor Class, is focused on engaging & destroying enemy starfighters, and typically holds anti-starfighter weaponry exclusively.
+
+Missile Carriers, typically have access to Concussion-Missiles.
+
+***
+
+## Bomber Class
+
+The Bomber Class, is focused on engaging Large-Grid type targets, using Bomb-Type Ordnance.
+
+Missile Carriers, typically have access to Concussion-Missiles, and Proton-Torpedoes.
+
+Bomb Selection, is available, typically with Proton-Bombs
+
+***
+
+## Hybrid Class
+
+The Hybrid Class, is the Fighter-Bomber-Hybrid, and is an rare mix of dual specialization, providing weaponry to engage each type, to an extent.
+
+Missile Carriers, typically have access to Concussion-Missiles & Proton-Torpedoes.
+
+***
+
+**Designations**
+
+***
+
+
+
+## Heavy-Weapons Carrier
+
+The Heavy-Weapons Carrier Designation, informs that the Weapon systems onboard, include Heavier-Ordnance Packages, such as higher-yield explosives, Large-Scale MIRV, Heavy-Bombs, or similar Heavy-Ordnance.
+
+Heavy Ordnance Examples, are MIRV ST2mk4 (Imperial) Missiles.
+
+
+***
+
+## Duelist 
+
+The Duelist, is specialized for single-target engagement, or has weaponry designed to weaken singular targets for extermination.
+
+Example Weaponry, are Magpulse, Scrampulse, WEB, Crippler, or Ion-WEB Missiles.
+
+
+***
+
+## AMS Carrier
+
+The AMS Carrier, holds starfighter grade Anti-Missile-Systems, allowing it to directly intercept incoming Missiles, defending itself or others.
+
+An AMS Carrier Payload, can be an anti-missile-laser-system such as the one mounted on the New Republic RZ-2 A-Wing Chassis.

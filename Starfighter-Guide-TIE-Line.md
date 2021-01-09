@@ -6,7 +6,7 @@ Each TIE, of the Series (in this we only reference High-Quality TIE Releases), a
 
 ***
 
-TIE Fighter
+## TIE Fighter
 
 Standard TIE, Light and Universal, the TIE Fighter is best against light ground forces or starfighters.
 
@@ -27,7 +27,7 @@ Weakness:
 
 
 
-TIE Interceptor
+## TIE Interceptor
 
 The TIE Interceptor, is a faster & better armed TIE Fighter, acting as per named, as an Interceptor, and is quite dangerous to starfighters, with later models fielding deadly warhead Launchers.
 
@@ -57,7 +57,7 @@ Weakness:
 
 
 
-TIE Avenger
+## TIE Avenger
 
 The TIE Avenger, is a Pre-Endor Interceptor Off-Shoot, that had several variants, ARMCO's uses a 6-Laser-Cannon Setup, with an enlarged Warhead Launcher system, to give it purpose in Post-Endor Outfittings.
 
@@ -85,7 +85,7 @@ Weakness:
 
 
 
-TIE Hunter
+## TIE Hunter
 
 The TIE Hunter, is a predatory starfighter, armed with flexible Ion-Cannons, Laser-Cannons, and warhead Launchers, capable of firing the limited-access Web-Missiles.
 
@@ -115,7 +115,7 @@ Weakness:
 
 
 
-TIE Defender
+## TIE Defender
 
 The TIE Defender, is an Elite Hybrid Starfighter, armed with an impressive array of weapon systems.
 
@@ -150,7 +150,7 @@ Weakness:
 
 
 
-TIE Bomber
+## TIE Bomber
 
 The TIE Bomber is a Standard-fare Bomber craft, fielding Proton-Bombs and Missiles', with the ARMCO Variant equipped with additional Concussion-Launchers.
 
@@ -187,7 +187,7 @@ Weakness:
 
 
 
-TIE Oppressor
+## TIE Oppressor
 
 The TIE Oppressor, is an Elite Light-Bomber, sporting an robust & agile frame, the Oppressor also carries a Heavy-Launcher, in addition to its Bomb-Bay, providing access to heavier Imperial missile options, in addition the Frame has extra energy available allowing further mountings easily.
 

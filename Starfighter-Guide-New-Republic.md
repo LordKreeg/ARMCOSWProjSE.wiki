@@ -12,6 +12,36 @@ Information of Referenced Missiles, via [Ordnance Types Available](https://githu
 ***
 
 
+## RZ-2 A-Wing
+
+
+[Tags:](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starfighter-Designations) Interceptor, AMS Carrier
+
+The New Republic RZ-2 A-Wing, is the latest in the A-Wing Line, replacing the RZ-1 developed during the Civil-war Era.
+
+**Equipment:**
+
+* Warhead Launcher Pair
+* 2x Side-Mounted 180-Fixed-Arc Laser Cannons, 450m, Laser-Cannon Type
+* Reactor Equipped
+* Hyperdrive
+* Over-tuned Forward-Acceleration
+* Rearward Laser-Anti-Missile-System
+
+**Ordnance: 2 Salvo**
+* Concussion Missile
+* Scrampulse Missile
+* Flare
+
+Role: 
+* Interceptor-Starfighter, Lightly armed with Concussions & Swivel Laser-Cannons, the Agile RZ-2 can outrun or chase down most starfighters.
+
+Weakness:
+* AMS is limited to rearward Firing-Arc leaving forward-inbound missiles unopposed, Direct-Fire Weaponry from Behind can destroy Battery & Hyperdrive quickly.
+
+
+***
+
 
 ## E-Wing
 

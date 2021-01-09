@@ -80,6 +80,8 @@ Some Variants of Concussion Missiles, exchange tracking-effectiveness for damage
 
 [Missile Warfare Guide](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Weapon-Guide:-Missile-Warfare)
 
+[Ordnance Types Available](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Ordnance-Types)
+
 ***
 
 ## **Proton Torpedoes**
@@ -90,6 +92,8 @@ Proton Torpedoes, are typically Energy-Based Heavy Ordnance with limited trackin
 Their tracking Capacity, typically suffers slightly, but their health-pool is inversely larger.
 Star-fighters are the most common user, of these Weapons.
 
+[Ordnance Types Available](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Ordnance-Types)
+
 ***
 
 ## **Proton Bombs**
@@ -99,6 +103,8 @@ Proton Bombs, are Energy-Based Fighter-craft Ordnance, that can't be targeted by
 With a crippling de-buff against smaller-targets, the weapons are best served in targeting large-grid ships.
 
 This Ordnance charges, has an incredibly low velocity compared to other explosive Ordnance, but has incredible Blast Radius & Damage Output.
+
+[Ordnance Types Available](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Ordnance-Types)
 
 ***
 

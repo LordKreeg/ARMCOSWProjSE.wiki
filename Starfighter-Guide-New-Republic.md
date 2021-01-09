@@ -31,7 +31,7 @@ The New Republic E-Wing, is an off-shoot of the X-Wing Program, and features Syn
 * 2x Wing-Mounted Engine-Pair
 
 **Ordnance: 2 Salvo**
-* Concussion Missile
+* Advanced Concussion Missile
 * Nano Missile
 * Advanced Proton Torpedo
 * Magpulse Missile
@@ -49,7 +49,7 @@ Weakness:
 ## T-70 X-Wing
 
 
-[Tags:](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starfighter-Designations) Elite-Hybrid
+[Tags:](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starfighter-Designations) Elite-Hybrid, Duelist 
 
 The New Republic X-Wing, is an modernized variant of the venerable X-Wing Line, featuring split-engine technology.
 
@@ -67,6 +67,7 @@ The New Republic X-Wing, is an modernized variant of the venerable X-Wing Line, 
 * Nano Missile
 * Proton Torpedo
 * Magpulse Missile
+* WEB Missile
 * Flare
 
 Role: 

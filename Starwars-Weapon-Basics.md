@@ -6,6 +6,8 @@ This will explain the function & role, of the numerous Weapon system Classes.
 
 This is best noted, with Vong & Sith Weaponry.
 
+Missiles, Torpedoes, and Bombs, also have additional types; [Ordnance Types Available](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Ordnance-Types)
+
 **Index**
 * [Pulsewave](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starwars-Weapon-Basics#pulsewave-blasterscannonsrepeaters)
 * [Laser-Cannon](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starwars-Weapon-Basics#laser-cannons)

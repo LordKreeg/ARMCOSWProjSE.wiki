@@ -48,7 +48,7 @@ Weakness:
 
 [Tags:](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starfighter-Designations) Elite-Hybrid
 
-The New Republic E-Wing, is an off-shoot of the X-Wing Program, and features Synthetic tibanna-supplied Weapon systems.
+The New Republic E-Wing, is an off-shoot of the X-Wing Program, and features Synthetic tibanna-supplied Weapon systems, with access to the Tri-Flare system.
 
 **Equipment:**
 

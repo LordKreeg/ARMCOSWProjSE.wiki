@@ -23,9 +23,10 @@ Faction Specific Missiles, also exist
 
 
 Counter-Measures, come in 3 flavors, at present.
-* Anti-Missile-System
+* [Anti-Missile-System](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Weapon-Guide%3A-Missile-Warfare/_edit#anti-missile-system)
 * Flare
-* Advanced-Flare
+* Improved-Flare
+* Tri-Flare
 
 The most typical ordnance, is the Concussion, with an atypical range of 3km, for the standard engagement, I will use this type, with an Imperial Interceptor, as the Shooter, and an New-Republic RZ2 A-Wing, as the Target.
 
@@ -130,6 +131,23 @@ What they differ from standard flares, is their splitting into 5 smaller flares'
 Each smaller Flare, has a 65% Lock-Scramble chance against missiles, in their 90 meter radius.
 
 Improved Flares themselves can not be affected, or targeted by Defensive systems, and deal minor practical damage to non-missiles.
+
+
+
+## Tri Flare
+
+Tri Flares, are time-delayed (or impact) Active-Anti-Missile-Defenses, being manually fired from Launchers on some elite starfighters.
+
+(Often New Republic Elite Starfighters, such as the E-Wing & T-70 X-Wing)
+
+What they differ from standard flares, is their splitting into 3 smaller flares' backwards towards the fighter, once they reach 150 meters, this split has minor-explosive damage, with each smaller flare, having an 90 meter Lock-Scrambling field after traveling 90 meters from the split.
+
+This inverted launching back towards the parent starfighter, was a change, to improve close-range defense effectiveness.
+
+Each smaller Flare, has a 65% Lock-Scramble chance against missiles, in their 90 meter radius.
+
+Tri Flares themselves can not be affected, or targeted by Defensive systems, and deal minor practical damage to non-missiles.
+
 
 ***
 

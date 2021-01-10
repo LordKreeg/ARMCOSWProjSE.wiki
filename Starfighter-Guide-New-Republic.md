@@ -65,7 +65,7 @@ The New Republic E-Wing, is an off-shoot of the X-Wing Program, and features Syn
 * Nano Missile
 * Advanced Proton Torpedo
 * Magpulse Missile
-* Flare
+* T-Flare
 
 Role: 
 * Hybrid-Starfighter, Moderately Armed with Heavy Laser-Cannons, and Advanced Torpedoes, with thicker armor than the X-Wing.
@@ -98,7 +98,7 @@ The New Republic X-Wing, is an modernized variant of the venerable X-Wing Line, 
 * Proton Torpedo
 * Magpulse Missile
 * WEB Missile
-* Flare
+* T-Flare
 
 Role: 
 * Hybrid-Starfighter, Moderately Armed with 4 Laser-Cannons and Proton-Torpedo-Capable Warhead Launchers.

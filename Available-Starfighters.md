@@ -16,6 +16,7 @@ These are the Star-fighters presently Logged as available in Rebirth, at the tim
 ## **New Republic** ![](https://github.com/LordKreeg/ARMCOSWProjSE/blob/master/WikiImages/NewRepublic_Icon.png)
 
 ***
+[New Republic Fighter Guide](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starfighter-Guide-New-Republic)
 
 **Interceptors**
 * [RZ2 A-Wing](https://steamcommunity.com/sharedfiles/filedetails/?id=1966990028)

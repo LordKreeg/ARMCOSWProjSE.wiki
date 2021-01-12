@@ -119,7 +119,7 @@ The H-60 is an New Republic Re-production of the older craft developed during th
 * 2x Duel-Laser-Cannon Medium Turret, 450m, Laser-Cannon Type
 * Ion-Cannon Pair (Wing-Mounted), 400m, Ion-Cannon Type
 * 3-Shaft Bomb-Bay
-* 8-Tube Launcher
+* 8-Tube Proton-Launcher
 * 2 Cockpits
 * Reactor Equipped
 * Hyperdrive Equipped
@@ -136,6 +136,44 @@ Role:
 
 Weakness:
 * Sluggish Agility makes it an easy target, huge profile makes it hard to miss.
+
+
+***
+
+
+
+## Y-Wing
+
+
+[Tags:](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starfighter-Designations) Bomber
+
+The New Republic Y-Wing, is the latest in the Y-Wing Line, replacing the multiple Models of Y-Wing developed during the Galactic Republic Era, and Civil-War Era.
+
+**Equipment:**
+
+* Warhead Launcher Pair
+* Front-Mounted Laser Cannons, Fixed-Direction, 300m, Laser-Cannon Type
+* Reactor Equipped
+* Hyperdrive
+* Turret Mounting , 300m, Ion-Cannon Type (Standard), Laser-Cannon Type(Variant)
+* 2-Shaft Bomb-Bay
+
+**Ordnance Launcher: 2 Salvo**
+* Advanced Proton Torpedo
+* Ion Torpedo
+* Concussion Missile
+* Flare
+
+**Ordnance Bomb-Bay: 4 Salvo**
+* Proton Bomb
+* Magpulse Bomb
+* CL-3
+
+Role: 
+* Standard Bomber, with a more flexible armament, of Laser-Cannons, Turreted Weaponry, Multi-Payload Warhead Launcher & Bomb-Bay.
+
+Weakness:
+* Sluggish, with non-gimbal Laser-Cannon armament makes Anti-Starfighter capacity less effective.
 
 
 ***

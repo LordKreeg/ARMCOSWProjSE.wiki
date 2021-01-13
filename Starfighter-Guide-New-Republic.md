@@ -145,9 +145,9 @@ Weakness:
 ## Y-Wing
 
 
-[Tags:](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starfighter-Designations) Bomber
+[Tags:](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starfighter-Designations) Sub-Elite-Bomber
 
-The New Republic Y-Wing, is the latest in the Y-Wing Line, replacing the multiple Models of Y-Wing developed during the Galactic Republic Era, and Civil-War Era.
+The New Republic Y-Wing, is the latest in the Y-Wing Line, replacing the multiple Models of Y-Wing developed during the Galactic Republic Era, and Civil-War Era: It provides, the New Republic, with an Advanced Bomber, ahead of the K-Wing Starfighters.
 
 **Equipment:**
 
@@ -170,7 +170,7 @@ The New Republic Y-Wing, is the latest in the Y-Wing Line, replacing the multipl
 * CL-3
 
 Role: 
-* Standard Bomber, with a more flexible armament, of Laser-Cannons, Turreted Weaponry, Multi-Payload Warhead Launcher & Bomb-Bay.
+* Advanced Bomber, with a more flexible armament, of Laser-Cannons, Turreted Weaponry, Multi-Payload Warhead Launcher & Bomb-Bay.
 
 Weakness:
 * Sluggish, with non-gimbal Laser-Cannon armament makes Anti-Starfighter capacity less effective.

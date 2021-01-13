@@ -189,11 +189,11 @@ The New Republic Ionizer, is an early model of the I4 Ionizer, fielding 4 Ion-Ca
 **Equipment:**
 
 * Warhead Launcher Pair
-* Nose-Mounted Laser Cannon Pair (Gimbal-Set), 450m, Laser-Cannon Type
-* 2x Wing-Mounted Twin Ion-Cannon Turret , 450m, Ion-Cannon Type
+* Nose-Mounted Laser Cannon Pair (Limited-Arc Array), 450m, Laser-Cannon Type
+* 2x Wing-Mounted Twin Ion-Cannon (Limited-Arc Array) , 450m, Ion-Cannon Type
 * Reactor Equipped
 * Hyperdrive Equipped
-* Over-tuned Forward-Acceleration
+* Higher Forward Acceleration
 
 **Ordnance: 2 Salvo**
 * Advanced Concussion Missile
@@ -202,7 +202,7 @@ The New Republic Ionizer, is an early model of the I4 Ionizer, fielding 4 Ion-Ca
 * Flare
 
 Role: 
-* Starfighter, armed with plentiful anti-shield firepower, the Ionizer is a strong counter to shield-heavy opponents.
+* Sub-Elite Starfighter, armed with plentiful anti-shield firepower, the Ionizer is a strong counter to shield-heavy opponents. Features Direct-Fire weaponry, at a slight range advantage over standard 300m engagements.
 
 Weakness:
 * Primary Firepower easily stripped by destroying Wings, Heaviest Non-Ion Damage-Source is Warhead Launcher leaving vulnerability to AMS.

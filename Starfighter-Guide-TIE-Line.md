@@ -137,7 +137,7 @@ Weakness:
 
 [Tags:](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starfighter-Designations) Elite-Hybrid
 
-The TIE Defender, is an Elite Hybrid Starfighter, armed with an impressive array of weapon systems.
+The TIE Defender, is an Elite Hybrid Starfighter, armed with an impressive array of weapon systems, and advanced armament.
 
 **Equipment:**
 
@@ -150,7 +150,7 @@ The TIE Defender, is an Elite Hybrid Starfighter, armed with an impressive array
 * Strut-Mounted Battery & Gyro
 
 **Ordnance: 4 Salvo**
-* Concussion Missile
+* Advanced Concussion Missile
 * Interdiction Missile
 * Advanced Proton Torpedeo
 * Ion Torpedo

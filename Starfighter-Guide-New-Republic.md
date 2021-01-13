@@ -57,7 +57,7 @@ The New Republic E-Wing, is an off-shoot of the X-Wing Program, and features Syn
 * 2x Wing-Mounted Heavy-Laser Cannons, 450m, Laser-Cannon Type
 * Reactor Equipped
 * Lifesupport Equipped , With Solar-Powered Oxygen-Recycle-System
-* Hyperdrive
+* Hyperdrive Equipped
 * 2x Wing-Mounted Engine-Pair
 
 **Ordnance: 2 Salvo**
@@ -89,7 +89,7 @@ The New Republic X-Wing, is an modernized variant of the venerable X-Wing Line, 
 * 4x Wing-Mounted Laser Cannons (Gimbal) , 450m, Laser-Cannon Type
 * Reactor Equipped
 * Lifesupport Equipped , Ice-Fed
-* Hyperdrive
+* Hyperdrive Equipped
 * 4x Rear-Mounted Engine-Pair
 
 **Ordnance: 2 Salvo**
@@ -154,7 +154,7 @@ The New Republic Y-Wing, is the latest in the Y-Wing Line, replacing the multipl
 * Warhead Launcher Pair
 * Front-Mounted Laser Cannons, Fixed-Direction, 300m, Laser-Cannon Type
 * Reactor Equipped
-* Hyperdrive
+* Hyperdrive Equipped
 * Turret Mounting , 300m, Ion-Cannon Type (Standard), Laser-Cannon Type(Variant)
 * 2-Shaft Bomb-Bay
 
@@ -177,4 +177,37 @@ Weakness:
 
 
 ***
+
+
+## Ionizer
+
+
+[Tags:](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starfighter-Designations) Sub-Elite Starfighter, Heavy-Weapons Carrier
+
+The New Republic Ionizer, is an early model of the I4 Ionizer, fielding 4 Ion-Cannons, Laser-Cannons, and a 2-Tube Warhead Launcher, instead of the Disruptor Torpedoes.
+
+**Equipment:**
+
+* Warhead Launcher Pair
+* Nose-Mounted Laser Cannon Pair (Gimbal-Set), 450m, Laser-Cannon Type
+* 2x Wing-Mounted Twin Ion-Cannon Turret , 450m, Ion-Cannon Type
+* Reactor Equipped
+* Hyperdrive Equipped
+* Over-tuned Forward-Acceleration
+
+**Ordnance: 2 Salvo**
+* Advanced Concussion Missile
+* Nano Missile
+* I-7 Ionic-Pulse Missile
+* Flare
+
+Role: 
+* Starfighter, armed with plentiful anti-shield firepower, the Ionizer is a strong counter to shield-heavy opponents.
+
+Weakness:
+* Primary Firepower easily stripped by destroying Wings, Heaviest Non-Ion Damage-Source is Warhead Launcher leaving vulnerability to AMS.
+
+
+***
+
 

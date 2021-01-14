@@ -13,7 +13,6 @@ Missiles,Torpedoes, and Bombs in the ARMCO Starwars Project, are varied, as per 
 * Hardpoint-Restriction , _Only available For Hardpoint Types  (Single-Reload)_
 * Heavy-Weapon-Restricted , _Only available on Stock Starfighters, with Heavy-Weapons Carrier Tag_
 * Faction-Restricted , _Only available on Faction-Specific Gear_
-* Universal , _Does not have many restrictions if any_
 
 
 ***
@@ -25,7 +24,7 @@ Missiles,Torpedoes, and Bombs in the ARMCO Starwars Project, are varied, as per 
 
 ## Concussion Missile
 
-**Standard Anti-Fighter** , Tags: Universal
+**Standard Anti-Fighter** 
 * Range: 3km
 * Radius: 5m
 * Damage Type: Radiant Explosion, Kinetic

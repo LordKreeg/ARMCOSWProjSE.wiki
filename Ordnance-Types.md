@@ -95,7 +95,7 @@ Missiles,Torpedoes, and Bombs in the ARMCO Starwars Project, are varied, as per 
 
 ## MIRV
 
-**General MIRV, Tracking-Shrapnel, Impact Scatter** , Tags: Heavy-Weapon-Restricted
+**General MIRV, Tracking-Shrapnel, Impact Scatter**
 * Range: 3km
 * Radius: 0m , Direct-Hit
 * Scatter Range: 420m

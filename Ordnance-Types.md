@@ -13,7 +13,7 @@ Missiles,Torpedoes, and Bombs in the ARMCO Starwars Project, are varied, as per 
 
 ***
 
-**Missiles**
+### Missiles
 
 ***
 
@@ -117,7 +117,7 @@ Missiles,Torpedoes, and Bombs in the ARMCO Starwars Project, are varied, as per 
 
 ***
 
-**Torpedoes**
+### Torpedoes
 
 ***
 
@@ -158,7 +158,7 @@ Missiles,Torpedoes, and Bombs in the ARMCO Starwars Project, are varied, as per 
 
 ***
 
-Bombs
+### Bombs
 
 ***
 

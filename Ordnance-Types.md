@@ -3,17 +3,24 @@
 
 Missiles,Torpedoes, and Bombs in the ARMCO Starwars Project, are varied, as per the Starwars Lore itself, and in game-mechanics.
 
+**Tags;**
+* Launcher-Restriction , _Only available For Warhead Launchers_
+* Hardpoint-Restriction , _Only available For Hardpoint Types  (Single-Reload)_
+* Heavy-Weapon-Restricted , _Only available on Stock Starfighters, with Heavy-Weapons Carrier Tag_
+* Faction-Restricted , _Only available on Faction-Specific Gear_
+* Universal , _Does not have many restrictions if any_
+
 
 ***
 
-Missiles
+**Missiles**
 
 ***
 
 
-## Concussion
+## Concussion Missile
 
-**Standard Anti-Fighter**
+**Standard Anti-Fighter** , Tags: Universal
 * Range: 3km
 * Radius: 5m
 * Damage Type: Radiant Explosion, Kinetic
@@ -22,9 +29,21 @@ Missiles
 * Grid-Type: Small 100% , Large 25%
 
 
+## Advanced Concussion Missile
+
+**Advanced Anti-Fighter , has Damage Boost** , Tags: Launcher-Restricted
+* Range: 3km
+* Radius: 5m
+* Damage Type: Radiant Explosion, Kinetic
+* Inaccuracy: 1m
+* Tracking: 75 Seconds
+* Grid-Type: Small 100% , Large 25%
+
+
+
 ## I-7 Ionic-Pulse Missile
 
-**Heavy Anti-Shield Debuff Hybrid**
+**Heavy Anti-Shield Debuff Hybrid** , Tags: Heavy-Weapon-Restricted
 * Range: 3km
 * Radius: 3m (Explosion), 20m+ (Debuff)
 * Damage Type: Radiant Explosion, Emp
@@ -72,7 +91,7 @@ Missiles
 
 ## MIRV
 
-**General MIRV, Tracking-Shrapnel, Impact Scatter**
+**General MIRV, Tracking-Shrapnel, Impact Scatter** , Tags: Heavy-Weapon-Restricted
 * Range: 3km
 * Radius: 0m , Direct-Hit
 * Scatter Range: 420m
@@ -85,7 +104,7 @@ Missiles
 
 ## ST2mk4-MIRV
 
-**Imperial MIRV, Tracking-Missile Release, Pre-Impact Scatter**
+**Imperial MIRV, Tracking-Missile Release, Pre-Impact Scatter** , Tags: Heavy-Weapon-Restricted, Faction-Restricted
 * Range: 3km
 * Radius: 5m
 * Scatter Range: 600-meter Trigger, 2400m Travel
@@ -98,7 +117,7 @@ Missiles
 
 ***
 
-Torpedoes
+**Torpedoes**
 
 ***
 
@@ -115,7 +134,7 @@ Torpedoes
 
 ## Advanced Proton Torpedo
 
-**Improved Anti-Large**
+**Improved Anti-Large**  , Tags: Launcher-Restricted
 * Range: 3km
 * Radius: 15m
 * Damage Type: Radiant Explosion, Energy
@@ -204,7 +223,7 @@ Bombs
 
 ## Micro-Ionic-Charge mk02 Bomb
 
-**Imperial Ionic-Explosive**
+**Imperial Ionic-Explosive** , Tags: Heavy-Weapon-Restricted, Faction-Restricted
 * Range: 3km
 * Radius: 60m
 * Scatter: 300m

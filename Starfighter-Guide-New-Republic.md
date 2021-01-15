@@ -22,7 +22,7 @@ The New Republic RZ-2 A-Wing, is the latest in the A-Wing Line, replacing the RZ
 **Equipment:**
 
 * Warhead Launcher Pair
-* 2x Side-Mounted 180-Fixed-Arc Laser Cannons, 450m, Laser-Cannon Type
+* 2x Side-Mounted 180-Fixed-Arc Light Laser Cannons, 450m, Laser-Cannon Type
 * Reactor Equipped
 * Hyperdrive
 * Over-tuned Forward-Acceleration
@@ -116,7 +116,7 @@ Weakness:
 The H-60 is an New Republic Re-production of the older craft developed during the Civil-War Era, as an off-shoot of the B-Wing Program, and is heavily armed, with Ion-Cannons, Laser-Cannon Turrets, an large Warhead Launcher, and a 3-Shaft Bomb-Bay.
 
 **Equipment:**
-* 2x Duel-Laser-Cannon Medium Turret, 450m, Laser-Cannon Type
+* 2x Duel Medium Laser-Cannon Turret, 450m, Laser-Cannon Type
 * Ion-Cannon Pair (Wing-Mounted), 400m, Ion-Cannon Type
 * 3-Shaft Bomb-Bay
 * 8-Tube Proton-Launcher
@@ -189,7 +189,7 @@ The New Republic Ionizer, is an early model of the I4 Ionizer, fielding 4 Ion-Ca
 **Equipment:**
 
 * Warhead Launcher Pair
-* Nose-Mounted Laser Cannon Pair (Limited-Arc Array), 450m, Laser-Cannon Type
+* Nose-Mounted Medium Laser Cannon Pair (Limited-Arc Array), 450m, Laser-Cannon Type
 * 2x Wing-Mounted Twin Ion-Cannon (Limited-Arc Array) , 450m, Ion-Cannon Type
 * Reactor Equipped
 * Hyperdrive Equipped

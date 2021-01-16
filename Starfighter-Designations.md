@@ -95,3 +95,12 @@ Example Weaponry, are Magpulse, Scrampulse, WEB, Crippler, or Ion-WEB Missiles.
 The AMS Carrier, holds starfighter grade Anti-Missile-Systems, allowing it to directly intercept incoming Missiles, defending itself or others.
 
 An AMS Carrier Payload, can be an anti-missile-laser-system such as the one mounted on the New Republic RZ-2 A-Wing Chassis.
+
+
+***
+
+## Advanced
+
+The Advanced Designation, is used for Starfighters, that field primarily above-average for their Class, with higher-end weaponry, features, or systems.
+
+The Imperial TIE Defender, is an Example of an Advanced Starfighter.

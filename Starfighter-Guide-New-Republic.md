@@ -109,6 +109,39 @@ Weakness:
 
 ***
 
+## XJ5 X-Wing
+
+
+[Tags:](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starfighter-Designations) Elite-Hybrid, Advanced
+
+The New Republic XJ5 X-Wing, is an advanced model, featuring experimental Hybrid-Type Cannons, Jedi Shadow Bombs, and other ordnance.
+
+**Equipment:**
+
+* 3-Tube Warhead Launcher
+* 4x Wing-Mounted Heavy Multi-Cannons (Gimbal, Non-Burst) , 450m, Laser-Cannon\Light-Ion-Cannon Hybrid-Type
+* Reactor Equipped
+* Lifesupport Equipped , Ice-Fed
+* Hyperdrive Equipped
+* 4x Rear-Mounted Engine-Pair
+
+**Ordnance: 3 Salvo**
+* Advanced Concussion Missile
+* Nano Missile
+* Advanced Proton Torpedo
+* Magpulse Missile
+* Jedi Shadow-Bomb
+* T-Flare
+
+Role: 
+* Advanced Hybrid-Starfighter, Expensive, but heavily armed with hybrid Ion\Laser Wing-Cannons, Jedi Shadow-Bombs, and other Advanced Armaments.
+
+Weakness:
+* Quickly Disarmed by blasting off the Wings, or engine-crippled with precise-fire from behind.
+
+
+***
+
 ## H-60 Tempest
 
 [Tags:](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starfighter-Designations) Bomber

@@ -46,7 +46,7 @@ Weakness:
 ## E-Wing
 
 
-[Tags:](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starfighter-Designations) Elite-Hybrid
+[Tags:](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starfighter-Designations) Elite-Hybrid , Advanced
 
 The New Republic E-Wing, is an off-shoot of the X-Wing Program, and features Synthetic tibanna-supplied Weapon systems, with access to the Tri-Flare system.
 
@@ -93,7 +93,7 @@ The New Republic X-Wing, is an modernized variant of the venerable X-Wing Line, 
 * 4x Rear-Mounted Engine-Pair
 
 **Ordnance: 2 Salvo**
-* Concussion Missile
+* Advanced Concussion Missile
 * Nano Missile
 * Proton Torpedo
 * Magpulse Missile
@@ -112,29 +112,29 @@ Weakness:
 ## XJ5 X-Wing
 
 
-[Tags:](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starfighter-Designations) Elite-Hybrid, Advanced, ?
+[Tags:](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starfighter-Designations) Elite-Hybrid, Advanced
 
-The New Republic XJ5 X-Wing, is an advanced model, ?
+The New Republic XJ5 X-Wing, is an advanced model, Featuring Heavy-Laser Cannons in Burst-Mode, 3 Tube-Warhead Launcher, and can field the elusive Jedi Shadow Bomb.
 
 **Equipment:**
 
 * 3-Tube Warhead Launcher
-* 4x Wing-Mounted Heavy Multi-Cannons (Gimbal, Non-Burst) , 450m, Laser-Cannon\Light-Ion-Cannon Hybrid-Type
-* Reactor Equipped
+* 4x Wing-Mounted Heavy Laser-Cannons (Gimbal, 2x Burst, Blue-Shot) , 450m, Laser-Cannon Type
+* Reactor Equipped, Stock-Upgraded
 * Lifesupport Equipped , Ice-Fed
-* Hyperdrive Equipped
+* Hyperdrive Equipped, Stock-Upgraded
 * 4x Rear-Mounted Engine-Pair
 
 **Ordnance: 3 Salvo**
-* Advanced Concussion Missile
+* Concussion Missile
 * Nano Missile
-* Advanced Proton Torpedo
+* Proton Torpedo
 * Magpulse Missile
 * Jedi Shadow-Bomb
 * T-Flare
 
 Role: 
-* Advanced Hybrid-Starfighter, ?
+* Advanced Hybrid-Starfighter, While not packing the advanced variants, the XJ5 does have a larger barrage, and can launch Jedi Shadow Bombs.
 
 Weakness:
 * Quickly Disarmed by blasting off the Wings, or engine-crippled with precise-fire from behind.

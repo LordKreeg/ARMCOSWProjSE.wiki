@@ -166,6 +166,7 @@ Missiles,Torpedoes, and Bombs in the ARMCO Starwars Project, are varied, as per 
 
 ***
 
+
 ## Proton Bomb
 
 **Standard High-Energy Explosive**
@@ -236,6 +237,19 @@ Missiles,Torpedoes, and Bombs in the ARMCO Starwars Project, are varied, as per 
 * Pulse-Period: 4 Seconds
 * Gravity: 2x
 * Grid-Type: Small 25% , Large 100%
+
+
+## Jedi Shadow Bomb
+
+**Jedi Limited-Guidance Bomb** , Tags: Faction-Restricted
+* Range: 2km
+* Radius: 15m
+* Inaccuracy: 30m
+* Tracking: 10 seconds
+* Damage Type: Explosive Explosion, Energy
+* Gravity: 0x
+* Grid-Type: Small 30% , Large 100%
+
 
 
 ***

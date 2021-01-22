@@ -4,15 +4,15 @@
 
 The Galactic Empire is an Industrialist Type faction, making their Tech Tree Progression rigid with plentiful High-End weapons, experimentals, and capital ship armaments. They typically have slower progression, with higher efficiency over time.
 
-Defensively their available Armor and Turrets early game are average, primarily consisting of Laser-Cannons. later in the tree, their access to turbolaser-type weaponry skyrockets.
+Defensively their available Armor and Turrets early game are average, primarily consisting of Laser-Cannons. Later in the tree, their access to turbolaser-type weaponry skyrockets.
 
-Like most Factions, their Access to Power Sources, include all basic Types (Synth, Coal, Hypermatter, Exonium, Hydrogen, Solar).
+Like most Factions, their Access to Power Sources include all basic Types (Synth, Coal, Hypermatter, Exonium, Hydrogen, Solar).
 
 Starfighters wise, their Iconic TIE is a later development in their Tech Tree, with their other starfighters being quicker to access - Once they gain access to TIE Parts, their production of starfighters become relatively inexpensive, outside of upgraded TIEs.
 
-Survival starts slow, and grows industrial machinery across large surface space requirements.
+Survival starts slow, and will require the player to build massive machinery to grow industrially. 
 
-In Battles, expect capital ships, and large numbers of Starfighters if you are fighting an AI.
+In Battles, expect capital ships and large numbers of Starfighters if you are fighting an AI.
 
 
 ***

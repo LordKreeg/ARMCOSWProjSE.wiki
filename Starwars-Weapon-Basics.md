@@ -4,9 +4,9 @@ This will explain the function & role, of the numerous Weapon system Classes.
 
 **Not All Classes of Weapon**, are presently Available. This lists all types in Advance.
 
-This is best noted, with Vong & Sith Weaponry.
+This is best noted with Vong & Sith Weaponry.
 
-Missiles, Torpedoes, and Bombs, also have additional types; [Ordnance Types Available](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Ordnance-Types)
+Missiles, Torpedoes, and Bombs also have additional types; [Ordnance Types Available](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Ordnance-Types)
 
 **Index**
 * [Pulsewave](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starwars-Weapon-Basics#pulsewave-blasterscannonsrepeaters)
@@ -29,56 +29,56 @@ Missiles, Torpedoes, and Bombs, also have additional types; [Ordnance Types Avai
 ## **Pulsewave Blasters\Cannons\Repeaters**
 
 ***
-Pulsewave Weapons, are Early-Days Energy-Weapons, that are partially tailored against Small-grid targets.
+Pulsewave Weapons are Early-Days Energy-Weapons, that are partially tailored against Small-grid targets.
 While highly limited in count, they do output decent damage values, but will suffer greatly against Shields.
 
-Replace these with Laser-Cannons, when you can.
+Replace these with Laser-Cannons when you can.
 
-These are only intended to be used by Players, and are built via Space-Engineers Vanilla Components unlike normal.
+These are only intended to be used by Players and are built via Space-Engineers Vanilla Components unlike normal.
 
 ***
 
 ## **Laser-Cannons**
 
 ***
-Laser-Cannons, are Generalized Energy-Based Weapons, that are middling against shielded targets & armor, but are capable of engaging any threat to a degree.
+Laser-Cannons are Generalized Energy-Based Weapons that are middling against shielded targets & armor, but are capable of engaging any threat to a degree.
 They do not suffer disadvantages against Small-grid, but deal very little damage to Large-grid.
 
-Heavier-Variants, typically improve their raw damage capacity, are still best used against smaller-craft suffering the same penalty.
+Heavier-Variants typically improve their raw damage capacity, are still best used against smaller-craft suffering the same penalty.
 
-Fighter-craft Grade Laser-Cannons, do suffer against Large-grid partially due to their typical lower base outputs.
+Fighter-craft Grade Laser-Cannons do suffer against Large-grid partially due to their typical lower base outputs.
 
-Standard Masers, of Chiss Design, act close to Laser-Cannons, with minor Differences such as range.
+Standard Masers of Chiss Design act close to Laser-Cannons, with minor Differences such as range.
 
 ***
 
 ## **Turbolasers**
 
 ***
-Turbolasers, are the Anti-Large Energy-Based weapons, intended to also act as Anti-Armor weapons, having the best damage when dealing against an Target in Heavy-Armor.
+Turbolasers are the Anti-Capital Energy-Based weapons, intended to also act as Anti-Armor weapons, having the best damage when dealing against a Target in Heavy-Armor.
 
 With a slow Firing-Cycle, these weapons while destructive, suffer velocity & slight inaccuracy, making it difficult to target smaller craft - They do however gain Bonuses to their damage value when attacking Large-Grid, and can penetrate non-shielded armor.
 
-Select Larger Variants, typically gain minor Splash capacities & greater penetration ranges.
+Select Larger Variants typically gain minor Splash capacities & greater penetration ranges.
 Firing on Smaller-Targets is typically difficult, and is not often worth the Cycle time.
 
-Mega-Masers, of Chiss Design, act similar to Turbolasers.
+Mega-Masers of Chiss Design, act similar to Turbolasers.
 
-Fighter-craft Turbolasers, are less effective at anti-large, but reduce their small-grid de-buff.
+Fighter-craft Turbolasers are less effective at anti-Capital, but reduce their small-grid de-buff.
 
-Imperial Turbolasers, include numerous Variants, that trade or enhance base stats.
+Imperial Turbolasers include numerous Variants, that trade or enhance base stats.
 
 ***
 
 ## **Concussion Missiles**
 
 ***
-Concussion Missiles, are Kinetic-Based Ordnance, with tracking capability, best used against smaller-craft.
-With their decent tracking abilities, they can chase down nimble fighter-craft, which must keep in motion, to attempt evasion from the missile.
+Concussion Missiles are Kinetic-Based Ordnance with tracking capability, best used against smaller-craft.
+With their decent tracking abilities, they can chase down nimble fighter-craft, which must keep in motion to attempt evasion of the missile.
 
-Against Larger targets, these missiles typically suffer damage loss, and their tracking capabilities slightly wasted.
+Against Larger targets these missiles typically suffer damage loss, and their tracking capabilities slightly wasted.
 
-Some Variants of Concussion Missiles, exchange tracking-effectiveness for damage.
+Some Variants of Concussion Missiles exchange tracking-effectiveness for damage.
 
 [Missile Warfare Guide](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Weapon-Guide:-Missile-Warfare)
 
@@ -89,10 +89,10 @@ Some Variants of Concussion Missiles, exchange tracking-effectiveness for damage
 ## **Proton Torpedoes**
 
 ***
-Proton Torpedoes, are typically Energy-Based Heavy Ordnance with limited tracking, capable of slamming both grid types effectively to a degree; Best results, are against large-grid with only slight negatives for hitting smaller targets damage wise.
+Proton Torpedoes are typically Energy-Based Heavy Ordnance with limited tracking, capable of slamming both grid types effectively to a degree; Best results are against large-grid with only slight negatives for hitting smaller targets damage wise.
 
-Their tracking Capacity, typically suffers slightly, but their health-pool is inversely larger.
-Star-fighters are the most common user, of these Weapons.
+Their tracking Capacity typically suffers slightly, but their health-pool is inversely larger.
+Star-fighters are the most common user of these Weapons.
 
 [Ordnance Types Available](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Ordnance-Types)
 
@@ -101,10 +101,10 @@ Star-fighters are the most common user, of these Weapons.
 ## **Proton Bombs**
 
 ***
-Proton Bombs, are Energy-Based Fighter-craft Ordnance, that can't be targeted by Interception-Fire.
+Proton Bombs are Energy-Based Fighter-craft Ordnance that can't be targeted by Interception-Fire.
 With a crippling de-buff against smaller-targets, the weapons are best served in targeting large-grid ships.
 
-This Ordnance charges, has an incredibly low velocity compared to other explosive Ordnance, but has incredible Blast Radius & Damage Output.
+This Ordnance charges, and has an incredibly low velocity compared to other explosive Ordnances, but has incredible Blast Radius & Damage Output.
 
 [Ordnance Types Available](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Ordnance-Types)
 
@@ -115,13 +115,13 @@ This Ordnance charges, has an incredibly low velocity compared to other explosiv
 ***
 Mass Drivers are Rarely used Kinetic-Based weaponry, that fire solid-slugs that can bypass enemy shields.
 
-Smaller Mass Drivers, function as Anti-Air, having a higher-Accuracy at shorter-ranges, with a deadly shield-bypass.
-Larger Mass Drivers, act as Anti-large Kinetics, bypassing shields to impact armor.
+Smaller Mass Drivers function as Anti-Air, having a higher-Accuracy at shorter-ranges combined with a deadly shield-bypass.
+Larger Mass Drivers act as Anti-Capital Kinetics, bypassing shields to impact armor.
 
-Both Kinds, are capable of Armor Penetration, making them effective at coring out lightly armored ships of any size.
+Both Kinds are capable of Armor Penetration, making them effective at coring out lightly armored ships of any size.
 
-Capital-Grade Mass-Drivers, typically are less effective at targeting smaller-ships.
-Pirates & Mandolorian Vessels, are the most common users of these weapons.
+Capital-Grade Mass-Drivers typically are less effective at targeting smaller-ships.
+Pirates & Mandolorian Vessels are the most common users of these weapons.
 
 [Ballistics Guide](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Weapon-Guide-Ballistics)
 
@@ -130,18 +130,18 @@ Pirates & Mandolorian Vessels, are the most common users of these weapons.
 ## **Ion Cannons**
 
 ***
-Ion Cannons, are Expensive, but effective Anti-Shield Energy weapons, that also inflict an EMP Effect onto their targets.
-Which can cripple shield-restart times, affect core systems such as engine-power, and even defensive weaponry shutdowns.
+Ion Cannons are Expensive, but effective Anti-Shield Energy weapons that also inflict an EMP Effect onto their targets.
+This effect can cripple shield-restart times, affect core systems such as engine-power, and even defensive weaponry shutdowns.
 
-Ion-Cannon Effectiveness, is based on the Platform, Smaller Units have less effect against Large-grids, while Larger Units are less powerful when hitting Small-Grid targets.
+Ion-Cannon Effectiveness is based on the Platform. Smaller Units have less effect against Large-grids, while Larger Units are less powerful when hitting Small-Grid targets.
 
 Against Shield Reliant combatants, Ion-Cannons are brutally effective at stripping shields regardless of size.
-Once Shields are offline, their EMP effect, becomes the more dangerous aspect, having barely any hull damage capacity, with complete negation when hitting heavy-armor.
+Once Shields are offline, their EMP effect becomes the more dangerous aspect, having barely any hull damage capacity, with complete negation when hitting heavy-armor.
 
 Ion Cannons suffer long Firing Cycles, resulting in them being best used with proper aim.
 
-Moncali Ion-Cannons, are noticeably quicker in their Firing-Cycle, allowing them to Fire more often.
-The New Republic, will have Access to multiple Ion-Cannon Variants.
+Mon Calamari Ion-Cannons are noticeably quicker in their Firing-Cycle, allowing them to Fire more often.
+The New Republic will have Access to multiple Ion-Cannon Variants.
 
 
 ***
@@ -150,9 +150,9 @@ The New Republic, will have Access to multiple Ion-Cannon Variants.
 ## **Beam Cannons**
 
 ***
-Beam Cannons are sustained-fire Energy-Based weaponry, that are typically Anti-Armor Focused.
+Beam Cannons are sustained-fire Energy-Based weaponry that are typically Anti-Armor Focused.
 
-Power-Hungry, and with shorter-ranges, they are however quite devastating if the beam is kept on target.
+Power-Hungry and with shorter-ranges, they are however quite devastating if the beam is kept on target.
 
 Some Low-Level Beam-Cannons are used as Anti-Missile-Systems.
 
@@ -172,11 +172,11 @@ Fighter-craft Pulse-Cannons act as Analog Heavy-Laser-Cannons, while Large-Grid 
 ## **Magnetic Accelerators**
 
 ***
-Magnetic Accelerators, are Kinetic-based Anti-Armor weapons, while slower to fire, are comparable to Mass Drivers, with enhanced Accuracy but reduced Burst-Volume.
+Magnetic Accelerators are Kinetic-based Anti-Armor weapons. While slower to fire, they are comparable to Mass Drivers, with enhanced Accuracy but reduced Burst-Volume.
 
 Large Turrets are Capable of Hull & Shield Penetration, however are less effective across grid-sizes and suffer damage reductions against Heavy-Armor.
 
-Fighter-craft Magnetic-Accelerators, downgrade from Full Shield Penetration to Partial-Penetration, losing damage while bypassing Shields, in addition to reductions when hitting Heavy-Armor.
+Fighter-craft Magnetic-Accelerators downgrade from Full Shield Penetration to Partial-Penetration, losing damage while bypassing Shields in addition to reductions when hitting Heavy-Armor.
 
 [Ballistics Guide](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Weapon-Guide-Ballistics)
 
@@ -199,9 +199,9 @@ They are excellent at destroying Opposing Fighter craft, more-so when mounted on
 ## **Yaret-Kor**
 
 ***
-Yaret-Kor, are Plasma-Cannon Analogs, that vary between being close to Laser-Cannon Qualities, and to Turbolaser Qualities.
+Yaret-Kor are Plasma-Cannon Analogs, that vary between being close to Laser-Cannon Qualities and to Turbolaser Qualities.
 
-Some variants, fire plasma balls, others dense-projectiles that can penetrate hull plating.
+Some variants fire plasma balls, others dense-projectiles that can penetrate hull plating.
 
 Due to their near required usage, Vong will be typically armed with at least one kind of Yaret-Kor.
 
@@ -211,10 +211,10 @@ Due to their near required usage, Vong will be typically armed with at least one
 ## **Grutchin**
 
 ***
-Grutchin, are organic Torpedoes, capable of surviving multiple impacts with hulls, penetrating & returning for potentially multiple strikes, with their homing capabilities.
+Grutchin are organic Torpedoes, capable of surviving multiple impacts with hulls, penetrating & returning for potentially multiple strikes with their homing capabilities.
 
-Some variants of Grutchin launchers, are slower but more effective at damaging Larger-targets at the cost of small-grid damage.
+Some variants of Grutchin launchers are slower but more effective at damaging Larger-targets at the cost of small-grid damage.
 
-Grutchin, are best treated as Ordnance, akin to Concussion Missiles & Proton-Torpedoes, for the Vong.
+Grutchin are best treated as Ordnance, akin to Concussion Missiles & Proton-Torpedoes for the Vong.
 
 ***

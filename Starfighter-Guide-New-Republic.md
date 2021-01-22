@@ -1,11 +1,11 @@
 ![](https://github.com/LordKreeg/ARMCOSWProjSE/blob/master/WikiImages/SW_Wiki_Headers_NewRepublicPages.png)
 
 # Introduction
-Each Starfighter, for the New Republic, available in the ARMCO Starwars Project, has a specialty, strengths, and weaknesses. 
+Each Starfighter for the New Republic available in the ARMCO Starwars Project has a specialty, strengths, and weaknesses. 
 
-Republic Information, visit their [Faction Page](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Faction:-New-Republic)
+For more New Republic Information, visit their [Faction Page](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Faction:-New-Republic)
 
-Information of Referenced Missiles, via [Ordnance Types Available](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Ordnance-Types)
+For Information of Referenced Missiles, via [Ordnance Types Available](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Ordnance-Types)
 
 
 
@@ -46,7 +46,7 @@ Weakness:
 ## E-Wing
 
 
-[Tags:](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starfighter-Designations) Elite-Hybrid , Advanced
+[Tags:](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starfighter-Designations) Elite-Hybrid, Advanced
 
 The New Republic E-Wing, is an off-shoot of the X-Wing Program, and features Synthetic tibanna-supplied Weapon systems, with access to the Tri-Flare system.
 
@@ -56,7 +56,7 @@ The New Republic E-Wing, is an off-shoot of the X-Wing Program, and features Syn
 * 1x Chassis-Mounted Heavy-Laser Cannons (Burst-Fire, Gimbal)
 * 2x Wing-Mounted Heavy-Laser Cannons, 450m, Laser-Cannon Type
 * Reactor Equipped
-* Lifesupport Equipped , With Solar-Powered Oxygen-Recycle-System
+* Lifesupport Equipped, With Solar-Powered Oxygen-Recycle-System
 * Hyperdrive Equipped
 * 2x Wing-Mounted Engine-Pair
 
@@ -81,7 +81,7 @@ Weakness:
 
 [Tags:](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starfighter-Designations) Elite-Hybrid, Duelist 
 
-The New Republic X-Wing, is an modernized variant of the venerable X-Wing Line, featuring split-engine technology.
+The New Republic X-Wing is a modernized variant of the venerable X-Wing Line, featuring split-engine technology.
 
 **Equipment:**
 
@@ -114,7 +114,7 @@ Weakness:
 
 [Tags:](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starfighter-Designations) Elite-Hybrid, Advanced
 
-The New Republic XJ5 X-Wing, is an advanced model, Featuring Heavy-Laser Cannons in Burst-Mode, 3 Tube-Warhead Launcher, and can field the elusive Jedi Shadow Bomb.
+The New Republic XJ5 X-Wing is an advanced model, Featuring Heavy-Laser Cannons in Burst-Mode, 3 Tube-Warhead Launcher, and can field the elusive Jedi Shadow Bomb.
 
 **Equipment:**
 
@@ -146,7 +146,7 @@ Weakness:
 
 [Tags:](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starfighter-Designations) Bomber
 
-The H-60 is an New Republic Re-production of the older craft developed during the Civil-War Era, as an off-shoot of the B-Wing Program, and is heavily armed, with Ion-Cannons, Laser-Cannon Turrets, an large Warhead Launcher, and a 3-Shaft Bomb-Bay.
+The H-60 is an New Republic Re-production of the older craft developed during the Civil-War Era, as an off-shoot of the B-Wing Program, and is heavily armed, with Ion-Cannons, Laser-Cannon Turrets, and a large Warhead Launcher, and a 3-Shaft Bomb-Bay.
 
 **Equipment:**
 * 2x Duel Medium Laser-Cannon Turret, 450m, Laser-Cannon Type
@@ -165,7 +165,7 @@ The H-60 is an New Republic Re-production of the older craft developed during th
 * Proton Bomb
 
 Role: 
-* Bomber , Heavily-Armed with a wide selection of weaponry but limited Ordnance.
+* Bomber, Heavily-Armed with a wide selection of weaponry but limited Ordnance.
 
 Weakness:
 * Sluggish Agility makes it an easy target, huge profile makes it hard to miss.
@@ -175,12 +175,12 @@ Weakness:
 
 
 
-## Y-Wing
+## BTA-NR2 Y-Wing
 
 
 [Tags:](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starfighter-Designations) Sub-Elite-Bomber
 
-The New Republic Y-Wing, is the latest in the Y-Wing Line, replacing the multiple Models of Y-Wing developed during the Galactic Republic Era, and Civil-War Era: It provides, the New Republic, with an Advanced Bomber, ahead of the K-Wing Starfighters.
+The New Republic Y-Wing is the latest in the Y-Wing Line, replacing the multiple Models of Y-Wing developed during the Galactic Republic Era and Civil-War Era. It provides the New Republic with an Advanced Bomber, ahead of the K-Wing Starfighters.
 
 **Equipment:**
 
@@ -188,7 +188,7 @@ The New Republic Y-Wing, is the latest in the Y-Wing Line, replacing the multipl
 * Front-Mounted Laser Cannons, Fixed-Direction, 300m, Laser-Cannon Type
 * Reactor Equipped
 * Hyperdrive Equipped
-* Turret Mounting , 300m, Ion-Cannon Type (Standard), Laser-Cannon Type(Variant)
+* Turret Mounting, 300m, Ion-Cannon Type (Standard), Laser-Cannon Type(Variant)
 * 2-Shaft Bomb-Bay
 
 **Ordnance Launcher: 2 Salvo**
@@ -203,7 +203,7 @@ The New Republic Y-Wing, is the latest in the Y-Wing Line, replacing the multipl
 * CL-3
 
 Role: 
-* Advanced Bomber, with a more flexible armament, of Laser-Cannons, Turreted Weaponry, Multi-Payload Warhead Launcher & Bomb-Bay.
+* Advanced Bomber, with a more flexible armament of Laser-Cannons and Turreted Weaponry, Multi-Payload Warhead Launcher & Bomb-Bay.
 
 Weakness:
 * Sluggish, with non-gimbal Laser-Cannon armament makes Anti-Starfighter capacity less effective.
@@ -217,7 +217,7 @@ Weakness:
 
 [Tags:](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starfighter-Designations) Sub-Elite Starfighter, Heavy-Weapons Carrier
 
-The New Republic Ionizer, is an early model of the I4 Ionizer, fielding 4 Ion-Cannons, Laser-Cannons, and a 2-Tube Warhead Launcher, instead of the Disruptor Torpedoes.
+The New Republic Ionizer is an early model of the I4 Ionizer, fielding 4 Ion-Cannons, Laser-Cannons, and a 2-Tube Warhead Launcher, instead of the Disruptor Torpedoes.
 
 **Equipment:**
 

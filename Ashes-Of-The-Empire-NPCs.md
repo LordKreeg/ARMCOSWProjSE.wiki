@@ -269,10 +269,10 @@ Unlike the Remnant, their Starfighter core launches fewer but more dangerous sta
 * X-Wings act as Patrol units, [E-Wings](https://steamcommunity.com/sharedfiles/filedetails/?id=2009104523) act as Primary fighter
 * [TIE Interceptors](https://steamcommunity.com/sharedfiles/filedetails/?id=1393646718) are Rare, encountered only as fielded by Heavies.
 * A Republic Customs Frigate(Imperial Customs), is attached to 'Republic Checkpoint' Encounters.
-* Patrol Stations, Field X-Wings & A-Wings, instead of typical [E-Wings](https://steamcommunity.com/sharedfiles/filedetails/?id=2009104523) spawns, with few reinforcement numbers.
-* Supply Depot Reinforcements, always include Warrior Class Gunships with [E-Wing](https://steamcommunity.com/sharedfiles/filedetails/?id=2009104523) support.
-* Defense Grids, field a high number of [E-Wings](https://steamcommunity.com/sharedfiles/filedetails/?id=2009104523), with defensive [RZ2 A-Wings](https://steamcommunity.com/sharedfiles/filedetails/?id=1966990028) & a single Sacheen.
-* MC30c Frigates field Y-Wings & [RZ2 A-Wings](https://steamcommunity.com/sharedfiles/filedetails/?id=1966990028) instead of typical [E-Wing](https://steamcommunity.com/sharedfiles/filedetails/?id=2009104523) units.
+* Patrol Stations Field X-Wings & A-Wings, instead of typical [E-Wing](https://steamcommunity.com/sharedfiles/filedetails/?id=2009104523) spawns, with few reinforcement numbers.
+* Supply Depot Reinforcements always include Warrior Class Gunships with [E-Wing](https://steamcommunity.com/sharedfiles/filedetails/?id=2009104523) support.
+* Defense Grids field a high number of [E-Wings](https://steamcommunity.com/sharedfiles/filedetails/?id=2009104523), with defensive [RZ2 A-Wings](https://steamcommunity.com/sharedfiles/filedetails/?id=1966990028) & a single Sacheen.
+* MC30c Frigates field Y-Wings & [RZ2 A-Wings](https://steamcommunity.com/sharedfiles/filedetails/?id=1966990028) instead of the typical [E-Wing](https://steamcommunity.com/sharedfiles/filedetails/?id=2009104523) units.
 * Resupply Stations field only [RZ2 A-Wings](https://steamcommunity.com/sharedfiles/filedetails/?id=1966990028), with no Elite spawns.
 * Republic Reinforcement Beacons, field [E-Wings](https://steamcommunity.com/sharedfiles/filedetails/?id=2009104523).
 

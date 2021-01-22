@@ -44,23 +44,23 @@ In Battles, expect capital ships and large numbers of Starfighters if you are fi
 
 Plentiful Early & Late Game Refinery Options, while larger in size, are typically faster than most Faction-Flavored Machines.
 
-Empire suffers investment costs, in their machinery, most of the resource drain is in set-up, once you past that, you have a relatively effective industry, that can manufacture cheaply & quickly, this is most noticeable with the TIE.
+Empire suffers heavy investment costs in their machinery, most of the resource drain is in setting up the machinery, but once you're past that, you have a relatively effective industry that can manufacture cheaply & quickly. This is most noticeable with the TIE line. (Non-HQ)
 
-The Empire, is one of the factions able to **directly** produce Proton & Ion Materials, take advantage of this reliable source of these deadly weapons, the earlier you field proton-torpedoes and Ion-Cannons, the earlier you can negate Shields & Armor.
+The Empire is one of the factions able to **directly** produce Proton & Ion Materials, take advantage of this reliable source of these deadly weapons, the earlier you field proton-torpedoes and Ion-Cannons, the earlier you can negate Shields & Armor.
 
 # Tips
 
-* Knowing your Resources & Origins are important for the Empire, start pre-planning what resources you have available, and what you need to swap for Synthetics.
+* Knowing your Resources & Origins are important for the Empire. Start pre-planning what resources you have available, and what you need to swap for Synthetics.
 
-* Imperial Experiments, are not limited to weaponry, at times, they may use Jamming Devices able to switch off select thruster types in a wide area.
+* Imperial Experiments are not limited to weaponry. At times, they may use Jamming Devices able to switch off select thruster types in a wide area.
 
-* Don't under-estimate your TIE Fighter assets, TIEs have an optimal range of <150 Meters, this is where their DPS can eclipse an X-Wing, if you fight at 300 meters, you are suffering damage fall-off, take advantage of those high-damage rapid-bursts, your TIE may be fragile, but is a glass-cannon.
+* Don't under-estimate your TIE Fighter assets, TIEs have an optimal range of <150 Meters. This is where their DPS can eclipse an X-Wing, if you fight at 300 meters, you are suffering damage fall-off, so take advantage of those high-damage rapid-bursts. Your TIE may be fragile, but it has high damage output, essentially making them Glass cannons.
 
-* Imperial TIE Weapons, are incredibly accurate, don't expect many missed shots, if you aren't flying like a hard-target.
+* Imperial TIE Weapons are incredibly accurate, so don't expect to miss many shots, so long as you're not flying like a hard-target.
 
-* You can upgrade your TIEs, with attachments, HQ TIEs field a lot more types', and don't forget, this is space engineers, you can weld random crap onto it.
+* You can upgrade your TIEs with attachments, HQ TIEs field a lot more types of attachments. And don't forget, this is space engineers, you can weld random crap onto it.
 
-* Imperials have the highest number of Turbolaser variants, and calibers, yet don't fall into the trap of not fielding Laser-Cannons; Turbolasers are not anti-fighter.
+* Imperials have the highest number of Turbolaser variants and calibers. However, make sure you don't fall into the trap of not fielding Laser-Cannons; Turbolasers are not anti-fighter.
 
 * Capital Imperial Ships often suffer from "Trench-Rot", with starfighters flying near in their trenches blocking most defensive fire. Address or take advantage of this characteristic.
 

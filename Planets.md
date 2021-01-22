@@ -1,7 +1,7 @@
 ![](https://github.com/LordKreeg/ARMCOSWProjSE/blob/master/WikiImages/SW_Wiki_Headers_Planets.png)
 List of Available Planets, with Summary & Resource List.
 * [Arid](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Planets#arid)
-* [Tatooie](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Planets#tatooine)
+* [Tatooine](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Planets#tatooine)
 * [Ashas Ree](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Planets#ashas-ree)
 * [Bastian](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Planets#bastian)
 * [Concordia](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Planets#concordia)

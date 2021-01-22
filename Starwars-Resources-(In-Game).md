@@ -13,7 +13,7 @@ After these 2 Types, the planets differ between amounts of the rest of the commo
 
 ***
 
-## Dooninum \ Durasteel  
+## Doomium \ Durasteel  
 ![](https://github.com/LordKreeg/ARMCOSWProjSE/blob/master/WikiImages/Resources_Durasteel.png)
 * Basic Metal, used in most Processes, most commonly in ship hulls & most component costs.
 * Some Recipes replace Durasteel with another basic Metal such as Alum.
@@ -138,7 +138,7 @@ After these 2 Types, the planets differ between amounts of the rest of the commo
 
 
 
-## Beskar \ Mandolorian Iron
+## Beskar/Mandolorian Iron
 * Advanced Metal, requiring Specialized Refineries & Alum, to Process.
 * Used in Super-Heavy Armors.
 * Found only on [Concordia](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Planets#concordia).
@@ -191,7 +191,7 @@ After these 2 Types, the planets differ between amounts of the rest of the commo
 * Energized Material
 * Used in [Proton-Torpedo's](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starwars-Weapon-Basics#proton-torpedoes) & [Proton Bombs](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starwars-Weapon-Basics#proton-bombs).
 * Artificial
-- Manufacture-Capable Factions: Imperial, New Republic, CIS, Republic, Sith
+- Manufacture-Capable Factions: Empire, New Republic, CIS, Republic, Sith
 
 ***
 

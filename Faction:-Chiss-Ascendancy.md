@@ -4,11 +4,11 @@
 
 The Chiss, are not a directly playable Style, but a limited NPC Faction subset of parts, at this time, eventually they may be developed fully.
 
-Fielding Imperial Armor systems, and their own Maser types, when not being used by Pirates, Chiss Ships are strictly Masers.
+Fielding Imperial Armor systems and their own Maser types, Chiss Ships are strictly Masers. (when they aren't being used by pirates.)
 
-Chiss designed Power systems, are not generally available past Synth, Solar and Hypermatter. (Synth, Hypermatter, Hydrogen, Solar).
+Chiss designed Power systems are not generally available past Synth, Solar and Hypermatter. (Synth, Hypermatter, Hydrogen, Solar).
 
-Starfighters wise, the Chiss field the limited present Clawcraft units.
+Starfighters wise, the Chiss primarily field Clawcraft units.
 Survival is not suggested at this time.
 
 In Battles, expect presently 0 Capital ships, and large numbers of varied Clawcraft if you are fighting an AI.
@@ -40,19 +40,19 @@ Chiss field Masers, and typical ordnance, mostly Imperial supplied.
 
 # Tech Progression, Resource Handling
 
-The Chiss are not intended for Survival, at this time, and will in theory, have a reliance on the Import-System.
+The Chiss are not intended for Survival at this time, and will in theory have a reliance on the Import-System.
  
-Said system, will allow them to instead use Credits, to supply themselves with components , and special resources from their home sectors.
+Said system will allow them to instead use Credits, to supply themselves with components and special resources from their home sectors.
 
 # Chiss Weapon Technology
 
 As the Maser & Megamaser are Subtypes, of the Laser-Cannon & Turbolaser, used only by the Chiss (Or pirates), their information is compressed, on the Weapon Class page.
 
 **Maser**
-* Masers when fielded by Starfighters, are slightly heavier hitting, often with a slight range increase, and noticeable impulse on target, this means you can launch targets away with the force of your shots.
-* Masers fire blue-tinted bolts, making them easier to mistake for Ionic weaponry, their velocity is slightly slower however than laser bolts.
+* Masers when fielded by Starfighters are slightly heavier hitting, often with a slight range increase and noticeable impulse on target, this means you can launch targets away with the force of your shots.
+* Masers fire blue-tinted bolts, making them easier to mistake for Ionic weaponry. Their velocity is slightly slower however than laser bolts.
 * Maser Components are available to Imperial Assembly lines, as well as Importing.
-* Large-Grid Masers, are essentially Heavy Laser-Cannons, at 1x scale, featuring two Cannons per turret, with a 2 shot volley.
+* Large-Grid Masers are essentially Heavy Laser-Cannons, at 1x scale, featuring two Cannons per turret with a 2 shot volley.
 * Masers at present, are using Tibanna in their limited usage.
 
 
@@ -61,9 +61,9 @@ As the Maser & Megamaser are Subtypes, of the Laser-Cannon & Turbolaser, used on
 
 **Mega-Maser**
 
-* Mega-Masers are slightly stronger turbolasers, with usually a range increase, and heftier impulse when they hit, allowing them to launch targets away by the force of the blast.
+* Mega-Masers are slightly stronger than turbolasers, usually with a range increase and a heftier impulse when they hit, allowing them to launch targets away by the force of the blast.
 * Mega-Masers like Masers are blue-tinted, making them easier to mistake for Ionic weaponry, but are often slower in velocity than turbolaser bolts.
-* Mega-Masers are presently limited to Large-Grid, and their standard turret is a Dual-Cannon model, firing twice.
+* Mega-Masers are presently limited to Large-Grid, and their standard turret is a Dual-Cannon model, which fires twice before needing to reload.
 
 
 ***
@@ -75,9 +75,9 @@ As the Maser & Megamaser are Subtypes, of the Laser-Cannon & Turbolaser, used on
 
 * Chiss Megamasers are essentially Turbolasers.
 
-* Clawcraft are agile, and well armed, with Maser weaponry, but are not shielded.
+* Clawcraft are agile and well armed with Maser weaponry, but are not shielded.
 
-* Masers are more often found among Pirates & Mercs, than on direct Chiss-Aligned starships.
+* Masers are more often found among Pirates & Mercs than on direct Chiss-Aligned starships.
 
 
 ***

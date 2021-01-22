@@ -2,9 +2,9 @@
 # Broad Characteristics
 (**This Faction is Survival Capable, However they are currently missing their upper-end Tech Tree.**)
 
-The Galactic Empire, is an Industrialist Type, making their Tech Tree Progression rigid, with plentiful High-End weapons, experimentals, and capital ship armaments: They typically have slower progression, with higher efficiency over time.
+The Galactic Empire is an Industrialist Type faction, making their Tech Tree Progression rigid with plentiful High-End weapons, experimentals, and capital ship armaments. They typically have slower progression, with higher efficiency over time.
 
-Defensively, their available Armor, and Turrets early game, are average', primarily Laser-Cannons, later in the tree, their access to turbolaser-types skyrockets.
+Defensively their available Armor and Turrets early game are average, primarily consisting of Laser-Cannons. later in the tree, their access to turbolaser-type weaponry skyrockets.
 
 Like most Factions, their Access to Power Sources, include all basic Types (Synth, Coal, Hypermatter, Exonium, Hydrogen, Solar).
 

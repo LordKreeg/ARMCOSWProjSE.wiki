@@ -232,7 +232,7 @@ Their starfighter Core, fields large numbers of Fodder starfighters, but with a 
 
 * A9's are spawned instead of TIE Interceptors at Mining Stations & Resupply Stations.
 * TIE Interceptors & A9's spawn from any Frigate, with Golan I's favoring TIE Interceptors.
-* TIE Avengers are restricted to ISD & Galon spawns.
+* TIE Avengers are restricted to ISD & Golan spawns.
 * [TIE Hunters](https://steamcommunity.com/sharedfiles/filedetails/?id=1543223390) spawn via Reinforcement beacons, and guard Supply Depots.
 * Supply Depots, have an Imperial Customs Frigate attached to their Defensive Units.
 * [Golan Platforms](https://steamcommunity.com/sharedfiles/filedetails/?id=1753250727), are protected by 2 Corvettes, and field TIE Avengers as primary Elites.
@@ -248,7 +248,7 @@ Republic, Major Power
 
 **The New Republic**, Acts as Primary Ally & Enemy Option: Enemy of the Imperial Remnant.
 
-Destroying Imperial Remnant Assets, provides an Reputation Increase.
+Destroying Imperial Remnant Assets provides a Reputation Increase.
 
 As Positive Reputation Goes up, Encounter options go Down, presently more chances for hostile factions to spawn.
 
@@ -259,7 +259,7 @@ Unlike the Remnant, their Starfighter core launches fewer but more dangerous sta
 **Weaponry:** No Restrictions.
 
 * Fields MC140 Scythe-class', MC80 Star-Cruisers, MC30c Frigates, Imperial Customs Frigates, as Heavies.
-* Fields X-Wing 170's, [RZ2 A-Wings](https://steamcommunity.com/sharedfiles/filedetails/?id=1966990028), [E-Wings](https://steamcommunity.com/sharedfiles/filedetails/?id=2009104523), [H60-Tempest](https://steamcommunity.com/sharedfiles/filedetails/?id=2009104947), Y-Wings, as Space Fodder.
+* Fields T-70 X-Wings, [RZ2 A-Wings](https://steamcommunity.com/sharedfiles/filedetails/?id=1966990028), [E-Wings](https://steamcommunity.com/sharedfiles/filedetails/?id=2009104523), [H60-Tempest](https://steamcommunity.com/sharedfiles/filedetails/?id=2009104947), Y-Wings, as Space Fodder.
 * Fields K-Wings, B-Wings,[TIE Interceptors](https://steamcommunity.com/sharedfiles/filedetails/?id=1393646718), as starfighter Elites.
 * Fields Orbital Relays, Patrol Stations, Supply Depots, Mining Facilities, Resupply Stations, Defense Grids, Republic Checkpoints, as Static Space Encounters.
 * Fields Warrior-class Gunships, Sacheen-class Light Escorts, Marauder-class Corvettes, DP20 Frigates, MC30c Frigates, as Large Elites.

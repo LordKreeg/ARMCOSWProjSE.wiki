@@ -1,11 +1,11 @@
 ![](https://github.com/LordKreeg/ARMCOSWProjSE/blob/master/WikiImages/SW_Wiki_Headers_EmpirePages.png)
 
 # Introduction
-Each TIE, of the Series (in this we only reference High-Quality TIE Releases), available in the ARMCO Starwars Project, has a specialty, strengths, and weaknesses. 
+Each TIE of the Series (in this we only reference High-Quality TIE Releases which in game have the letters HQ on their parts.) available in the ARMCO Starwars Project has a specialty, strengths, and weaknesses. 
 
-Empire Information, visit their [Faction Page](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Faction:-Galactic-Empire)
+For more Empire Information, visit their [Faction Page](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Faction:-Galactic-Empire)
 
-Information of Referenced Missiles, via [Ordnance Types Available](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Ordnance-Types)
+For Information on Referenced Missiles, via [Ordnance Types Available](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Ordnance-Types)
 
 
 
@@ -40,7 +40,7 @@ Weakness:
 
 [Tags:](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starfighter-Designations) Interceptor
 
-The TIE Interceptor, is a faster & better armed TIE Fighter, acting as per named, as an Interceptor, and is quite dangerous to starfighters, with later models fielding deadly warhead Launchers.
+The TIE Interceptor is a faster & better-armed TIE Fighter. Acting as per named, it is an Interceptor, and is quite dangerous to starfighters, with later models fielding deadly warhead Launchers.
 
 **Equipment:**
 * TIE Laser-Cannon Pair (Center-Mounted, Gimbal), 300-meter range, Laser-Cannon Type
@@ -73,7 +73,7 @@ Weakness:
 
 [Tags:](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starfighter-Designations) Sub-Elite Interceptor
 
-The TIE Avenger, is a Pre-Endor Interceptor Off-Shoot, that had several variants, ARMCO's uses a 6-Laser-Cannon Setup, with an enlarged Warhead Launcher system, to give it purpose in Post-Endor Outfittings.
+The TIE Avenger is a Pre-Endor Interceptor Off-Shoot that had several variants, ARMCO's uses a 6-Laser-Cannon Setup, with an enlarged Warhead Launcher system, to give it purpose in Post-Endor Outfittings.
 
 **Equipment:**
 * TIE Laser-Cannon Pair (Center-Mounted, Gimbal), 300-meter range, Laser-Cannon Type
@@ -89,7 +89,7 @@ The TIE Avenger, is a Pre-Endor Interceptor Off-Shoot, that had several variants
 * I-Flare
 
 Role: 
-* Interceptor Hybrid , Flexible-Firepower 
+* Interceptor Hybrid, Flexible-Firepower 
 
 Weakness:
 * Flexible in Engaging Large or Small Targets, but suffers against Shields & against AMS.
@@ -104,7 +104,7 @@ Weakness:
 
 [Tags:](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starfighter-Designations) Elite-Interceptor, Duelist
 
-The TIE Hunter, is a predatory starfighter, armed with flexible Ion-Cannons, Laser-Cannons, and warhead Launchers, capable of firing the limited-access Web-Missiles.
+The TIE Hunter is a predatory starfighter, armed with flexible Ion-Cannons, Laser-Cannons, and warhead Launchers capable of firing the limited-access Web-Missiles.
 
 **Equipment:**
 * TIE Laser-Cannon Pair (Center-Mounted, Gimbal), 300-meter range, Laser-Cannon Type
@@ -123,10 +123,10 @@ The TIE Hunter, is a predatory starfighter, armed with flexible Ion-Cannons, Las
 * I-Flare
 
 Role: 
-* Interceptor , Adaptive Starfighter Killer \ Duelist
+* Interceptor, Adaptive Starfighter Killer/Duelist
 
 Weakness:
-* Best against Starfighters , suffers against larger targets & Groups.
+* Best against Starfighters, suffers against larger targets & Groups.
 
 ***
 
@@ -135,9 +135,9 @@ Weakness:
 ## TIE Defender
 ![TIE Defender](https://github.com/LordKreeg/ARMCOSWProjSE/blob/master/WikiImages/TIE/SW_TIE_Defender.png)
 
-[Tags:](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starfighter-Designations) Elite-Hybrid , Advanced
+[Tags:](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starfighter-Designations) Elite-Hybrid, Advanced
 
-The TIE Defender, is an Elite Hybrid Starfighter, armed with an impressive array of weapon systems, and advanced armament.
+The TIE Defender is an Elite Hybrid Starfighter, armed with an impressive array of weapon systems and advanced armament.
 
 **Equipment:**
 
@@ -160,7 +160,7 @@ The TIE Defender, is an Elite Hybrid Starfighter, armed with an impressive array
 * I-Flare
 
 Role: 
-* Hybrid-Starfighter, Heavily Armed, Anti-Large Specialized
+* Hybrid-Starfighter, Heavily Armed, Anti-Capital Specialized
 
 Weakness:
 * Vulnerable to Magpulse Weaponry due to Power-Hungry Weapon-Systems - Deadly as Sin to Shield-Reliant Anything.
@@ -175,7 +175,7 @@ Weakness:
 
 [Tags:](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starfighter-Designations) Bomber
 
-The TIE Bomber is a Standard-fare Bomber craft, fielding Proton-Bombs and Missiles', with the ARMCO Variant equipped with additional Concussion-Launchers.
+The TIE Bomber is a Standard-fare Bomber craft, fielding Proton-Bombs and Missiles. The ARMCO Variant is equipped with additional Concussion-Launchers.
 
 **Equipment:**
 * TIE Laser-Cannon Pair (Center-Mounted, Gimbal), 300-meter range, Laser-Cannon Type
@@ -215,7 +215,7 @@ Weakness:
 
 [Tags:](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starfighter-Designations) Elite-Bomber, Heavy-Weapons Carrier
 
-The TIE Oppressor, is an Elite Light-Bomber, sporting an robust & agile frame, the Oppressor also carries a Heavy-Launcher, in addition to its Bomb-Bay, providing access to heavier Imperial missile options, in addition the Frame has extra energy available allowing further mountings easily.
+The TIE Oppressor is an Elite Light-Bomber, sporting a robust & agile frame, the Oppressor also carries a Heavy-Launcher, in addition to its Bomb-Bay, providing access to heavier Imperial missile options. In addition, the Frame has extra energy available allowing further mountings easily.
 
 **Equipment:**
 * TIE Laser-Cannon Pair (Center-Mounted, Gimbal), 300-meter range, Laser-Cannon Type

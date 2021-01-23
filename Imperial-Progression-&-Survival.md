@@ -28,8 +28,6 @@ One of the main benefits of the Project Survival kits is the ability to convert 
 
 The reverse is also possible, To access this system, open the Survival Kit (or Micro-Factory), and enter the Assembler Menu. 
 
-(Note: as of January 22, there is a known issue that prevents SW ingots to be transformed into vanilla ingots on certain machinery.)
-
 From here, select the 2nd Build Tab, now you can see the available conversions. 
 ![](https://github.com/LordKreeg/ARMCOSWProjSE/blob/master/WikiImages/SW_ImpSurvGuide_MicroFactory_D.png)
 

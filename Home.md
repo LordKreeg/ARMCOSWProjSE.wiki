@@ -1,7 +1,7 @@
 ![](https://github.com/LordKreeg/ARMCOSWProjSE/blob/master/WikiImages/SW_Wiki_Headers_Title.png)
 ### **Welcome to the ARMCO Starwars Project Rebirth Wiki**
 
-This wiki will contain Information about Game-play Mechanics, Balance Systems, Progression, and other aspects, as the Project & Wiki develops.
+This wiki will contain Information about Game-play Mechanics, Balance Systems, Progression, and other aspects as the Project & Wiki develops.
 
 [Steam Collection Link](https://steamcommunity.com/sharedfiles/filedetails/?id=2007374461)
 

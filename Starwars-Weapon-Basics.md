@@ -20,6 +20,7 @@ Missiles, Torpedoes, and Bombs also have additional types; [Ordnance Types Avail
 * [Beam-Cannon](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starwars-Weapon-Basics#beam-cannons)
 * [Pulse-Cannon](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starwars-Weapon-Basics#pulse-cannons)
 * [Magnetic-Accelerator](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starwars-Weapon-Basics#magnetic-accelerators)
+* [Particle-Beam](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starwars-Weapon-Basics#particle-beam-cannons)
 * [ARC-Cannon](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starwars-Weapon-Basics#arc-cannons)
 * [Yaret-Kor (Vong Plasma)](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starwars-Weapon-Basics#yaret-kor)
 * [Grutchin (Vong Torpedo)](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starwars-Weapon-Basics#grutchin)

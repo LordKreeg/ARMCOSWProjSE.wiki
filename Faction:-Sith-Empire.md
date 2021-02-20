@@ -31,6 +31,7 @@ In Battles, expect limited capital ships, and large numbers of Droids supported 
 # Typically Available Weapon Types
 * [Pulse-Cannons](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starwars-Weapon-Basics#pulse-cannons)
 * [Magnetic-Accelerators](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starwars-Weapon-Basics#magnetic-accelerators)
+* [Particle-Beam Cannons](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starwars-Weapon-Basics#particle-beam-cannons)
 * [Turbolasers](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starwars-Weapon-Basics#turbolasers)
 * [Ion-Cannons](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starwars-Weapon-Basics#ion-cannons)
 * [Concussion-Missiles](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starwars-Weapon-Basics#concussion-missiles)
@@ -77,6 +78,16 @@ As the Sith Empire is not standard in many of their elements, this additional se
 * Small-Grid versions switch Shield Bypass to partial-Bypass, Losing damage whenever they encounter a shield.
 * Projectiles for the Sith Accelerator, are very heavy weight wise.
 * This Type, unlike the Mass-Driver does not generate Recoil on the user, they do however project a high impulse on target
+
+
+***
+
+**Particle-Beam Cannon Characteristics**
+
+* [Particle-Beam Cannons](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starwars-Weapon-Basics#particle-beam-cannons) are heavy flak-like weapons, suited to hitting large-grid targets with a large blast area.
+* Unlike most bolts, Particle-Beam bolts have a high velocity, though a large cycling time, and a charge-timer.
+* Pulse Cannons rely on [Lignan](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starwars-Resources-(In-Game)#lignan) Crystals and not Tibanna.
+* Particle-Beam weapons, are typically few in variants.
 
 
 ***

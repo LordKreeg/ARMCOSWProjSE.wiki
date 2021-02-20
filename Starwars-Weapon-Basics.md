@@ -182,6 +182,18 @@ Fighter-craft Magnetic-Accelerators downgrade from Full Shield Penetration to Pa
 
 ***
 
+## **Particle Beam Cannons**
+
+***
+Particle-Beam Weapons, are slow-firing energy cannons, that are highly volatile, and explode into a scattering of explosive blasts, but suffers against heavy armor, while the primary projectile has above average damage against shields.
+
+Particle-Beam Blasts suffer against smaller targets, due to their typically slow mount speeds, but have high projectile velocity.
+
+Particle-Beam Weaponry, is typically rarely seen on Starfighters, and maintain their explosive characteristics.
+
+***
+
+
 
 ## **ARC Cannons**
 

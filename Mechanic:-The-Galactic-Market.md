@@ -1,3 +1,4 @@
+![](https://github.com/LordKreeg/ARMCOSWProjSE/blob/master/WikiImages/SW_Wiki_Headers_Mechanics.png)
 # The Galactic Market System
 
 

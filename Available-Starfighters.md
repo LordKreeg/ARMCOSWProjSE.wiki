@@ -88,6 +88,8 @@ Visit The Other ARMCO Starwars Mods, to access a Y-Wing, X-Wing, and another A-W
 ***
 ## **Sith Empire** ![](https://github.com/LordKreeg/ARMCOSWProjSE/blob/master/WikiImages/Sith_Icon.png)
 
+[Sith Starfighter Guide](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starfighter-Guide-Sith)
+
 ***
 * [Shadow Droid (Dark Empire Era)](https://steamcommunity.com/sharedfiles/filedetails/?id=1646568704)
 * [Sith Annihilator](https://steamcommunity.com/sharedfiles/filedetails/?id=2255092094)

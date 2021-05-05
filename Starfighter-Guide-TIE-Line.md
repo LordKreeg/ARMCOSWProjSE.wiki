@@ -247,3 +247,57 @@ Weakness:
 * Vulnerable to AMS when engaging Starfighters, Anti-Large Weapons are limited to Bomb-Launching
 
 
+***
+
+
+## TIE Brute
+
+
+[Tags:](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starfighter-Designations) Fighter
+
+The TIE Brute, was a variant that replaced the standard cockpit mounted Laser-cannon pair , with an heavier turreted set into an 2nd sphere module.
+
+**Equipment:**
+* Heavy Laser-Cannon Pair (Module-Mounted, Turreted), 400-meter range, Laser-Cannon Type
+* 2 Solar Panels
+* Standardized Top Hatch (Connector)
+* Strut-Mounted Battery & Gyro
+
+Role: 
+* Starfighter
+
+Weakness:
+* Limited to Laser-Cannons, Longer-Ranged Fire can rip it apart.
+
+
+***
+
+
+## TIE Striker
+
+
+[Tags:](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starfighter-Designations) Fighter
+
+The TIE Striker, was an atmospheric variant, armed with Laser-Cannons
+
+**Equipment:**
+* TIE Laser-Cannon Pair (Wing-Mounted, gimble), 300-meter range, Laser-Cannon Type
+* TIE Laser-Cannon Pair (Center-Mounted, gimble), 300-meter range, Laser-Cannon Type
+* Ventral Bomb-Chute
+* 2 Solar Panels
+* Standardized Top Hatch (Connector)
+* Strut-Mounted Battery & Gyro
+
+**Ordnance Bomb-Bay: 1 Salvo**
+* Proton Bomb
+
+Role: 
+* Starfighter \ Light Atmo Bomber
+
+Weakness:
+* Limited to Laser-Cannons in direct combat, Longer-Ranged Fire can rip it apart.
+
+
+***
+
+

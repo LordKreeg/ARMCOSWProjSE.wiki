@@ -1,4 +1,4 @@
-![](https://github.com/LordKreeg/ARMCOSWProjSE/blob/master/WikiImages/SW_Wiki_Headers_RebellionPages.png)
+![](https://github.com/LordKreeg/ARMCOSWProjSE/blob/master/WikiImages/SW_Wiki_Headers_RebellionPagesII.png)
 
 # Introduction
 Each Starship (or variant) of the Rebellion available in the ARMCO Starwars Project has a specialty, strengths, and weaknesses. 
@@ -12,7 +12,7 @@ For Information on Referenced Missiles, via [Ordnance Types Available](https://g
 ***
 
 ## RZ-1 A-Wing
-![RZ-1](https://github.com/LordKreeg/ARMCOSWProjSE/raw/master/WikiImages/NR/SW_Rz2_Icon.png)
+![RZ-1](https://github.com/LordKreeg/ARMCOSWProjSE/blob/master/WikiImages/Rebellion/SW_Rz1_Icon.png)
 
 [Tags:](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starfighter-Designations) Interceptor
 

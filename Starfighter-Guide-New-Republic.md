@@ -251,4 +251,29 @@ Weakness:
 
 ***
 
+## TIE Fighter
+![TIE Fighter](https://github.com/LordKreeg/ARMCOSWProjSE/blob/master/WikiImages/NR/SW_NRTIE_Icon.png)
+
+[Tags:](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starfighter-Designations) Fighter
+
+The Reclaimed New Republic TIE Fighter, was rarer than the Reclaimed TIE Interceptor, and fielded an improved Battery unit to increase power output, to make shields more viable on the design - to further assist, Re-engineered Laser-Cannons are slightly less potent for less energy.
+
+**Equipment:**
+* R-TIE Laser-Cannon Pair (Center-Mounted, Gimbal), 300-meter range, Laser-Cannon Type
+* 2 Solar Panels
+* Standardized Top Hatch (Connector)
+* Strut-Mounted Gyro
+* Strut-Mounted Battery (Increased Max Output)
+
+Role: 
+* Starfighter
+
+Weakness:
+* Limited to Laser-Cannons, Longer-Ranged Fire can rip it apart.
+* Limited Stock Power Supply
+
+
+***
+
+
 

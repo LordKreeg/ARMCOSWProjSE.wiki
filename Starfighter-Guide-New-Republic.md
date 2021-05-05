@@ -251,7 +251,7 @@ Weakness:
 
 ***
 
-## TIE Fighter
+## Reclaimed TIE Fighter
 ![TIE Fighter](https://github.com/LordKreeg/ARMCOSWProjSE/blob/master/WikiImages/NR/SW_NRTIE_Icon.png)
 
 [Tags:](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starfighter-Designations) Fighter
@@ -274,6 +274,34 @@ Weakness:
 
 
 ***
+
+
+## Reclaimed TIE Interceptor
+![TIE Interceptor](https://github.com/LordKreeg/ARMCOSWProjSE/blob/master/WikiImages/NR/SW_NRTIEIncep_Icon.png)
+
+[Tags:](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starfighter-Designations) Interceptor
+
+The Reclaimed New Republic TIE Interceptor, was improved with higher-output Batteries to support shields better. To better conserve energy, for these shields, they use re-engineered cannons that fire cheaper less potent shots.
+Unlike Post-Endor Designs, stock Reclaimed Interceptors, do not field warhead Launchers.
+
+**Equipment:**
+* R-TIE Laser-Cannon Pair (Center-Mounted, Gimbal), 300-meter range, Laser-Cannon Type
+* 4 R-Wing-Tip Laser-Cannons, 300-meter range, Laser-Cannon Type
+* 2 Solar Panels
+* Standardized Top Hatch (Connector)
+* Strut-Mounted Battery & Gyro
+
+
+Role: 
+* Interceptor , General Starfighter
+
+Weakness:
+* Deadly towards Enemy Starfighters, lacks heavier ordnance against shielded or large-ships.
+* Lacks Missiles in Stock Configuration.
+
+
+***
+
 
 
 

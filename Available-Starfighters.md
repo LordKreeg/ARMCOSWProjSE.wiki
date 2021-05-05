@@ -39,6 +39,8 @@ These are the Star-fighters presently Logged as available in Rebirth, at the tim
 
 ***
 
+[Rebellion Starfighter Guide](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starfighter-Guide-Rebellion)
+
 * [A-Wing](https://steamcommunity.com/sharedfiles/filedetails/?id=2255087577)
 
 Visit The Other ARMCO Starwars Mods, to access a Y-Wing, X-Wing, and another A-Wing, designed by Spacebar & Several Blueprint makers such as Primo, Blinky, RedMustache.

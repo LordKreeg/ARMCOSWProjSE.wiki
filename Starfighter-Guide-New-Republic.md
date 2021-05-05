@@ -14,6 +14,7 @@ For Information of Referenced Missiles, via [Ordnance Types Available](https://g
 
 ## RZ-2 A-Wing
 
+![](https://github.com/LordKreeg/ARMCOSWProjSE/blob/master/WikiImages/NR/SW_Rz2_Icon.png)
 
 [Tags:](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starfighter-Designations) Interceptor, AMS Carrier
 
@@ -45,6 +46,7 @@ Weakness:
 
 ## E-Wing
 
+![](https://github.com/LordKreeg/ARMCOSWProjSE/blob/master/WikiImages/NR/SW_EWing_Icon.png)
 
 [Tags:](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starfighter-Designations) Elite-Hybrid, Advanced
 
@@ -78,6 +80,7 @@ Weakness:
 
 ## T-70 X-Wing
 
+![](https://github.com/LordKreeg/ARMCOSWProjSE/blob/master/WikiImages/NR/SW_T70_Icon.png)
 
 [Tags:](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starfighter-Designations) Elite-Hybrid, Duelist 
 
@@ -111,6 +114,7 @@ Weakness:
 
 ## XJ5 X-Wing
 
+![](https://github.com/LordKreeg/ARMCOSWProjSE/blob/master/WikiImages/NR/SW_Xj5_Icon.png)
 
 [Tags:](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starfighter-Designations) Elite-Hybrid, Advanced
 
@@ -143,6 +147,8 @@ Weakness:
 ***
 
 ## H-60 Tempest
+
+![](https://github.com/LordKreeg/ARMCOSWProjSE/blob/master/WikiImages/NR/SW_Tempest_Icon.png)
 
 [Tags:](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starfighter-Designations) Bomber
 
@@ -177,6 +183,7 @@ Weakness:
 
 ## BTA-NR2 Y-Wing
 
+![](https://github.com/LordKreeg/ARMCOSWProjSE/blob/master/WikiImages/NR/SW_YWing_Icon.png)
 
 [Tags:](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starfighter-Designations) Sub-Elite-Bomber
 
@@ -214,6 +221,7 @@ Weakness:
 
 ## Ionizer
 
+![](https://github.com/LordKreeg/ARMCOSWProjSE/blob/master/WikiImages/NR/SW_Ionizer_Icon.png)
 
 [Tags:](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starfighter-Designations) Sub-Elite Starfighter, Heavy-Weapons Carrier
 

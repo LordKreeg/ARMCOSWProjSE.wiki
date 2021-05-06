@@ -178,7 +178,7 @@ Weakness:
 ## GSS-5D Dustmaker
 
 
-[Tags:](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starfighter-Designations) Elite-Bomber, Heavy-Weapons Carrier
+[Tags:](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starfighter-Designations) Elite-Bomber, Heavy-Weapons Carrier, Missile-Boat
 
 The GSS-5D Dustmaker , is an Sith Starfighter design dating back to the GSS-5C Dustmaker, that had their specifications upgraded to modern armaments, and technologies: This created, a light but deadly weapons-platform, with a modular launcher configuration.
 
@@ -190,7 +190,7 @@ The GSS-5D Dustmaker , is an Sith Starfighter design dating back to the GSS-5C D
 * Self-Sustaining Life-Support
 * Internalized Reactor
 
-** Launcher Ordnance: 24 Salvo**
+**Launcher Ordnance: 24 Salvo**
 * SK-44 plasma missile
 * Magpulse Missile
 * Scrampulse Missile
@@ -351,6 +351,64 @@ Weakness:
 * Limited Direct Upgrades to combat capabilities, relying more on external Engineering
 * Mine Launching capacity matched by upgraded Razorwire
 * Quite Limited Warhead Options, with only a single warhead per launcher
+
+
+***
+
+## B-5B Decimus
+
+
+[Tags:](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starfighter-Designations) Elite-Bomber, Missile-Boat, Heavy-Weapons Carrier
+
+The B-5B Decimus , is an Sith Starfighter design dating back to the B-5 Decimus, that had their specifications upgraded to modern armaments, and technologies: This version, was a dedicated Missile Carrier.
+
+**Equipment:**
+* 1x Heavy Twin-Laser-Cannon (Gimbal, Chin-Mounted), 300-meter range, Laser-Cannon Type
+* 1x Rear Laser Cannon (Gimbal, Automated), 300-meter range, Laser-Cannon Type
+* 4x Warhead Launchers
+* 2x ER-Warhead Launchers
+* 1x Ventral Flare Pod
+* Hyperdrive
+* Self-Sustaining Life-Support
+* Solar Systems
+* Dedicated Magazine-Storage
+* Internalized Reactor
+
+**Launcher Ordnance (Standard): 24 Salvo**
+* SK-44 plasma missile
+* EM-03 Missile
+* Advanced Concussion Missile
+
+**Launcher Ordnance (ER): 4 Salvo**
+* Diamond-Boron Missile
+* Advanced Proton Torpedo
+
+**Launcher Ordnance (Flare Pod): 3 Salvo**
+* I-Flare
+
+
+**Upgrades**
+* Reactor+ \ Reactor
+* Engine+ \ Engine
+* Magazine-Storage+ \ Magazine Storage
+* Monocrystalic-Shielded Cockpit \ Cockpit
+
+Role: 
+* Long-Range Support Unit
+* Stock Configuration is well suited for extended-range fire against most target types
+* Dedicated Magazine Storage, allows for numerous in-combat reloads of Missile systems
+* Flares are split into designated Pod, allowing unhindered missile launch while deploying countermeasures
+* Cockpit can be upgraded into a more durable variant
+* Rear Defense Gun is automated
+* Incredible Range, with Diamond-Boron Missile
+
+Weakness:
+* Lack of Weapon Upgrades, leaving most improvements to external engineering
+* Expensive Ammunition Requirements
+* Less Modular than Dustmaker
+* Defensive armament, is quite light once missiles are expended
+
+
 
 
 ***

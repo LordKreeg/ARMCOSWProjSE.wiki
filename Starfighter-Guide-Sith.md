@@ -52,10 +52,10 @@ The Shadow Droid, is an Cyborg Starfighter, armed with turreted weapon mounts on
 * Top Hatch (Connector)
 * Internalized Reactor
 
-** Launcher I Ordnance: 9 Salvo**
+**Launcher I Ordnance: 9 Salvo**
 * Concussion Missile
 
-** Launcher II Ordnance: 3 Salvo**
+**Launcher II Ordnance: 3 Salvo**
 * Proton Torpedo
 
 **Add-On Equipment:**
@@ -122,7 +122,7 @@ The S-12 Blackbolt , is an Sith Starfighter design dating back to the original S
 * Hyperdrive
 * Internalized Reactor
 
-** Launcher Ordnance: 4 Salvo**
+**Launcher Ordnance: 4 Salvo**
 * Rocket
 
 **Upgrades**
@@ -237,7 +237,7 @@ The Fury-class, is an Sith Starfighter design during the Sith-Imperial War by th
 * Hyperdrive
 * Internalized Reactor
 
-** Launcher Ordnance: 4 Salvo**
+**Launcher Ordnance: 4 Salvo**
 * SK-44 plasma missile
 * Plasma Mine (Quick-Scatter)
 * I-Flare
@@ -266,4 +266,159 @@ Weakness:
 
 ***
 
+
+## M-7 Razorwire
+
+
+[Tags:](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starfighter-Designations) Bomber, Minelayer
+
+The M-7 Razorwire , is an Sith Starfighter design dating back to the Hyperspace War, and acted as a Sith Minelayer.
+
+**Equipment:**
+* 2x Laser Cannon (Gimbal, Limited), 300-meter range, Laser-Cannon Type
+* 2x Mine Launchers
+* Hyperdrive
+* Solar Systems
+* Internalized Reactor
+
+**Launcher Ordnance: 8 Salvo**
+* Concussion Mine
+* Plasma Mine
+* Ion-Pulse Mine
+
+**Upgrades**
+* Heavy-Launcher / Launcher
+* Enhanced Laser-Cannon \ Laser Cannon
+* Reactor+ \ Reactor
+* Engine+ \ Engine
+
+
+Role: 
+* Minelayer
+* Stock Configuration, allows quick minefield creation, with an natural scatter pattern
+* Solar & Reactor Systems, allow backup emergency power supply
+
+Weakness:
+* Stock Direct Weaponry is limited to Laser-Cannons
+* Laser-Cannons on Stock Configuration, are classified as Light Cannons due to their ancient design
+* Launcher Upgrade merely increases salvo size
+* Dedicated Minelayer, suffers in direct combat
+
+
+***
+
+## B-4E Legion
+
+
+[Tags:](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starfighter-Designations) Advanced Minelayer, Heavy-Weapons Carrier
+
+The B-4E Legion , is an Sith Starfighter design dating back to the B-4D Legion, that had their specifications upgraded to modern armaments, and technologies: This created, a diverse weapons-platform with dedicated minelayer systems.
+
+**Equipment:**
+* 2x Laser Cannon (Gimbal, Limited), 300-meter range, Laser-Cannon Type
+* 1x Rear Laser Cannon (Gimbal, Automated), 300-meter range, Laser-Cannon Type
+* 2x Mine Launchers
+* 2x Warhead Launchers
+* Hyperdrive
+* Self-Sustaining Life-Support
+* Solar Systems
+* Internalized Reactor
+
+**Launcher Ordnance (Mine): 12 Salvo**
+* Concussion Mine
+* Plasma Mine
+* Ion-Pulse Mine
+
+**Launcher Ordnance (Warhead): 2 Salvo**
+* SK-44 plasma missile
+* Proton Torpedo
+* I-Flare
+
+
+**Upgrades**
+* Heavy Laser-Cannon \ Laser Cannon
+* Reactor+ \ Reactor
+* Engine+ \ Engine
+* Monocrystalic-Shielded Cockpit \ Cockpit
+
+Role: 
+* Heavy Minelayer
+* Stock Configuration has flexible armament
+* Cockpit can be upgraded into a more durable variant
+* Rear Defense Gun is automated
+
+Weakness:
+* Limited Direct Upgrades to combat capabilities, relying more on external Engineering
+* Mine Launching capacity matched by upgraded Razorwire
+* Quite Limited Warhead Options, with only a single warhead per launcher
+
+
+***
+
+## B29 Extinction-class bomber
+
+
+[Tags:](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starfighter-Designations) Elite-Bomber, Heavy-Weapons Carrier, Super-Heavy
+
+The B29 Extinction-class Bomber , is an Sith Starfighter design dating back to the B28 Extinction-class, with an system overhaul, creating a super-heavy pattern with modern armaments.
+
+This unit acts, in a similar Fashion to the New Republic K-Wing, without the detachable Weapon Pod system.
+
+**Equipment:**
+* 2x Advanced Heavy Laser-Cannon , Forward-Mounted (Gimbal, Limited), 300-meter range, Laser-Cannon Type
+* 2x Advanced Heavy Laser-Cannon , Rear-Mounted (Gimbal, Limited), 300-meter range, Laser-Cannon Type
+* 1x Advanced Heavy Laser-Cannon , Ventral-Mounted (Turret, Automated), 300-meter range, Laser-Cannon Type
+* 1x Advanced Heavy Laser-Cannon , Dorsal-Mounted (Turret, Automated), 300-meter range, Laser-Cannon Type
+* 2x Warhead Launchers
+* 2x Warhead Heavy-Launchers
+* 2x 3-Tube Bomb Shafts
+* Hyperdrive
+* Self-Sustaining Life-Support
+* Heavy Armor
+* Solar Systems
+* Internalized Reactor
+
+**Launcher Ordnance (Standard): 12 Salvo**
+* SK-44 plasma Missile
+* EM-03 Missile
+* I-Flare
+
+
+**Launcher Ordnance (Heavy): 12 Salvo**
+* Advanced Proton-Torpedo
+* I-7 Ionic-Pulse Missile
+* Kinetic Disruptor Missile
+
+**Bomb Bay Ordnance : 6 Salvo**
+* Proton Bomb
+* Concussion Bomb
+* Magpulse Bomb
+* Hades Charge
+
+
+**Upgrades**
+* Mine Launcher \ Bomb Bay
+* Light-Pulse-Cannon Pair \ Ventral Turret
+* Light-Pulse-Cannon Pair \ Dorsal Turret
+* Reactor+ \ Reactor
+* Engine+ \ Engine
+* Monocrystalic-Shielded Cockpit \ Cockpit
+
+
+Role: 
+* Superheavy Elite Bomber, capable of attacking any fortification or capital target
+* Heavy Weapons Platform, with reloadable primary armaments
+* Upgrades allow improvements to Pilot Protection, and Turret Enhancements
+* Incredibly Limited Blindspots, due to Dorsal & Ventral Turrets
+* Large Missile Capacity, with heavier armament split into own launcher, allows easily reservation of anti-starfighter ammunitions.
+* Related to Republic K-Wing, featuring easier reloading due to non-depleting weapon systems
+
+Weakness:
+* Slow and limited agility
+* Related to Republic K-Wing, vulnerable to the alpha-strike power of depletable weapon pods
+* Rear Guns, are not automated in firing, unlike Dorsal & Ventral Turrets
+* Highly Vulnerable to Engine Destruction in Atmosphere, due to sheer weight
+
+
+***
 

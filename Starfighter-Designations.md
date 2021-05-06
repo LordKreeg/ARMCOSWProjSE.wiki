@@ -69,7 +69,7 @@ Missile Carriers, typically have access to Concussion-Missiles & Proton-Torpedoe
 
 The Minelayer Class is set-up for effective mine deployment with special ammunition & Launcher alignment, but suffer in direct combat.
 
-Missile Carriers typically have access to Concussion-Missiles.
+Minelayers typically have access to Concussion Mines.
 
 ***
 

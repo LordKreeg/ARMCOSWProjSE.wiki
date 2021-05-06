@@ -65,6 +65,17 @@ Missile Carriers, typically have access to Concussion-Missiles & Proton-Torpedoe
 
 ***
 
+## Minelayer Class
+
+The Minelayer Class is set-up for effective mine deployment with special ammunition & Launcher alignment, but suffer in direct combat.
+
+Missile Carriers typically have access to Concussion-Missiles.
+
+***
+
+
+***
+
 **Designations**
 
 ***
@@ -98,8 +109,32 @@ An AMS Carrier Payload can be an anti-missile-laser-system such as the one mount
 
 ***
 
+## Missile-Boat
+
+The Missile-Boat is specialized for Missile-Based or Torpedo-Based Weaponry, to the exclusion of other weapons or systems, fielding more than typical, large salvo size, or extensive amounts of its frame dedicated to them.
+
+Missile Boats, are uncommon Designations among starfighters.
+
+The Imperial Alpha-class Xg-1 Star Wing & Imperial Missile-Boat, Sith GSS-5D Dustmaker & B-5B Decimus, and New Republic K-Wing  are Examples of Missile-Boats.
+
+
+***
+
+
 ## Advanced
 
 The Advanced Designation is used for Starfighters that field primarily above-average for their Class, with higher-end weaponry, features, or systems.
 
 The Imperial TIE Defender is an Example of an Advanced Starfighter.
+
+
+
+***
+
+## Super-Heavy
+
+The Super-Heavy Designation is used for Starfighters that heavily drift outside the bounds of a fightercraft with their weaponry, features , systems or sheer size.
+
+The New Republic K-Wing, or Sith B29 Extinction-class are Examples of Super-Heavy Starfighters.
+
+***

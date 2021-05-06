@@ -107,3 +107,163 @@ Weakness:
 
 
 ***
+
+
+## S-12 Blackbolt
+
+
+[Tags:](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starfighter-Designations) Starfighter
+
+The S-12 Blackbolt , is an Sith Starfighter design dating back to the original Sith Empire, and acts as a Scout unit.
+
+**Equipment:**
+* 2x Laser Cannon (Gimbal, Limited), 300-meter range, Laser-Cannon Type
+* Rocket Launcher
+* Hyperdrive
+* Internalized Reactor
+
+** Launcher Ordnance: 4 Salvo**
+* Rocket
+
+**Upgrades**
+* Micro-Launcher / Launcher
+* Enhanced Laser-Cannon \ Laser Cannon
+* Reactor+ \ Reactor
+* Laser-Anti-Missile-System \ Rear-Slot
+
+
+Role: 
+* Scout Starfighter , Limited Direct-Fire Weaponry
+* Upgrades can modernize Weaponry
+* Cheap to Supply, prior to Upgrades
+
+Weakness:
+* Pitiful Armor
+* Limited to Forward Weapon Systems
+* Rockets are dumbfire only.
+
+
+***
+
+
+
+## Predator-class Fighter
+
+
+[Tags:](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starfighter-Designations) Starfighter
+
+The Predator, is an Sith Starfighter design created during the Fel Empire, and replaced the original TIE Fighter, for their sub-faction.
+
+**Equipment:**
+* 4x Laser Cannon (Gimbal, Limited), 300-meter range, Laser-Cannon Type
+* Armored
+* Hyperdrive
+* Internalized Reactor
+
+**Upgrades**
+Reactor+ \ Reactor
+
+
+Role: 
+* Standard Starfighter , Limited Direct-Fire Weaponry
+* Armored Shell, compared to the TIE it replaced
+
+Weakness:
+* Limited to Forward Weapon Systems
+* Limited to Laser-Cannon Weaponry
+
+
+***
+
+## GSS-5D Dustmaker
+
+
+[Tags:](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starfighter-Designations) Elite-Bomber, Heavy-Weapons Carrier
+
+The GSS-5D Dustmaker , is an Sith Starfighter design dating back to the GSS-5C Dustmaker, that had their specifications upgraded to modern armaments, and technologies: This created, a light but deadly weapons-platform, with a modular launcher configuration.
+
+**Equipment:**
+* 2x Laser Cannon (Gimbal, Limited), 300-meter range, Laser-Cannon Type
+* 1x Magnetic-Accelerator (Gimbal, Limited), 900-meter range, Magnetic-Accelerator Type
+* 4 Warhead Launcher Pods
+* Hyperdrive
+* Self-Sustaining Life-Support
+* Internalized Reactor
+
+** Launcher Ordnance: 24 Salvo**
+* SK-44 plasma missile
+* Magpulse Missile
+* Scrampulse Missile
+* Proton-Torpedo
+* Advanced Proton-Torpedo (Heavy Launcher: 12)
+* I-7 Ionic-Pulse Missile (Heavy Launcher: 12)
+* Kinetic Disruptor Missile (Heavy Launcher: 12)
+* Energy Torpedo (Torpedo Launcher: 24)
+
+**Upgrades**
+* Heavy-Launcher / Launcher
+* Torpedo-Launcher \ Launcher
+* Heavy Laser-Cannon \ Laser Cannon
+* Reactor+ \ Reactor
+* Engine+ \ Engine
+
+
+Role: 
+* Heavy Weapons Platform , Surface Torpedo Bomber
+* Stock Configuration has potent weaponry
+* Launcher Configurations, swap flexible missile loadout to Heavier, or Energy-Based Variants.
+* Dangerous in a Dogfight, regardless of Missile Depletion
+
+Weakness:
+* Main Armament, can strain Power-Grid while under-fire
+* Energy-Torpedoes are dumbfire, limiting effectiveness against mobile targets
+* Lacks Bombs, limiting Anti-Capital Firepower to Torpedoes , for this Bomber.
+
+
+***
+
+## Fury-class Starfighter 
+
+
+[Tags:](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starfighter-Designations) Sub-Elite Starfighter
+
+The Fury-class, is an Sith Starfighter design during the Sith-Imperial War by the One-Sith, and acts as a standard starfighter; This variant, includes a specialist Warhead Launcher capable of dropping Mines in addition to missiles. 
+
+**Equipment:**
+* 4x Advanced Heavy Laser-Cannon (Gimbal, Limited), 300-meter range, Laser-Cannon Type
+* Warhead Launcher
+* Heavy Armor
+* 3 Engine Units
+* Hyperdrive
+* Internalized Reactor
+
+** Launcher Ordnance: 4 Salvo**
+* SK-44 plasma missile
+* Plasma Mine (Quick-Scatter)
+* I-Flare
+
+
+**Upgrades**
+* Heavy Launcher / Launcher ( 6 Salvo )
+* Micro Pulse-Cannon Pair \ Advanced Heavy Laser-Cannon
+* Micro Magnetic-Accelerator \ Advanced Heavy Laser-Cannon
+* Reactor+ \ Reactor
+* Monocrystalic-Shielded Cockpit \ Cockpit
+
+
+Role: 
+* Durable Starfighter
+* Upgrades can reconfigure the Advanced Armament
+* Upgrades include an Reinforcement to Cockpit, improving durability while also increasing internal vision
+* Does not field Concussion Missiles, but SK-44 plasma missiles instead, giving it a slight firepower improvement ammunition wise
+* Minefields can be rapidly created due to the Side-fire pattern of Warhead Launchers
+
+Weakness:
+* Limited Missile Armament, leaves it quite vulnerable compared to other Sub-Elites at range
+* Micro Magnetic-Accelerator Upgrade, is singular-Unit unlike the Original Weaponry
+* Missiles do not fire ahead, but to the sides, making frontal attacks more difficult
+
+
+***
+
+

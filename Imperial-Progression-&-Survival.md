@@ -37,6 +37,7 @@ I suggest converting into [Durasteel](https://github.com/LordKreeg/ARMCOSWProjSE
 
 * Step 3: **Power Generation**
 ***
+[Energy Production 101](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Energy-Generation)
 
 The Imperials have access to several forms of Early Game power options: Solar, Hydrogen, a [Coal Analog](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starwars-Resources-(In-Game)#anthracite), and [Synthetic Fuels](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starwars-Resources-(In-Game)#synthetic-fuel) - You can find the early game Power Suppliers, by their name of "Generator", while Mid-Tier & Higher are called "Reactors".
 

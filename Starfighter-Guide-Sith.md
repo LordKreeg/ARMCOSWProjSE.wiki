@@ -222,6 +222,89 @@ Weakness:
 
 ***
 
+## Mark VIIC Supremacy-class Starfighter
+
+
+[Tags:](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starfighter-Designations) Interceptor
+
+The Mark VIIC Supremacy-class , is an Advanced Sith Interceptor variant, based on the original Mark VI Supremacy-class in the Hyperspace War.
+
+Unlike the Original, the VIIC, was better armed, with a stronger power grid, to better take advantage of its incredible agility in modern battles.
+
+**Equipment:**
+* 4x Wing-Tip Advanced Light Laser-Cannon (Gimbal, Limited), 300-meter range, Laser-Cannon Type
+* 2x Chassis Advanced Heavy Laser-Cannon (Gimbal, Limited), 300-meter range, Laser-Cannon Type
+* Hyperdrive
+* Internalized Reactor
+* Quad Engines
+
+
+**Upgrades**
+* Advanced Ion Cannon \ Laser Cannon
+* Reactor+ \ Reactor
+* Monocrystalic-Shielded Cockpit \ Cockpit
+
+
+Role: 
+* Interceptor Starfighter , Limited Direct-Fire Weaponry
+* Upgrades can Diversify Weaponry
+* Relatively Cheap, having no Launcher armaments to re-supply
+* Incredible Acceleration
+
+Weakness:
+* Light Armor
+* Limited to Forward Weapon Systems
+* Vulnerable to Missiles
+
+
+***
+
+## SI-279 " ??? "
+
+
+[Tags:](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starfighter-Designations) Advanced, Heavy-Weapons-Carrier
+
+The SI-279 , is an modern Sith design, created by an Cloaked Sith Lord, to act as an Advanced Starfighter.
+
+Details are currently Scarce.
+
+**Equipment:**
+* ?x Chassis Advanced Heavy Laser-Cannon (Gimbal, Limited), 300-meter range, Laser-Cannon Type
+* ?x Electromagnetic-Pulse Cannon
+* ?x Warhead Launcher
+* 1x Rearward LAMS
+* Hyperdrive
+* Internalized Reactor
+* Internalized Cockpit
+* ???
+
+
+**Launcher Ordnance: 4 Salvo**
+* SK-44 plasma missile
+* ???
+* ???
+
+**Upgrades**
+* Monocrystalic-Shielded Cockpit \ Cockpit
+* Reinforced Armour
+* ???
+
+
+Role: 
+* Advanced Starfighter
+* Laser Anti-Missile-System, can provide Cover for allied Units from incoming Missiles.
+* ???
+
+Weakness:
+* Rear Engine Bay, covers a large surface area
+* Large Targeting Profile
+* ???
+
+
+***
+
+
+
 ## Fury-class Starfighter 
 
 

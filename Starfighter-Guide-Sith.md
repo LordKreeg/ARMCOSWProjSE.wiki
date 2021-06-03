@@ -8,30 +8,6 @@ For Information on Referenced Missiles, via [Ordnance Types Available](https://g
 
 
 
-***
-
-## War Droid
-
-
-[Tags:](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starfighter-Designations) Fighter
-
-Offshoot of the Imperial TIE Droid, has upgraded direct-fire firepower, but suffers same characteristics.
-
-**Equipment:**
-* 2x Laser Cannon Quad (Wing-Mounted, Gimbal), 300-meter range, Laser-Cannon Type
-* Battery Powered
-* Standardized Top Hatch (Connector)
-* Micro Strut-Mounted Battery & Gyro
-
-Role: 
-* Starfighter
-
-Weakness:
-* Limited to Laser-Cannons, Longer-Ranged Fire can rip it apart.
-
-
-***
-
 
 ***
 
@@ -258,51 +234,6 @@ Weakness:
 
 
 ***
-
-## SI-279 " ??? "
-
-
-[Tags:](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starfighter-Designations) Advanced, Heavy-Weapons-Carrier
-
-The SI-279 , is an modern Sith design, created by an Cloaked Sith Lord, to act as an Advanced Starfighter.
-
-Details are currently Scarce.
-
-**Equipment:**
-* ?x Chassis Advanced Heavy Laser-Cannon (Gimbal, Limited), 300-meter range, Laser-Cannon Type
-* ?x Electromagnetic-Pulse Cannon
-* ?x Warhead Launcher
-* 1x Rearward LAMS
-* Hyperdrive
-* Internalized Reactor
-* Internalized Cockpit
-* ???
-
-
-**Launcher Ordnance: 4 Salvo**
-* SK-44 plasma missile
-* ???
-* ???
-
-**Upgrades**
-* Monocrystalic-Shielded Cockpit \ Cockpit
-* Reinforced Armour
-* ???
-
-
-Role: 
-* Advanced Starfighter
-* Laser Anti-Missile-System, can provide Cover for allied Units from incoming Missiles.
-* ???
-
-Weakness:
-* Rear Engine Bay, covers a large surface area
-* Large Targeting Profile
-* ???
-
-
-***
-
 
 
 ## Fury-class Starfighter 
@@ -562,4 +493,133 @@ Weakness:
 
 
 ***
+### Generated Designs
 
+***
+
+
+
+## SI-279 Bleakblade
+
+
+[Tags:](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starfighter-Designations) Advanced, Heavy-Weapons-Carrier
+
+The SI-279 , is an modern Sith design, created by an Cloaked Sith Lord, to act as an Advanced Heavy Starfighter.
+
+Details are currently Scarce.
+
+**Equipment:**
+* 4x Chassis Advanced Heavy Laser-Cannon (Gimbal, Limited), 300-meter range, Laser-Cannon Type
+* 2x Wing-Tip Advanced Heavy Laser-Cannon (Turret, Limited-Arc), 300-meter range, Laser-Cannon Type
+* 2x Electromagnetic-Pulse Cannon
+* 2x Warhead Launcher
+* 2x Rearward LAMS
+* ? Conceptal AI Nose-Gun
+* Hyperdrive
+* Internalized Reactor
+* Internalized Cockpit
+* ???
+
+
+**Launcher Ordnance: 10 Salvo**
+* SK-44 plasma missile
+* Ion-Torpedo
+* Advanced Proton-Torpedo
+
+**Upgrades**
+* Monocrystalic-Shielded Cockpit \ Cockpit
+* Reinforced Armour
+* Pulse-Cannon \ Laser-Cannon
+* Pulse-Cannon \ Laser-Cannon Turret
+
+
+Role: 
+* Advanced Starfighter
+* Laser Anti-Missile-System, can provide Cover for allied Units from incoming Missiles
+* Capable of considerable Alpha strike
+
+Weakness:
+* Rear Engine Bay, covers a large surface area
+* Large Targeting Profile
+* High Supply Costs
+
+
+***
+
+
+## SI-63A " ??? "
+
+
+[Tags:](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starfighter-Designations) Sub-Elite Interceptor, Heavy-Weapons-Carrier
+
+The SI-63A , is an modern Sith design, created by an Cloaked Sith Lord, to act as an Advanced Starfighter.
+
+Details are currently Scarce.
+
+**Equipment:**
+* ?x Chassis Advanced Heavy Laser-Cannon (Turret, Limited-Arc), 300-meter range, Laser-Cannon Type
+* ?x Magnetic-Accelerator
+* ?x Specialized Mine Launcher
+* 1x Warhead Launcher
+* Hyperdrive
+* Internalized Reactor
+* Internalized Cockpit
+* ???
+
+
+**Launcher Ordnance: 2 Salvo**
+* SK-44 plasma missile
+* Scrampulse Missile
+* Magpulse Missile
+* Flare
+
+**Mine Launcher Ordnance: 4 Salvo**
+* ?
+* ?
+
+**Upgrades**
+* Monocrystalic-Shielded Cockpit \ Cockpit
+* Reinforced Armour
+
+
+
+Role: 
+* Intercepter Starfighter
+* Turreted Weaponry can make evasion difficult
+* ???
+
+Weakness:
+* High Energy Requirements, limits Engagement Time
+* Inflexible Armament
+* Limited Upgrade Capabilities
+
+
+
+***
+
+## War Droid
+
+
+[Tags:](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starfighter-Designations) Fighter
+
+Offshoot of the Imperial TIE Droid, has upgraded direct-fire firepower, but suffers same characteristics.
+
+**Equipment:**
+* 2x Laser Cannon Quad (Wing-Mounted, Gimbal), 300-meter range, Laser-Cannon Type
+* Battery Powered
+* Standardized Top Hatch (Connector)
+* Micro Strut-Mounted Battery & Gyro
+
+Role: 
+* Starfighter
+
+Weakness:
+* Limited to Laser-Cannons, Longer-Ranged Fire can rip it apart.
+
+
+***
+
+
+
+
+***

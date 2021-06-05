@@ -510,11 +510,11 @@ Details are currently Scarce.
 
 **Equipment:**
 * 4x Chassis Advanced Heavy Laser-Cannon (Gimbal, Limited), 300-meter range, Laser-Cannon Type
-* 2x Wing-Tip Advanced Heavy Laser-Cannon (Turret, Limited-Arc), 300-meter range, Laser-Cannon Type
-* 2x Electromagnetic-Pulse Cannon
+* 2x Wing-Tip Pulse-Cannon (Turret, Limited-Arc), 300-meter range, Pulse-Cannon Type
+* 2x Electromagnetic-Pulse Cannon Mk-II (Gimbal, Limited) , 900-meter range, EMP-Cannon Type
 * 2x Warhead Launcher
-* 2x Rearward LAMS
-* ? Conceptal AI Nose-Gun
+* 2x Rearward AMS
+* 1x Nose-Mounted Advanced Light Laser-Cannon Quad (Turret, Limited-Arc), 300-meter range, Laser-Cannon Type
 * Hyperdrive
 * Internalized Reactor
 * Internalized Cockpit
@@ -522,15 +522,16 @@ Details are currently Scarce.
 
 
 **Launcher Ordnance: 10 Salvo**
-* SK-44 plasma missile
-* Ion-Torpedo
-* Advanced Proton-Torpedo
+* SK-44 Plasma missile
+* SK-45I Ion Missile
+* SK-46P Proton Missile
+* Plasma Mine (Quick-Scatter)
 
 **Upgrades**
 * Monocrystalic-Shielded Cockpit \ Cockpit
 * Reinforced Armour
 * Pulse-Cannon \ Laser-Cannon
-* Pulse-Cannon \ Laser-Cannon Turret
+* Advanced Heavy Laser-Cannon \ Turret
 
 
 Role: 
@@ -552,13 +553,13 @@ Weakness:
 
 [Tags:](https://github.com/LordKreeg/ARMCOSWProjSE/wiki/Starfighter-Designations) Sub-Elite Interceptor, Heavy-Weapons-Carrier
 
-The SI-63A , is an modern Sith design, created by an Cloaked Sith Lord, to act as an Advanced Starfighter.
+The SI-63A , is an modern Sith design, created by an Cloaked Sith Lord, to act as an personal-transport & Interceptor-type Starfighter.
 
 Details are currently Scarce.
 
 **Equipment:**
-* ?x Chassis Advanced Heavy Laser-Cannon (Turret, Limited-Arc), 300-meter range, Laser-Cannon Type
-* ?x Magnetic-Accelerator
+* ?x Chassis Micro Pulse-Cannon (Turret, Limited-Arc), 450-meter range, Pulse-Cannon Type
+* ?x Light Magnetic-Accelerator (Fixed-Position), 900-meter range, Magnetic-Accelerator Type
 * ?x Specialized Mine Launcher
 * 1x Warhead Launcher
 * Hyperdrive
@@ -568,9 +569,8 @@ Details are currently Scarce.
 
 
 **Launcher Ordnance: 2 Salvo**
-* SK-44 plasma missile
-* Scrampulse Missile
-* Magpulse Missile
+* SK-44 Plasma Missile
+* SK-45I Ion Missile
 * Flare
 
 **Mine Launcher Ordnance: 4 Salvo**
@@ -580,7 +580,7 @@ Details are currently Scarce.
 **Upgrades**
 * Monocrystalic-Shielded Cockpit \ Cockpit
 * Reinforced Armour
-
+* Advanced Heavy Laser-Cannon \ Micro Pulse-Cannon Turret
 
 
 Role: 

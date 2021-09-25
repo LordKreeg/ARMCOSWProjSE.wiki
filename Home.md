@@ -5,6 +5,9 @@ This wiki will contain Information about Game-play Mechanics, Balance Systems, P
 
 [Steam Collection Link](https://steamcommunity.com/sharedfiles/filedetails/?id=2007374461)
 
+**At this time, Kreeg has ceased Production directly, if anyone actually reads the Wiki. Perhaps in time, I may consider a new SW mod.**
+**It would however, be at a smaller more approachable scale, rather than try to ascend to the full experience as quickly as possible.**
+
 
 ***
 
